@@ -1,0 +1,1325 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="sky">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#58b6e6" />
+<title>متابعتك مع د. أمنية — نوفا ويلنس</title>
+<meta name="description" content="قسم الأعضاء في نوفا ويلنس: خطتك الغذائية، تمارينك، ونصايح د. أمنية في مكان واحد." />
+<meta name="robots" content="noindex" />
+<link rel="icon" href="./icon.svg" />
+<link rel="apple-touch-icon" href="./icon.svg" />
+<style>
+:root{
+  --sky:#58b6e6; --deep:#2f8fc4; --soft:#cdeeff; --pale:#eaf7ff;
+  --ink:#0d3a63; --mut:#5b7893; --line:rgba(88,182,230,.34);
+  --gold:#b8860b; --card:#ffffff; --bg1:#e6f5ff; --bg2:#f8fcff;
+  --shadow:0 10px 26px #1c5f8a1c;
+}
+html[data-theme="rose"]{--sky:#ef7fa0;--deep:#d4557a;--soft:#ffd9e4;--pale:#fff0f5;--ink:#5a1f31;--mut:#8f6474;--line:rgba(239,127,160,.34);--gold:#b56a2b;--bg1:#fff1f5;--bg2:#fffafc;--shadow:0 10px 26px #a3335520}
+html[data-theme="mint"]{--sky:#45b98a;--deep:#2f9b72;--soft:#cdf3e2;--pale:#effbf5;--ink:#0d3f31;--mut:#4f7a6b;--line:rgba(69,185,138,.34);--gold:#a97b12;--bg1:#e9faf1;--bg2:#f9fdfb;--shadow:0 10px 26px #1c6b4e20}
+html[data-theme="night"]{--sky:#6cc0ec;--deep:#8fd4f7;--soft:#1d3b55;--pale:#16273a;--ink:#e8f4ff;--mut:#9db8cf;--line:rgba(108,192,236,.26);--gold:#f0c56a;--card:#16273a;--bg1:#0b1826;--bg2:#0f2032;--shadow:0 10px 26px #00000055}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:linear-gradient(180deg,var(--bg1),var(--bg2) 40%,var(--bg1));color:var(--ink);min-height:100vh;padding:10px 12px 34px;display:flex;justify-content:center;-webkit-text-size-adjust:100%}
+.wrap{width:100%;max-width:520px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 2px 10px}
+.brand{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:700;color:var(--ink);text-decoration:none}
+.brand img{width:28px;height:28px;border-radius:9px;border:1.5px solid var(--line);background:var(--card)}
+.brand b{color:var(--deep)}
+.themes{display:flex;gap:6px;align-items:center}
+.sw{width:22px;height:22px;border-radius:50%;border:2px solid #ffffffcc;cursor:pointer;padding:0;box-shadow:0 2px 6px #00000022}
+.sw-sky{background:linear-gradient(135deg,#8fd8ff,#2f8fc4)}.sw-rose{background:linear-gradient(135deg,#ffc2d4,#d4557a)}
+.sw-mint{background:linear-gradient(135deg,#a9ebcd,#2f9b72)}.sw-night{background:linear-gradient(135deg,#3d5b76,#0b1826)}
+.sw.is-on{outline:2.5px solid var(--deep);outline-offset:2px}
+.hero{border-radius:22px;padding:18px 16px 20px;color:#fff;background:linear-gradient(155deg,#2f8fc4,#58b6e6 55%,#7fcdf2);box-shadow:0 16px 32px -18px #2f8fc4cc;position:relative;overflow:hidden;margin-bottom:12px}
+html[data-theme="rose"] .hero{background:linear-gradient(155deg,#d4557a,#ef7fa0 55%,#ffa9c1)}
+html[data-theme="mint"] .hero{background:linear-gradient(155deg,#2f9b72,#45b98a 55%,#7fd6b0)}
+html[data-theme="night"] .hero{background:linear-gradient(155deg,#14324a,#1d4a6b 55%,#255b80)}
+.hero h1{margin:6px 0 4px;font-size:24px;line-height:1.35}
+.hero p{margin:0;font-size:13.5px;color:#eaf6ff;line-height:1.8}
+html[data-theme="rose"] .hero p,html[data-theme="mint"] .hero p{color:#fff8fb}
+.hero .badge{display:inline-block;font-size:11px;font-weight:800;background:#ffffff2e;border:1px solid #ffffff55;padding:4px 9px;border-radius:99px;margin-bottom:6px}
+.hero .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.pill{font-size:11.5px;font-weight:700;background:#ffffff2b;border:1px solid #ffffff4d;padding:4px 10px;border-radius:99px;color:#fff}
+.pill.gold{background:#f6d489;border-color:#f6d489;color:#5a3d00}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:14px;margin-bottom:11px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 6px;font-size:15.5px;color:var(--deep)}
+.card p{margin:0;font-size:13.5px;line-height:1.9;color:var(--mut)}
+.muted{color:var(--mut)}
+.field{display:block;margin-bottom:10px}
+.lbl{display:block;font-size:12.5px;font-weight:700;color:var(--mut);margin-bottom:5px}
+.input{width:100%;height:46px;border:1.6px solid var(--line);border-radius:13px;padding:0 12px;font-family:inherit;font-size:15px;background:var(--pale);color:var(--ink);outline:none}
+.input:focus{border-color:var(--deep);background:var(--card)}
+.code-input{letter-spacing:2px;text-align:center;font-size:19px;font-weight:800;direction:ltr}
+.cta{width:100%;height:48px;border:0;border-radius:14px;font-family:inherit;font-size:15px;font-weight:800;color:#fff;background:linear-gradient(180deg,var(--sky),var(--deep));box-shadow:0 10px 20px -12px var(--deep);cursor:pointer}
+.cta:disabled{opacity:.6}
+.cta.ghost{background:transparent;color:var(--deep);border:1.6px solid var(--line);box-shadow:none}
+.cta.wa{background:linear-gradient(180deg,#25d366,#12a24d);box-shadow:0 10px 20px -12px #12a24dcc;margin-top:6px}
+.cta.sm{height:42px;font-size:13.5px}
+.link-btn{background:none;border:0;color:var(--deep);font-family:inherit;font-size:13px;font-weight:700;cursor:pointer;padding:8px 4px;text-decoration:underline}
+.alert{background:#ffeaea;border:1px solid #f3b4b4;color:#9d2b2b;border-radius:12px;padding:9px 11px;font-size:12.8px;line-height:1.8;margin:8px 0}
+.okline{background:#eafaf0;border:1px solid #b9e6c9;color:#1c6b3f;border-radius:12px;padding:9px 11px;font-size:12.8px;line-height:1.8;margin:8px 0}
+html[data-theme="night"] .alert{background:#3a1d22;border-color:#6b2f38;color:#ffc9cf}
+html[data-theme="night"] .okline{background:#12301f;border-color:#2c5a3d;color:#b7f0cd}
+.hint{display:block;font-size:11.5px;color:var(--mut);margin-top:5px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:11px}
+.tile{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 10px;text-align:right;font-family:inherit;cursor:pointer;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:3px}
+.tile-ico{width:30px;height:30px;border-radius:10px;background:var(--pale);display:flex;align-items:center;justify-content:center;color:var(--deep)}
+.tile-ico svg{width:17px;height:17px}
+.tile-t{font-size:13.5px;font-weight:800;color:var(--ink)}
+.tile-s{font-size:11px;color:var(--mut)}
+.tile-go{font-size:11px;font-weight:800;color:var(--deep);margin-top:4px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;background:var(--card);border:1.5px solid var(--line);border-radius:15px;padding:11px 12px;margin-bottom:8px;font-family:inherit;cursor:pointer;text-align:right;box-shadow:var(--shadow)}
+.row-t{display:flex;flex-direction:column;gap:2px}
+.row-t b{font-size:13.5px;color:var(--ink)}
+.row-t span{font-size:11.5px;color:var(--mut)}
+.row-go{font-size:11.5px;font-weight:800;color:var(--deep);white-space:nowrap}
+.sechead{display:flex;align-items:baseline;justify-content:space-between;margin:14px 2px 8px}
+.sechead h2{margin:0;font-size:16px;color:var(--ink)}
+.sechead span{font-size:10.5px;letter-spacing:1.4px;color:var(--mut);font-weight:700}
+.daycard{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:13px;margin-bottom:11px;box-shadow:var(--shadow)}
+.day-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:6px}
+.day-no{display:flex;align-items:center;gap:5px;font-size:11.5px;color:var(--mut);flex-wrap:wrap}
+.day-no b{color:var(--deep);font-size:12px}
+.eyebrow{font-size:10.5px;letter-spacing:1.2px;font-weight:800;color:var(--gold)}
+.day-date{font-size:11px;color:var(--mut);white-space:nowrap}
+.day-theme{display:flex;align-items:center;gap:8px;justify-content:space-between;margin-bottom:9px}
+.day-theme>span{font-size:14px;font-weight:800;color:var(--ink)}
+.plan-chip{font-size:10.5px;font-weight:800;background:var(--pale);border:1px solid var(--line);color:var(--deep);padding:3px 8px;border-radius:99px;white-space:nowrap}
+.meals{display:grid;gap:7px}
+.mealrow{display:flex;gap:9px;align-items:flex-start;background:var(--pale);border:1.4px solid transparent;border-radius:13px;padding:9px 10px}
+.mealrow.on{border-color:var(--deep);background:var(--soft)}
+.tick{flex:0 0 auto;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:#fff;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.tick.on{background:var(--deep);border-color:var(--deep)}
+.tick svg{width:15px;height:15px}
+.tick:disabled{opacity:.75;cursor:default}
+.meal-t{display:flex;flex-direction:column;gap:2px;min-width:0}
+.meal-t b{font-size:11.5px;color:var(--deep)}
+.meal-n{font-size:13px;font-weight:700;color:var(--ink)}
+.meal-q{font-size:12px;color:var(--mut);line-height:1.85}
+.day-note{margin:9px 0 0;font-size:12.5px;color:var(--mut);line-height:1.9;background:var(--pale);border-radius:11px;padding:8px 10px}
+.pctwrap{display:flex;align-items:center;gap:9px;margin-top:10px}
+.pctbar{flex:1;height:9px;border-radius:99px;background:var(--pale);overflow:hidden;border:1px solid var(--line)}
+.pctbar>span{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--deep))}
+.pctnum{display:flex;flex-direction:column;align-items:center;line-height:1.2}
+.pctnum b{font-size:14px;color:var(--deep)}
+.pctnum span{font-size:9.5px;color:var(--mut)}
+.dayfoot{display:flex;justify-content:space-between;gap:8px;margin-top:6px;flex-wrap:wrap}
+.streak{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:13px;margin-bottom:11px;box-shadow:var(--shadow)}
+.streak-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.streak-count{display:flex;align-items:center;gap:7px}
+.streak-num{font-size:22px;font-weight:900;color:var(--deep)}
+.streak-lbl{font-size:11.5px;color:var(--mut)}
+.streak-streak{text-align:center;line-height:1.25}
+.streak-streak b{display:block;font-size:18px;color:var(--gold)}
+.streak-streak span{font-size:10.5px;color:var(--mut)}
+.streak-line{margin:8px 0 0;font-size:12.5px;color:var(--mut);line-height:1.8}
+.streak-line.ok{color:#1c6b3f;font-weight:700}
+html[data-theme="night"] .streak-line.ok{color:#b7f0cd}
+.streak-hint{margin:8px 0 0;font-size:12px;color:var(--mut)}
+.streak-done{display:flex;align-items:center;gap:6px;margin-top:9px;font-size:12.5px;font-weight:700;color:var(--deep);background:var(--pale);border-radius:11px;padding:7px 10px}
+.milestones{display:flex;gap:7px;margin-top:10px;flex-wrap:wrap}
+.ms{display:flex;align-items:center;gap:3px;font-size:10.5px;color:var(--mut);background:var(--pale);border:1px solid var(--line);border-radius:99px;padding:3px 8px;opacity:.65}
+.ms.hit{opacity:1;border-color:var(--gold);color:var(--gold);font-weight:800}
+.tip{background:linear-gradient(160deg,var(--pale),var(--card));border:1.5px dashed var(--line);border-radius:16px;padding:11px 13px;margin-bottom:11px}
+.tip-label{font-size:10.5px;font-weight:800;letter-spacing:1px;color:var(--gold)}
+.tip p{margin:5px 0 0;font-size:13px;line-height:1.9;color:var(--ink)}
+.note-card{display:flex;gap:10px;align-items:flex-start}
+.note-av{flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:linear-gradient(160deg,var(--sky),var(--deep));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900}
+.foot{font-size:11.5px;color:var(--mut);text-align:center;line-height:1.9;margin:14px 4px 0}
+.list{margin:0;padding-inline-start:18px}
+.list li{font-size:13px;line-height:1.95;color:var(--ink);margin-bottom:5px}
+.wkday{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.wkday:last-child{border-bottom:0}
+.wkday b{color:var(--deep);white-space:nowrap}
+.wkday span{color:var(--mut);text-align:left}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chip{font-size:11.5px;padding:4px 9px;border-radius:99px;background:var(--pale);border:1px solid var(--line);color:var(--ink)}
+.chip.good{background:#eafaf0;border-color:#b9e6c9;color:#1c6b3f}
+.chip.bad{background:#ffeaea;border-color:#f3b4b4;color:#9d2b2b}
+html[data-theme="night"] .chip.good{background:#12301f;border-color:#2c5a3d;color:#b7f0cd}
+html[data-theme="night"] .chip.bad{background:#3a1d22;border-color:#6b2f38;color:#ffc9cf}
+.prow{display:flex;justify-content:space-between;font-size:12.5px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.prow:last-child{border-bottom:0}
+.prow b{color:var(--deep)}
+.mix{margin-bottom:8px}
+.mix b{font-size:13px;color:var(--ink)}
+.mix p{margin:2px 0 0;font-size:12px;color:var(--mut);line-height:1.85}
+.wcard .wrow{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:9px}
+.backbtn{display:inline-flex;align-items:center;gap:5px;background:none;border:0;color:var(--deep);font-family:inherit;font-size:13px;font-weight:800;cursor:pointer;padding:6px 2px 10px}
+.center{text-align:center}
+.acc-line{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.acc-line:last-child{border-bottom:0}
+.acc-line b{font-family:monospace;direction:ltr;color:var(--deep);font-size:13px}
+.spinner{width:26px;height:26px;border:3px solid var(--line);border-top-color:var(--deep);border-radius:50%;margin:26px auto;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.hplan{margin-top:12px;border:1.5px solid var(--line);border-radius:16px;padding:11px 12px;background:var(--card)}
+.hplan h3{margin:7px 0 0;font-size:14.5px;color:var(--ink)}
+.hchip{display:inline-block;font-size:10.5px;font-weight:800;background:var(--pale);border:1px solid var(--line);color:var(--deep);padding:3px 9px;border-radius:99px}
+.hplan-sub{margin:4px 0 0;font-size:11.5px;color:var(--mut);line-height:1.8}
+.hmeals{display:grid;gap:6px;margin-top:9px}
+.hmeal{background:var(--pale);border-radius:11px;padding:7px 10px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.hmeal b{font-size:11.5px;color:var(--deep);flex:0 0 auto;min-width:52px}
+.hmeal span{font-size:12px;color:var(--mut);line-height:1.8}
+.htwo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.htwo b{font-size:11.5px;color:var(--deep)}
+.hlist{margin:4px 0 0;padding-inline-start:16px;font-size:11.5px;color:var(--mut);line-height:1.8}
+.hsrc{margin:9px 0 0;font-size:10.5px;color:var(--mut)}
+.hnote{margin-top:10px;border-radius:12px;padding:9px 11px;font-size:11.8px;line-height:1.85;background:var(--pale)}
+.hnote b{display:block;font-size:11.5px;color:var(--deep);margin-bottom:3px}
+.hnote p{margin:0;font-size:11.8px;color:var(--mut)}
+.hnote.hwarn{background:#fff6e5;border:1px solid #f2d59b}
+.hnote.hwarn b{color:#8a5a00}
+html[data-theme="night"] .hnote.hwarn{background:#3a2f18;border-color:#6b5426}
+.case-grid{display:grid;gap:10px;margin-bottom:11px}
+.case-card{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px;text-align:right;font-family:inherit;cursor:pointer;box-shadow:var(--shadow);display:flex;gap:11px;align-items:flex-start;width:100%}
+.case-card.on{border-color:var(--deep)}
+.case-ico{flex:0 0 auto;width:42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:var(--pale);color:var(--deep)}
+.case-card b{display:block;font-size:15px;color:var(--ink);margin-bottom:3px}
+.case-card span{font-size:12px;color:var(--mut);line-height:1.8}
+
+/* bold + clear */
+.tgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px}
+.tcell{aspect-ratio:1;border-radius:12px;background:var(--pale);border:1.6px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--mut);font-weight:900;font-size:13px}
+.tcell.win{background:#ffecee;border-color:#ff9aa8}.tcell.part{background:#eaf6ff;border-color:var(--deep);color:var(--deep)}
+.tcell.today{outline:3px solid #d8a94b;outline-offset:1px}.tcell.fut{opacity:.55}
+body{font-weight:600}
+.card p,.hero p,.list li,.foot,.tip p{font-weight:700;color:var(--ink);font-size:14.5px;line-height:1.9}
+.card h3,.hero h1,.sechead h2{font-weight:900}
+.lbl{font-weight:800;color:var(--ink);font-size:13.5px}
+.input{font-weight:700;color:var(--ink)}
+.meal-t b{font-weight:900;font-size:16px}.meal-n{font-weight:800}.meal-q{font-weight:700;color:var(--ink)}
+.cta{font-weight:900;font-size:16px}.chip{font-weight:800;font-size:13.5px;padding:7px 13px}.chip.on{background:var(--deep);color:#fff}
+.vcard{padding:10px}.vbox{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
+.vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vplay{position:absolute;inset:0;width:100%;height:100%;border:0;background-size:cover;background-position:center;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.vplay span{width:58px;height:58px;border-radius:50%;background:#000a;color:#fff;font-size:26px;display:flex;align-items:center;justify-content:center;padding-inline-start:4px}
+.vt{display:block;margin-top:9px;font-size:15.5px;font-weight:900;color:var(--ink)}.vc{display:block;font-size:12.5px;font-weight:700;color:var(--mut)}
+.fibro-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:10px 0}
+.fibro-stats>div{border:1px solid var(--line);border-radius:10px;background:var(--pale);padding:9px 5px;text-align:center}
+.fibro-stats dt{font-size:12px;color:var(--mut);margin-bottom:3px}.fibro-stats dd{font-size:14px;margin:0;font-weight:800}
+.bnm-k{display:inline-block;font-size:10.5px;font-weight:800;color:#1f5f86;background:rgba(47,143,196,.12);border:1px solid rgba(47,143,196,.24);border-radius:999px;padding:2px 9px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./index.html"><img src="./icon.svg" alt="" /><span>نوفا <b>ويلنس</b></span></a>
+    <div class="themes" id="themes" role="group" aria-label="شكل الصفحة">
+      <button class="sw sw-sky is-on" data-theme="sky" aria-label="سماوي"></button>
+      <button class="sw sw-rose" data-theme="rose" aria-label="وردي"></button>
+      <button class="sw sw-mint" data-theme="mint" aria-label="أخضر"></button>
+      <button class="sw sw-night" data-theme="night" aria-label="ليلي"></button>
+    </div>
+  </header>
+<template id="tpl-obesity"><div class="card"><h3>نماذج اليوم الكامل</h3><p>نماذج الأكل لحالة السمنة موجودة على الصفحة الرئيسية في «الأنظمة الغذائية»، وهنا خطتك ومواد د. أمنية.</p><a class="cta sm ghost" style="display:flex;align-items:center;justify-content:center;text-decoration:none;margin-top:9px" href="./index.html#diets">افتحي نماذج الأكل</a></div><div class="hnote hwarn"><b>🩺 امتى تروحي لطبيب</b><p>لو عندك حالة صحية أو بتاخدي أدوية (خصوصًا الإنسولين أو أدوية السكر أو الغدة)، راجعي طبيبك قبل ما تغيري كميات الأكل.</p></div></template>
+<template id="tpl-thinness"><div class="hplan"><span class="hchip hplan-chip">نموذج يوم · زيادة الوزن الصحية</span><h3>زيادة وزن تدريجية بأكل مغذي</h3><p class="hplan-sub">الهدف زيادة وزن وعضل صحي، مش سكريات ودهون فاضية.</p><div class="hmeals"><div class="hmeal"><b>فطار</b><span>بيضتين + نص رغيف بلدي + ملعقة طحينة أو ربع أفوكادو + كوب لبن كامل الدسم</span></div><div class="hmeal"><b>سناك الصبح</b><span>٧ حبات لوز أو عين جمل + ٣ حبات تمر</span></div><div class="hmeal"><b>غدا</b><span>٤–٥ ملاعق رز أو مكرونة + ١٥٠ جم فراخ أو لحمة + خضار بزيت زيتون + سلطة</span></div><div class="hmeal"><b>سناك العصر</b><span>زبادي كامل الدسم + ملعقة عسل + مكسرات</span></div><div class="hmeal"><b>عشا</b><span>شوربة عدس + نص رغيف بلدي، أو جبنة وزيتون وخيار وخبز</span></div></div><div class="htwo"><div><b>تركزي على</b><ul class="hlist"><li>بروتين في كل وجبة</li><li>أكل غني بالطاقة: مكسرات، طحينة، أفوكادو، زيوت، تمر</li><li>٣ وجبات + ٢ سناك، وتمارين مقاومة مرتين لثلاثة في الأسبوع</li></ul></div><div><b>خففي</b><ul class="hlist"><li>مشروبات غازية وحلويات قبل الأكل — بتسد الشهية</li><li>السهر وقلة النوم</li></ul></div></div><div class="hnote hwarn"><b>🩺 قبل أي خطة زيادة وزن</b><p>لو النحافة معاها فقدان وزن غير مبرر، أو تعب، أو تغيرات في الشعر والأظافر، لازم تحاليل الأول (غدة، حديد، سكري) ومتابعة مع طبيب.</p></div><p class="hsrc">المصادر: NHS — Healthy ways to gain weight · CDC (الأكل المتوازن)</p></div>
+</template>
+  <aside id="member-reminder" aria-live="polite" aria-atomic="true"></aside>
+  <main id="app" role="main"></main>
+</div>
+<script>
+(function () {
+  'use strict';
+
+  var SB = 'https://yldcivkctyndbgkdydab.supabase.co';
+  var K = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlsZGNpdmtjdHluZGJna2R5ZGFiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4NDI0NjEsImV4cCI6MjExMjQxODQ2MX0.OCh6g6u7azmvy4qBo-iTLjde3u6c7WtHIqw0zHT2snk';
+  var MAIL = 'nova-clients.app';
+  var WA = '201060713242';
+  var LS_S = 'nova.member.s.v1';
+  var LS_T = 'nova.member.t.v1';
+  var FIBRO_LINK = new URLSearchParams(location.search).get('track') === 'fibro';
+
+  var S = {
+    view: 'gate', err: '', busy: false,
+    name: '', phone: '', code: '', un: '', pin: '', codeVerified: false, gateSeq: 0,
+    plan: null, day: null, streak: null, hist: null,
+    vArea: '', vId: '', sec: '', sys: '', viewDay: null, case: ''
+  };
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function wa(t) { return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t); }
+  function western(s) {
+    return String(s == null ? '' : s)
+      .replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); })
+      .replace(/[\u06f0-\u06f9]/g, function (d) { return String(d.charCodeAt(0) - 0x06f0); });
+  }
+  function normCode(s) { return western(s).toUpperCase().replace(/[\s\-]+/g, ''); }
+  var ORD = ['الأول','التاني','التالت','الرابع','الخامس','السادس','السابع','التامن','التاسع','العاشر','الحداشر','الاتناشر','التلتاشر','الاربعتاشر','الخمستاشر','الستاشر','السبعتاشر','التمنتاشر','التاسعاشر','العشرين','الحادي والعشرين','التاني والعشرين','التالت والعشرين','الرابع والعشرين','الخامس والعشرين','السادس والعشرين','السابع والعشرين','التامن والعشرين','التاسع والعشرين','التلاتين','الواحد والتلاتين'];
+  function ordinal(n) { n = Math.round(Number(n) || 1); return ORD[Math.max(0, Math.min(ORD.length - 1, n - 1))]; }
+  function fmt(iso) {
+    if (!iso) return '';
+    try { return new Intl.DateTimeFormat('ar-EG-u-nu-latn', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(iso)); }
+    catch (e) { return String(iso).slice(0, 10); }
+  }
+  function weekdayAr(iso) {
+    if (!iso) return '';
+    var d = new Date(iso + 'T00:00:00');
+    if (isNaN(d.getTime())) return '';
+    return ['الأحد','الاتنين','التلات','الأربع','الخميس','الجمعة','السبت'][d.getDay()];
+  }
+  function addDays(iso, n) { var d = new Date(iso + 'T00:00:00'); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); }
+  function daysLeft(iso) { if (!iso) return 0; return Math.ceil((new Date(iso).getTime() - Date.now()) / 86400000); }
+  function pctOf(ticks, items) { items = Number(items) || 5; return Math.round(100 * (ticks || []).length / Math.max(items, 1)); }
+  function initial(n) { return String(n || 'ن').trim().charAt(0); }
+  function tempPw() { return 'n' + Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2) + Date.now().toString(36); }
+  function randPin() { return String(Math.floor(1000 + Math.random() * 9000)); }
+  function genUser(name) {
+    var base = String(name || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 10);
+    var cs = 'abcdefghjkmnpqrstuvwxyz23456789', tail = '';
+    for (var i = 0; i < 4; i++) tail += cs.charAt(Math.floor(Math.random() * cs.length));
+    if (base.length < 3) base = 'n' + base;
+    return (base + tail).slice(0, 18);
+  }
+  function arabicError(m) {
+    var s = String(m || '').toLowerCase();
+    if (s.indexOf('bad_phone') >= 0) return 'رقم الموبايل لازم ١١ رقم ويبدأ بـ 01.';
+    if (s.indexOf('noauth') >= 0) return 'الجلسة خلصت. اقفلي الصفحة وافتحيها تاني.';
+    if (s.indexOf('already registered') >= 0 || s.indexOf('already') >= 0) return 'الاسم ده محجوز. جرّبي اسم تاني، أو ادخلي بحسابك من تحت.';
+    if (s.indexOf('invalid login') >= 0) return 'الاسم أو الـ PIN غلط.';
+    if (s.indexOf('bad_code') >= 0) return 'الكود مش صح. راجعي الكود اللي د. أمنية بعتته.';
+    if (s.indexOf('failed to fetch') >= 0 || s.indexOf('network') >= 0) return 'النت قطع. جرّبي تاني.';
+    return 'حصلت مشكلة، جرّبي تاني.';
+  }
+
+  function api(path, opts) {
+    opts = opts || {};
+    var headers = { apikey: K, 'Content-Type': 'application/json' };
+    if (opts.token) headers.Authorization = 'Bearer ' + opts.token;
+    return fetch(SB + path, {
+      method: opts.method || 'GET',
+      headers: headers,
+      body: opts.body === undefined ? undefined : JSON.stringify(opts.body)
+    }).then(function (res) {
+      return res.text().then(function (text) {
+        var data = null;
+        try { data = text ? JSON.parse(text) : null; } catch (e) { data = text; }
+        if (!res.ok) {
+          var raw = data && (data.msg || data.message || data.error_description || data.error || data.hint);
+          var err = new Error(typeof raw === 'string' ? raw : 'HTTP ' + res.status);
+          err.status = res.status;
+          throw err;
+        }
+        return data;
+      });
+    });
+  }
+  function rpc(name, body, token) { return api('/rest/v1/rpc/' + name, { method: 'POST', body: body || {}, token: token }); }
+  function codeOk(code) { return rpc('nova_code_ok', { p: code }); }
+  function join(code, name, token) { return rpc('nova_join', { p: code, nm: name }, token); }
+  function pinGate(un, pin) { return rpc('nova_pin_gate', { p_uname: un, p_pin: pin }); }
+  function pinSet(pin, token) { return rpc('nova_pin_set', { p_pin: pin }, token); }
+  function myPlan(token) { return rpc('nova_my_plan', {}, token); }
+  function myDay(token) { return rpc('nova_day', {}, token); }
+  function myStreak(token) { return rpc('nova_streak_state', {}, token); }
+
+  function sessionFrom(d, email) {
+    var exp = d && d.expires_at ? Number(d.expires_at) * 1000 : (Date.now() + ((d && d.expires_in ? Number(d.expires_in) : 3600) * 1000));
+    return { token: d.access_token, refresh: d.refresh_token || '', exp: exp, uid: d.user && d.user.id ? d.user.id : '', email: email, seen: Date.now() };
+  }
+  function quickJoin(name, phone, token) {
+    return rpc('nova_quick_join', { p_name: name, p_phone: phone }, token);
+  }
+
+  function signUpEmail(email, pw) {
+    return api('/auth/v1/signup', { method: 'POST', body: { email: email, password: pw } })
+      .then(function (d) { if (!d || !d.access_token) return signIn(email, pw); return sessionFrom(d, email); });
+  }
+
+  function signUp(un, pw) {
+    var email = un + '@' + MAIL;
+    return api('/auth/v1/signup', { method: 'POST', body: { email: email, password: pw } })
+      .then(function (d) { if (!d || !d.access_token) return signIn(email, pw); return sessionFrom(d, email); });
+  }
+  function signIn(email, pw) {
+    return api('/auth/v1/token?grant_type=password', { method: 'POST', body: { email: email, password: pw } })
+      .then(function (d) { return sessionFrom(d, email); });
+  }
+
+  function saveSession(s) { try { localStorage.setItem(LS_S, JSON.stringify(s)); } catch (e) {} }
+  function readSession() {
+    try {
+      var raw = localStorage.getItem(LS_S);
+      if (!raw) return null;
+      var o = JSON.parse(raw);
+      if (!o || !o.token) return null;
+      if (o.seen && Date.now() - o.seen > 90 * 86400000) return null;
+      return o;
+    } catch (e) { return null; }
+  }
+  function clearSession() { try { localStorage.removeItem(LS_S); } catch (e) {} }
+  function keepFresh(s) {
+    if (!s || !s.refresh || !s.exp) return Promise.resolve(s);
+    if (s.exp - Date.now() > 300000) return Promise.resolve(s);
+    return api('/auth/v1/token?grant_type=refresh_token', { method: 'POST', body: { refresh_token: s.refresh } })
+      .then(function (d) {
+        var n = sessionFrom(d, s.email);
+        if (!n.uid) n.uid = s.uid;
+        n.un = s.un; n.pin = s.pin;
+        saveSession(n);
+        return n;
+      })
+      .catch(function () { return s; });
+  }
+
+  var THEMES = ['sky', 'rose', 'mint', 'night'];
+  function readTheme() { try { var t = localStorage.getItem(LS_T); return THEMES.indexOf(t) >= 0 ? t : 'sky'; } catch (e) { return 'sky'; } }
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    try { localStorage.setItem(LS_T, t); } catch (e) {}
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', t === 'night' ? '#0b1826' : t === 'rose' ? '#fff1f5' : t === 'mint' ? '#e9faf1' : '#e6f5ff');
+    var b = document.querySelectorAll('#themes .sw');
+    for (var i = 0; i < b.length; i++) b[i].classList.toggle('is-on', b[i].getAttribute('data-theme') === t);
+  }
+
+  var ICO = {
+    sport: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 7v10M18 7v10M6 12h12M3.5 9v6M20.5 9v6"/></svg>',
+    gain: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 20V5M12 5l-5 5M12 5l5 5"/></svg>',
+    tips: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3z"/></svg>',
+    wa: '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.5-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.1c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1.9 2 1.2 2.3 1.4.2.1.4.1.6-.1l.9-1c.2-.2.3-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>',
+    berry: '<svg viewBox="0 0 24 24" width="100%" height="100%" aria-hidden="true"><path d="M12 6c3.5 0 6 2.4 6 5.6C18 16 15 21 12 21s-6-5-6-9.4C6 8.4 8.5 6 12 6z" fill="#e8445f"/><path d="M12 6c-1.6-.9-2-2.6-1.2-4 1.3.2 2.3 1.2 2.6 2.4C14.6 3.3 16 3 17 3.4c-.6 1.4-1.9 2.3-3.3 2.3l-1.7.3z" fill="#3f9d4a"/><g fill="#ffd7dd"><circle cx="10.4" cy="11" r=".9"/><circle cx="13.7" cy="12.2" r=".8"/><circle cx="11.8" cy="15" r=".9"/></g></svg>'
+  };
+  function berry(sz) { var w = sz === 'lg' ? 26 : 14; return '<span style="display:inline-block;width:' + w + 'px;height:' + w + 'px">' + ICO.berry + '</span>'; }
+  function back(label, act) { return '<button class="backbtn" data-act="' + act + '">← ' + esc(label) + '</button>'; }
+
+  function viewGate() {
+    return '<section class="hero">' +
+        '<span class="badge">قسم الأعضاء · متابعة أونلاين</span>' +
+        '<h1>' + (FIBRO_LINK ? 'متابعة الفايبروميالجيا' : 'متابعتك مع د. أمنية') + '</h1>' +
+        '<p>اكتبي اسمك ورقم موبايلك وهتكوني جوه متابعتك على طول — من غير كود ومن غير باسورد. مدة المتابعة ٣٠ يوم عند التفعيل.</p></section>' +
+      '<form class="card" id="join-form" novalidate>' +
+        '<label class="field"><span class="lbl">اسمك</span><input id="nm" class="input" placeholder="مثال: سارة" autocomplete="name" maxlength="80" value="' + esc(S.name) + '"' + (S.busy ? ' disabled' : '') + '></label>' +
+        '<label class="field"><span class="lbl">رقم الموبايل</span><input id="ph" class="input" type="tel" inputmode="tel" dir="ltr" placeholder="01012345678" autocomplete="tel" maxlength="16" value="' + esc(S.phone || '') + '"' + (S.busy ? ' disabled' : '') + '></label>' +
+        '<span class="hint">١١ رقم، زي 01012345678.</span>' +
+        (S.err ? '<div class="alert" role="alert">' + esc(S.err) + '</div>' : '') +
+        '<button class="cta" type="submit"' + (S.busy ? ' disabled' : '') + '>' + (S.busy ? 'بندخّلك…' : 'ادخلي على متابعتك') + '</button>' +
+      '</form>' +
+      '<div class="card"><h3>إيه اللي هتلاقيه جوه</h3><p>' + (FIBRO_LINK ? 'ده سجل داخل نفس حساب المتابعة. سجّلي الوجع والنوم والطاقة وشوفي ملخص آخر ٧ أيام.' : 'اختاري سمنة أو نحافة، وشوفي خطتك وسجلّك اليومي. مفيش دفع جوه الصفحة.') + '</p></div>' +
+      '<p class="foot">للمتابعة فقط، ومش بديل عن زيارة الطبيب.<br>نوفا ويلنس · د. أمنية · متابعة أونلاين</p>';
+  }
+
+  function viewLogin() {
+    return back('رجوع', 'go:gate') +
+      '<section class="hero"><span class="badge">أهلاً بيكي تاني</span><h1>دخول بحسابك</h1>' +
+        '<p>اسم المستخدم والـ PIN اللي ظهروا لك أول مرة في «حسابك».</p></section>' +
+      '<div class="card">' +
+        '<label class="field"><span class="lbl">اسم المستخدم</span>' +
+          '<input id="lun" class="input" dir="ltr" autocomplete="username" value="' + esc(S.un) + '"></label>' +
+        '<label class="field"><span class="lbl">الـ PIN</span>' +
+          '<input id="lpin" class="input code-input" type="tel" inputmode="numeric" maxlength="4" dir="ltr" autocomplete="current-password"></label>' +
+        (S.err ? '<div class="alert">' + esc(S.err) + '</div>' : '') +
+        '<button class="cta" data-act="login"' + (S.busy ? ' disabled' : '') + '>' + (S.busy ? 'بندخل…' : 'دخول') + '</button>' +
+      '</div>' +
+      '<div class="card"><h3>نسيتي الـ PIN؟</h3><p>كلّمي د. أمنية على واتساب، وهي هتعملك PIN مؤقت تدخلي بيه وتغيّريه بعدها.</p>' +
+        '<a class="cta sm wa" style="display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none" href="' + wa('أهلاً د. أمنية، نسيت الـ PIN بتاع قسم المتابعة في نوفا.') + '">' + ICO.wa + 'كلّمي د. أمنية على واتساب</a></div>';
+  }
+
+  function viewExpired() {
+    var p = S.plan || {};
+    return '<section class="hero"><span class="badge">المتابعة</span><h1>متابعتك خلصت</h1>' +
+      '<p>اشتراكك مع د. أمنية انتهى. خطتك محفوظة زي ما هي، وأول ما تجدديها هترجع تفتح على طول.</p></section>' +
+      '<div class="card"><h3>تجديد المتابعة</h3><p>كلّمي د. أمنية على واتساب واطلبي تجديد، وهي هتفعّلها لك من لوحتها.</p>' +
+      '<a class="cta sm wa" style="display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none" href="' + wa('أهلاً د. أمنية، عايزة أجدّد متابعتي في نوفا' + (p.name ? ' — ' + p.name : '')) + '">' + ICO.wa + 'اطلبي التجديد على واتساب</a></div>' +
+      '<button class="link-btn" data-act="logout" style="width:100%">خروج من الحساب</button>';
+  }
+
+  function caseName() { return S.case === 'thinness' ? 'النحافة' : 'السمنة'; }
+
+  function viewCase() {
+    var nm = (S.plan && S.plan.name) || '';
+    return '<section class="hero"><span class="badge">قسم الأعضاء</span>' +
+        '<h1>حالتك إيه' + (nm ? ' يا ' + esc(nm) : '') + '؟</h1>' +
+        '<p>اختاري حالتك مرة واحدة، والقسم هيفتح لك المادة اللي تناسبها. تقدري تغيريها في أي وقت.</p></section>' +
+      '<div class="case-grid">' +
+        '<button class="case-card' + (S.case === 'obesity' ? ' on' : '') + '" data-act="case" data-val="obesity">' +
+          '<span class="case-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 20V5M12 20l-5-5M12 20l5-5"/></svg></span>' +
+          '<span><b>السمنة</b><span>عندي زيادة في الوزن، وعايزة خطة نزول صحية ومستدامة.</span></span></button>' +
+        '<button class="case-card' + (S.case === 'thinness' ? ' on' : '') + '" data-act="case" data-val="thinness">' +
+          '<span class="case-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 4v15M12 4l-5 5M12 4l5 5"/></svg></span>' +
+          '<span><b>النحافة</b><span>وزني قليل، وعايزة أزيد وزن وعضل بشكل صحي.</span></span></button>' +
+      '</div>' +
+      '<p class="foot">اختيارك ده بيحدد المادة اللي تشوفيها، ومش بديل عن تقييم د. أمنية لحالتك.</p>';
+  }
+
+  function viewMaterial() {
+    var id = S.case === 'thinness' ? 'tpl-thinness' : 'tpl-obesity';
+    var t = document.getElementById(id);
+    var inner = t ? t.innerHTML : '';
+    var p = S.plan || {};
+    var systems = p.systems || [];
+    var out = back('رجوع لمتابعتي', 'go:home') +
+      '<section class="hero"><span class="badge">مادة حالتك</span><h1>' + esc(caseName()) + '</h1>' +
+      '<p>نماذج يوم كامل وقواعد الأكل لحالتك. الخطوة اللي بعدها إن د. أمنية تظبط خطتك على تقييمها.</p></section>' + inner;
+    if (systems.length) {
+      out += '<div class="sechead"><h2>أنظمتك من د. أمنية</h2><span>DIET PLANS</span></div>';
+      for (var i = 0; i < systems.length; i++) {
+        out += '<button class="row" data-act="sys" data-val="' + esc(systems[i].id) + '">' +
+          '<span class="row-t"><b>' + esc(systems[i].name) + '</b><span>' + esc(systems[i].tag) + '</span></span>' +
+          '<span class="row-go">اقرأي</span></button>';
+      }
+    }
+    out += '<button class="cta ghost" style="margin-top:10px" data-act="go:case">تغيير حالتي</button>' +
+      '<p class="foot">المحتوى ده إرشادي للتوعية، والخطة النهائية بتتظبط على حالتك وتحاليلك مع د. أمنية.</p>';
+    return out;
+  }
+
+  function ringSVG(left) {
+    var total = 30, pct = Math.max(0, Math.min(1, left / total)), r = 31, c = 2 * Math.PI * r;
+    return '<div style="flex:0 0 auto;width:74px;height:74px">' +
+      '<svg viewBox="0 0 74 74" width="74" height="74">' +
+      '<circle cx="37" cy="37" r="' + r + '" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="5"/>' +
+      '<circle cx="37" cy="37" r="' + r + '" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="' + (c * pct).toFixed(1) + ' ' + c.toFixed(1) + '" transform="rotate(-90 37 37)"/>' +
+      '</svg></div>';
+  }
+
+  function mealRow(meal, i, ticks, closed) {
+    var on = (ticks || []).indexOf(i) >= 0;
+    return '<div class="mealrow' + (on ? ' on' : '') + '">' +
+      '<button class="tick' + (on ? ' on' : '') + '" data-act="tick" data-val="' + i + '"' + (closed ? ' disabled' : '') + ' aria-label="' + esc(meal.s) + '">' +
+        (on ? '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>' : '') +
+      '</button>' +
+      '<span class="meal-t"><b>' + esc(meal.s) + '</b><span class="meal-n">' + esc(meal.n) + '</span><span class="meal-q">' + esc(meal.q) + '</span></span>' +
+    '</div>';
+  }
+
+  function weightCard() {
+    var d = S.day || {}, goals = d.goals || [];
+    var out = '<div class="card wcard"><h3>خطتك بتتظبط على وزنك</h3>' +
+      '<p>اكتبي وزنك الحالي، وهنختار لك الخطة المناسبة. لو معاكي نسبة العضل من InBody اكتبيها كمان.</p>' +
+      '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0">' +
+        '<label class="field"><span class="lbl">وزنك (كجم)</span><input id="wt" class="input" dir="ltr" inputmode="decimal" placeholder="95" value="' + esc(String(d.weight || '')) + '"></label>' +
+        '<label class="field"><span class="lbl">العضل % (اختياري)</span><input id="mu" class="input" dir="ltr" inputmode="decimal" placeholder="38" value="' + esc(String(d.muscle_pct || '')) + '"></label>' +
+      '</div>' +
+      (S.err ? '<div class="alert">' + esc(S.err) + '</div>' : '') +
+      '<button class="cta" data-act="weight"' + (S.busy ? ' disabled' : '') + '>احسبي خطتي</button>';
+    if (goals.length) {
+      out += '<p style="margin-top:12px">أو اختاري هدف جاهز:</p><div class="chips">';
+      for (var i = 0; i < goals.length; i++) {
+        out += '<button class="chip" data-act="pickplan" data-val="' + esc(goals[i]) + '">' + esc((d.labels && d.labels[goals[i]]) || goals[i]) + '</button>';
+      }
+      out += '</div>';
+    }
+    return out + '</div>';
+  }
+
+  function streakCard() {
+    var st = S.streak || { streak: 0, total: 0, today_done: false, last_day: null };
+    var marks = [7, 30, 60, 100], shelf = '';
+    for (var i = 0; i < marks.length; i++) shelf += '<span class="ms' + (st.streak >= marks[i] ? ' hit' : '') + '">' + berry() + '<b>' + marks[i] + '</b></span>';
+    var gap = false;
+    if (st.last_day && !st.today_done) {
+      var ld = new Date(st.last_day + 'T00:00:00');
+      gap = Math.round((new Date().setHours(0, 0, 0, 0) - ld.getTime()) / 86400000) > 1;
+    }
+    var line = st.today_done ? '<p class="streak-line ok">تمام، النهاردة محسوبة. نتقابل بكرة.</p>'
+      : gap ? '<p class="streak-line">البداية من النهاردة، ومفيش حاجة ضاعت. الفراولة اللي كسبتيها لسه معاكي.</p>'
+      : st.streak > 0 ? '<p class="streak-line">كمّلي النهاردة وسلسلتك تكبر.</p>'
+      : '<p class="streak-line">أول فراولة بتتبني من النهاردة.</p>';
+    return '<div class="streak">' +
+      '<div class="streak-head">' +
+        '<div class="streak-count">' + berry('lg') + '<span class="streak-num">' + (st.total || 0) + '</span><span class="streak-lbl">فراولة</span></div>' +
+        '<div class="streak-streak"><b>' + (st.streak || 0) + '</b><span>يوم ورا بعض</span></div>' +
+      '</div>' + line +
+      (st.today_done
+        ? '<div class="streak-done">' + berry() + '<span>اتسجلت النهاردة' + (st.today_pct != null ? ' · ' + st.today_pct + '%' : '') + '</span></div>'
+        : (S.day && S.day.plan ? '<p class="streak-hint">علّمي الوجبات فوق، وأقفلي اليوم من كارت النهاردة.</p>' : '<button class="cta sm" data-act="checkin" style="margin-top:9px">التزمت النهاردة</button>')) +
+      '<div class="milestones">' + shelf + '</div></div>';
+  }
+
+  function dayCard() {
+    var d = S.day || {}, st = S.streak || {};
+    if (!d.plan || !d.day) return weightCard();
+    var meals = d.day.meals || [], ticks = st.ticks || [];
+    var open = pctOf(ticks, d.items), closed = !!st.today_done;
+    var shown = closed ? (st.today_pct == null ? open : st.today_pct) : open;
+    var out = '<div class="daycard">' +
+      '<div class="day-head"><div class="day-no"><span class="eyebrow">النهاردة</span>' +
+        '<b>الأسبوع ' + ordinal(d.week) + '</b><span>·</span><b>اليوم ' + ordinal(d.day_index) + '</b></div>' +
+        '<div class="day-date">' + esc(weekdayAr(d.today)) + ' ' + esc(fmt(d.today)) + '</div></div>' +
+      '<div class="day-theme"><span>' + esc(d.day.theme || '') + '</span>' +
+        (d.plan.label ? '<span class="plan-chip">' + esc(d.plan.label) + '</span>' : '') + '</div>' +
+      '<div class="meals">';
+    for (var i = 0; i < meals.length; i++) out += mealRow(meals[i], i, ticks, closed);
+    out += '</div>';
+    if (d.day.note) out += '<p class="day-note">' + esc(d.day.note) + '</p>';
+    out += '<div class="pctwrap"><div class="pctbar"><span style="width:' + shown + '%"></span></div>' +
+      '<div class="pctnum"><b>' + shown + '%</b><span>' + (closed ? (shown >= 70 ? 'محسوبة' : 'مسجلة') : 'لسه مفتوحة') + '</span></div></div>';
+    if (closed) {
+      out += '<div class="streak-done">' + berry() + '<span>' + (shown >= 70 ? 'اليوم اتقفل ونزلت فراولة' : 'اليوم اتسجل، والفراولة محتاجة ٧٠٪') + '</span></div>';
+    } else {
+      out += '<button class="cta" data-act="close" style="margin-top:10px"' + (S.busy ? ' disabled' : '') + '>اقفلي اليوم' + (open >= 70 ? ' وخدي الفراولة' : '') + '</button>';
+    }
+    out += '<div class="dayfoot"><button class="link-btn" data-act="go:past">شوفي الأيام اللي فاتت</button>' +
+      '<button class="link-btn" data-act="go:plan">خطتي كاملة</button></div></div>';
+    return out;
+  }
+
+  function benefitMsgCard() {
+    if (!S.session || !S.session.uid) return '';
+    if (!S.benMsgOn) {
+      try { if (localStorage.getItem('nova.member.benefits.v1.' + S.session.uid) === '1') return ''; } catch (e) { return ''; }
+      S.benMsgOn = true;
+      try { localStorage.setItem('nova.member.benefits.v1.' + S.session.uid, '1'); } catch (e) {}
+    }
+    return '<div class="card" id="benmsg2" style="border-color:rgba(88,182,230,.55)">' +
+      '<span class="bnm-k">رسالة من د. أمنية</span>' +
+      '<h3 style="margin:7px 0 0">إيه اللي بيوصلك مع متابعتك</h3>' +
+      '<ul class="list" style="margin-top:7px">' +
+        '<li>متابعة شخصية مع د. أمنية</li>' +
+        '<li>نظام على مقاس حالتك</li>' +
+        '<li>دعم واتساب طول المتابعة</li>' +
+        '<li>أي كورس معاه متابعة مجانًا</li>' +
+      '</ul>' +
+      '<button class="cta sm ghost" style="margin-top:9px" data-act="benmsg-ok">تمام، فهمت</button></div>';
+  }
+  function dismissBenefitMsg() {
+    S.benMsgOn = false;
+    render();
+  }
+
+  function viewHome() {
+    var p = S.plan || {}, s = S.session || {};
+    var left = daysLeft(p.expires_at);
+    var tip = p.tips && p.tips.blocks && p.tips.blocks[0] ? p.tips.blocks[0].items[0] : '';
+    var secs = [];
+    if (p.sport) secs.push({ k: 'sport', t: 'الرياضة والتخسيس', s: 'حركة بسيطة بتفرق' });
+    if (p.gain) secs.push({ k: 'gain', t: 'زيادة الوزن', s: 'خطة بناء صح' });
+    if (p.tips) secs.push({ k: 'tips', t: 'نصائح', s: 'حاجات صغيرة بتفرق' });
+    var out = '<section class="hero">' +
+      '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">' +
+        '<div><span class="badge">خطتك مع د. أمنية</span>' +
+          '<h1>أهلاً يا ' + esc(p.name || '') + '</h1>' +
+          '<div class="meta"><span class="pill gold">' + (left > 0 ? 'باقي ' + left + ' يوم' : 'خلص') + '</span>' +
+          (p.joined_at ? '<span class="pill">بدأنا ' + esc(fmt(p.joined_at)) + '</span>' : '') + '</div></div>' +
+        ringSVG(left > 0 ? left : 0) +
+      '</div></section>';
+    out += benefitMsgCard();
+    out += '<div class="card" style="border-color:var(--gold,#d8a94b)"><h3>متابعة النهاردة</h3><p>علّمي على التزامك، وسجلي قياساتك وملاحظاتك، وابعتيها لد. أمنية.</p>' +
+      '<button class="cta" style="margin-top:9px" data-act="go:followup">افتحي متابعة النهاردة</button></div>';
+    out += '<div class="card"><h3>التمارين</h3><p>حركة عامة حسب هدفك والمنطقة اللي تختاريها، ومنها البطن والظهر.</p><button class="cta sm" data-act="go:exercise" style="margin-top:8px">اختاري تمرين</button></div>';
+    out += reminderCard();
+    out += '<div class="card"><h3>سجل الفايبروميالجيا</h3><p>لو عايزة، سجّلي الوجع والنوم والطاقة وراجعي ملخص الأسبوع.</p><button class="cta sm ghost" data-act="go:fibro" style="margin-top:8px">افتحي سجل الفايبروميالجيا</button></div>';
+    out += dayCard() + streakCard() + trackerCard();
+    if (S.err) out += '<div class="alert">' + esc(S.err) + '</div>';
+    if (tip) out += '<div class="tip"><span class="tip-label">نصيحة النهاردة</span><p>' + esc(tip) + '</p></div>';
+    if (p.note) out += '<div class="card note-card"><div class="note-av">أ</div><div><h3 style="margin:0 0 4px">كلمة من د. أمنية</h3><p style="color:var(--ink)">' + esc(p.note) + '</p></div></div>';
+    if (secs.length) {
+      out += '<div class="grid2">';
+      for (var i = 0; i < secs.length; i++) {
+        out += '<button class="tile" data-act="sec" data-val="' + secs[i].k + '">' +
+          '<span class="tile-ico">' + ICO[secs[i].k] + '</span>' +
+          '<span class="tile-t">' + esc(secs[i].t) + '</span><span class="tile-s">' + esc(secs[i].s) + '</span>' +
+          '<span class="tile-go">افتحي</span></button>';
+      }
+      out += '</div>';
+    }
+    out += '<div class="card"><h3>مادة حالة ' + esc(caseName()) + '</h3>' +
+      '<p>نماذج يوم كامل وقواعد الأكل لحالتك، جوه القسم.</p>' +
+      '<button class="cta sm" style="margin-top:9px" data-act="go:material">افتحي المادة</button>' +
+      '<button class="link-btn" style="width:100%" data-act="go:case">تغيير حالتي</button></div>';
+    var systems = p.systems || [];
+    out += '<div class="sechead"><h2>الأنظمة الغذائية</h2><span>DIET PLANS</span></div>';
+    if (systems.length) {
+      for (var j = 0; j < systems.length; j++) {
+        out += '<button class="row" data-act="sys" data-val="' + esc(systems[j].id) + '">' +
+          '<span class="row-t"><b>' + esc(systems[j].name) + '</b><span>' + esc(systems[j].tag) + '</span></span>' +
+          '<span class="row-go">اقرأي</span></button>';
+      }
+    } else {
+      out += '<div class="card"><p>الأنظمة الغذائية هتفتح لك لما د. أمنية تحدد نظامك بعد التقييم.</p></div>';
+    }
+    out += '<a class="cta wa" style="display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none" href="' +
+      wa('أهلاً د. أمنية، أنا ' + (p.name || '') + ' من قسم المتابعة في تطبيق نوفا') + '">' + ICO.wa + 'كلّمي د. أمنية على واتساب</a>';
+    out += '<div class="card" style="margin-top:11px"><h3>حسابك</h3>' +
+      '<div class="acc-line"><span>اسم المستخدم</span><b>' + esc(s.un || '—') + '</b></div>' +
+      '<div class="acc-line"><span>الـ PIN</span><b>' + esc(s.pin || '—') + '</b></div>' +
+      '<p style="margin-top:8px">احتفظي بيهم في مكان آمن — بيهم تدخلي من أي موبايل تاني.</p>' +
+      '<button class="cta sm ghost" style="margin-top:8px" data-act="logout">خروج</button></div>';
+    out += '<p class="foot">المحتوى ده إرشادي، والخطة النهائية بتتظبط على حالتك وتحاليلك مع د. أمنية.</p>';
+    return out;
+  }
+
+  function viewPlan() {
+    var d = S.day || {}, p = d.plan;
+    var out = back('رجوع للنهاردة', 'go:home');
+    if (!p) return out + weightCard();
+    out += '<section class="hero"><span class="badge">خطتك</span><h1>' + esc(p.headline || p.label) + '</h1>' +
+      '<p>' + esc(p.intro) + '</p><div class="meta">' +
+      (d.weight ? '<span class="pill gold">وزنك ' + esc(String(d.weight)) + ' كجم</span>' : '') +
+      (p.protein ? '<span class="pill">بروتين حوالي ' + esc(String(p.protein)) + ' جم في اليوم</span>' : '') +
+      '</div></section>';
+    if (p.suits) out += '<div class="card"><h3>مناسبة لمين</h3><p>' + esc(p.suits) + '</p></div>';
+    if ((p.weeks || []).length) {
+      out += '<div class="card"><h3>خط الأسبوع بأسبوع</h3><ul class="list">';
+      for (var i = 0; i < p.weeks.length; i++) out += '<li>' + esc(p.weeks[i]) + '</li>';
+      out += '</ul></div>';
+    }
+    if ((p.days || []).length) {
+      out += '<div class="card"><h3>أيام الأسبوع</h3>';
+      for (var j = 0; j < p.days.length; j++) out += '<div class="wkday"><b>اليوم ' + ordinal(p.days[j].n) + '</b><span>' + esc(p.days[j].theme) + '</span></div>';
+      out += '<p style="margin-top:8px">الخطة بتلف على الأيام السبعة، وكل أسبوع بياخد ملاحظاته.</p></div>';
+    }
+    if ((p.mixtures || []).length) {
+      out += '<div class="card"><h3>خلطات سريعة</h3>';
+      for (var k = 0; k < p.mixtures.length; k++) out += '<div class="mix"><b>' + esc(p.mixtures[k].name) + '</b><p>' + esc(p.mixtures[k].how) + '</p></div>';
+      out += '</div>';
+    }
+    if ((p.proteinTable || []).length) {
+      out += '<div class="card"><h3>البروتين في الأكل المصري</h3>';
+      for (var m = 0; m < p.proteinTable.length; m++) out += '<div class="prow"><span>' + esc(p.proteinTable[m].food) + '</span><b>' + esc(p.proteinTable[m].p) + '</b></div>';
+      out += '<p style="margin-top:8px">أرقام تقريبية من جداول التغذية المعتادة.</p></div>';
+    }
+    if ((p.snacks || []).length) {
+      out += '<div class="card"><h3>سناكس جاهزة</h3><ul class="list">';
+      for (var q = 0; q < p.snacks.length; q++) out += '<li>' + esc(p.snacks[q]) + '</li>';
+      out += '</ul></div>';
+    }
+    if (p.caution) out += '<div class="card"><h3>قبل ما تبدأي</h3><p>' + esc(p.caution) + '</p></div>';
+    out += '<div class="card"><h3>تغيير الخطة</h3><p>لو وزنك اتغير، حدّثي الوزن وهنظبط الخطة.</p>' + weightCard() + '</div>';
+    return out;
+  }
+
+  function viewPast() {
+    var d = S.day || {}, idx = d.day_index || 1;
+    var out = back('رجوع للنهاردة', 'go:home') +
+      '<section class="hero"><span class="badge">أيامك</span><h1>الأيام اللي فاتت</h1>' +
+      '<p>كل يوم محفوظ بنسبته، وتقدري ترجعي له في أي وقت.</p></section>';
+    if (!d.plan || idx <= 1) return out + '<div class="card"><p>لسه مفيش أيام فاتت. النهاردة أول يوم في خطتك.</p></div>';
+    var hist = {};
+    for (var i = 0; i < (S.hist || []).length; i++) hist[S.hist[i].day] = S.hist[i];
+    for (var n = idx - 1; n >= 1; n--) {
+      var iso = addDays(d.today, -(idx - n));
+      var rec = hist[iso];
+      var day = (d.plan.days || [])[(n - 1) % 7] || {};
+      var pct = rec && rec.pct != null ? rec.pct : null;
+      out += '<button class="row" data-act="viewday" data-val="' + n + '">' +
+        '<span class="row-t"><b>اليوم ' + ordinal(n) + ' · ' + esc(day.theme || '') + '</b>' +
+        '<span>' + esc(weekdayAr(iso)) + ' ' + esc(fmt(iso)) + '</span></span>' +
+        '<span class="row-go">' + (pct == null ? 'مفتوح' : pct + '%') + '</span></button>';
+    }
+    return out;
+  }
+
+  function viewDay() {
+    var d = S.day || {}, n = Number(S.viewDay) || 1;
+    var day = (d.plan && d.plan.days || [])[(n - 1) % 7] || { meals: [] };
+    var iso = addDays(d.today, -(d.day_index - n));
+    var rec = null;
+    for (var i = 0; i < (S.hist || []).length; i++) if (S.hist[i].day === iso) rec = S.hist[i];
+    var out = back('رجوع للأيام', 'go:past') +
+      '<section class="hero"><span class="badge">' + esc(weekdayAr(iso)) + ' ' + esc(fmt(iso)) + '</span>' +
+      '<h1>اليوم ' + ordinal(n) + '</h1><p>' + esc(day.theme || '') + '</p>' +
+      (rec && rec.pct != null ? '<div class="meta"><span class="pill gold">التزام ' + rec.pct + '%</span></div>' : '') + '</section>';
+    out += '<div class="card"><h3>وجبات اليوم</h3>';
+    for (var j = 0; j < (day.meals || []).length; j++) out += mealRow(day.meals[j], j, [], true);
+    return out + '</div>';
+  }
+
+  var VID_AREAS = [
+    { k: 'belly', t: 'البطن', v: [['_jw3aSM7J9w', 'تمرين بطن ٦ دقائق للمبتدئين', 'HASfit'], ['Pe_D9OOttVY', 'تمارين تقوية عضلات البطن ١٠ دقائق', 'أمال عبيدي'], ['1f8yoFFdkcY', 'تمرين بطن للمبتدئين بدون أدوات', 'Pamela Reif']] },
+    { k: 'legs', t: 'الفخذ والأرداف', v: [['LIYmWBqR5sc', 'السكوات: الطريقة الصحيحة والآمنة', 'كابتن أنور'], ['P1Wp6n4eIbY', 'تمرين الفخذ الداخلي والخارجي ١٠ دقائق', 'fitbymik'], ['sqnFxGq_D4w', 'تمرين أرداف في البيت ٢٠ دقيقة', 'Kaji Pm']] },
+    { k: 'arms', t: 'الذراعين', v: [['MuXJ4TnftDg', 'تمارين الذراعين في البيت، بالعربي', 'Zeinab Koubaissi'], ['NnQMFhbzYRM', 'تمرين ذراعين وقوف ١٠ دقائق', 'Katja Believe'], ['FiPkYIH1vnw', 'تمرين ذراعين كامل بدون أدوات', 'Arms Workout']] },
+    { k: 'cardio', t: 'مشي وكارديو خفيف', v: [['-woTZrfoF4M', 'تمرين جسم كامل ١٠ دقائق', 'Coach Farah'], ['PqLEST2TWss', 'مشي في البيت ١٥ دقيقة', 'Improved Health'], ['X9bd_7k0I28', 'كارديو خفيف بدون قفز', 'Lucy Wyndham-Read']] },
+    { k: 'back', t: 'الظهر والقوام', v: [['uS2gjzN0wzI', '٨ دقائق لاستقامة الظهر والقوام', 'ضحى درغام']] }
+  ];
+  function viewExercise() {
+    var isThin = S.case === 'thinness';
+    return back('رجوع لمتابعتي', 'go:home') + '<section class="hero"><span class="badge">' + esc(caseName()) + '</span><h1>تمارين حسب المنطقة</h1><p>' +
+      (isThin ? 'لو حابة تبني قوة، شوفي خيارات المقاومة الخفيفة زي تمارين الذراعين أو الفخذ. ابدئي على مهلك.' : 'لو حابة تزودي حركتك، ممكن تبدأي بمشي أو حركة خفيفة. زوّدي المجهود بالتدريج حسب راحتك.') +
+      ' دي اقتراحات عامة، مش برنامج شخصي ولا وعد بتغيير الوزن.</p></section>' + videoBlock();
+  }
+
+  function videoBlock() {
+    var area = null, i;
+    for (i = 0; i < VID_AREAS.length; i++) if (VID_AREAS[i].k === S.vArea) area = VID_AREAS[i];
+    var out = '<div class="card"><h3>فيديوهات التمرين</h3><p>اختاري المنطقة اللي عايزة تشتغلي عليها، وابدئي بالفيديو اللي يناسبك.</p><div class="chips" style="margin-top:9px">';
+    for (i = 0; i < VID_AREAS.length; i++) out += '<button class="chip' + (VID_AREAS[i].k === S.vArea ? ' on' : '') + '" data-act="varea" data-val="' + VID_AREAS[i].k + '">' + esc(VID_AREAS[i].t) + '</button>';
+    out += '</div></div>';
+    if (!area) return out;
+    for (i = 0; i < area.v.length; i++) {
+      var v = area.v[i], playing = S.vId === v[0];
+      out += '<div class="card vcard"><div class="vbox">' + (playing
+        ? '<iframe src="https://www.youtube-nocookie.com/embed/' + v[0] + '?rel=0&autoplay=1&playsinline=1" title="' + esc(v[1]) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'
+        : '<button class="vplay" data-act="vplay" data-val="' + v[0] + '" aria-label="تشغيل: ' + esc(v[1]) + '" style="background-image:url(https://i.ytimg.com/vi/' + v[0] + '/hqdefault.jpg)"><span>▶</span></button>') +
+        '</div><b class="vt">' + esc(v[1]) + '</b><span class="vc">' + esc(v[2]) + '</span></div>';
+    }
+    return out + '<p class="foot">التمارين دي إرشادية وبتتعمل بالراحة. لو عندك إصابة أو مشكلة صحية، اسألي د. أمنية الأول.</p>';
+  }
+
+  function viewSection() {
+    var p = S.plan || {};
+    var sec = S.sec === 'sport' ? p.sport : S.sec === 'gain' ? p.gain : p.tips;
+    if (!sec) return viewHome();
+    var out = back('رجوع لمتابعتي', 'go:home') +
+      '<section class="hero"><span class="badge">YOUR PLAN</span><h1>' + esc(sec.title) + '</h1><p>' + esc(sec.intro) + '</p></section>';
+    for (var i = 0; i < (sec.blocks || []).length; i++) {
+      var b = sec.blocks[i];
+      out += '<div class="card"><h3>' + esc(b.h) + '</h3><ul class="list">';
+      for (var k = 0; k < b.items.length; k++) out += '<li>' + esc(b.items[k]) + '</li>';
+      out += '</ul></div>';
+    }
+    if (S.sec === 'sport') out += videoBlock();
+    return out + '<p class="foot">المحتوى ده إرشادي، والخطة النهائية بتتظبط على حالتك وتحاليلك مع د. أمنية.</p>';
+  }
+
+  function viewSystem() {
+    var list = (S.plan && S.plan.systems) || [], sy = null;
+    for (var i = 0; i < list.length; i++) if (list[i].id === S.sys) sy = list[i];
+    if (!sy) return viewHome();
+    var out = back('رجوع للأنظمة', 'go:home') +
+      '<section class="hero"><span class="badge">' + esc(sy.latin || '') + '</span><h1>' + esc(sy.name) + '</h1><p>' + esc(sy.tag) + '</p></section>' +
+      '<div class="card"><h3>إيه هو</h3><p>' + esc(sy.what) + '</p></div>' +
+      '<div class="card"><h3>لمين مناسب</h3><p>' + esc(sy.suits) + '</p><h3 style="margin-top:10px">لمين ممنوع</h3><p>' + esc(sy.avoid) + '</p></div>';
+    if (sy.caution) out += '<div class="card"><h3>تحذير مهم</h3><p>' + esc(sy.caution) + '</p></div>';
+    if ((sy.rules || []).length) {
+      out += '<div class="card"><h3>قواعد الأكل</h3><ul class="list">';
+      for (var r = 0; r < sy.rules.length; r++) out += '<li>' + esc(sy.rules[r]) + '</li>';
+      out += '</ul></div>';
+    }
+    if (sy.day && sy.day.length) {
+      out += '<div class="card"><h3>يوم نموذجي</h3>';
+      for (var d = 0; d < sy.day.length; d++) out += '<div class="wkday"><b>' + esc(sy.day[d].meal) + '</b><span>' + esc(sy.day[d].food) + '</span></div>';
+      out += '</div>';
+    }
+    if ((sy.allowed || []).length) {
+      out += '<div class="card"><h3>مسموح</h3><div class="chips">';
+      for (var a = 0; a < sy.allowed.length; a++) out += '<span class="chip good">' + esc(sy.allowed[a]) + '</span>';
+      out += '</div></div>';
+    }
+    if ((sy.blocked || []).length) {
+      out += '<div class="card"><h3>ممنوع</h3><div class="chips">';
+      for (var bb = 0; bb < sy.blocked.length; bb++) out += '<span class="chip bad">' + esc(sy.blocked[bb]) + '</span>';
+      out += '</div></div>';
+    }
+    if ((sy.mistakes || []).length) {
+      out += '<div class="card"><h3>أخطاء شائعة</h3><ul class="list">';
+      for (var m = 0; m < sy.mistakes.length; m++) out += '<li>' + esc(sy.mistakes[m]) + '</li>';
+      out += '</ul></div>';
+    }
+    if (sy.egypt) out += '<div class="card"><h3>في مصر</h3><p>' + esc(sy.egypt) + '</p></div>';
+    return out + '<p class="foot">المحتوى ده إرشادي، والخطة النهائية بتتظبط على حالتك وتحاليلك مع د. أمنية.</p>';
+  }
+
+  /* Reminders are shown in the open app, without device notifications. */
+  function readReminders() {
+    try { return JSON.parse(localStorage.getItem('nova.member.reminders.v1.' + fuUid()) || '{}') || {}; }
+    catch (e) { return {}; }
+  }
+  function fibroStorageKey() { return S.session && S.session.uid ? 'nova.member.fibro.v1.' + S.session.uid : ''; }
+  function fibroStorage() {
+    try { var key = fibroStorageKey(); return key ? JSON.parse(localStorage.getItem(key) || '{}') || {} : {}; }
+    catch (e) { return {}; }
+  }
+  function fibroDay(n) {
+    var d = new Date(); d.setDate(d.getDate() + n);
+    var pad = function (x) { return String(x).padStart(2, '0'); };
+    return d.getFullYear() + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate());
+  }
+  function fibroScore(value) {
+    var html = '<option value="">اختاري من ٠ لـ١٠</option>';
+    for (var i = 0; i <= 10; i++) html += '<option value="' + i + '"' + (i === value ? ' selected' : '') + '>' + i + '</option>';
+    return html;
+  }
+  function fibroMean(records, k) {
+    if (!records.length) return '—';
+    var total = records.reduce(function (sum, row) { return sum + row[k]; }, 0);
+    return new Intl.NumberFormat('ar-EG', { maximumFractionDigits: 1 }).format(total / records.length);
+  }
+  function fibroDateLabel(iso) {
+    return new Intl.DateTimeFormat('ar-EG', { weekday:'long', day:'numeric', month:'long' }).format(new Date(iso + 'T12:00:00'));
+  }
+  function fibroValid(e) {
+    return !!e && ['pain','sleep','energy'].every(function (k) { return typeof e[k] === 'number' && Number.isFinite(e[k]) && e[k] >= 0 && e[k] <= (k === 'sleep' ? 24 : 10); });
+  }
+  function viewFibro() {
+    if (!fibroStorageKey() || !S.plan || S.plan.expired || (S.plan.expires_at && daysLeft(S.plan.expires_at) < 1)) return viewExpired();
+    var log = fibroStorage(), today = fibroDay(0), saved = log[today] || {}, entries=[];
+    for (var i=0; i>-7; i--) { var date = fibroDay(i), item = log[date]; if (fibroValid(item)) entries.push({date:date, pain:item.pain, sleep:item.sleep, energy:item.energy}); }
+    var out = (FIBRO_LINK ? '<a href="./index.html#fibro-follow" class="link-btn" style="display:inline-block;margin-bottom:8px">رجوع لصفحة التوعية</a>' : back('رجوع لمتابعتي', 'go:home')) +
+      '<section class="hero"><span class="badge">تسجيل يومي · ' + esc(fibroDateLabel(today)) + '</span><h1>متابعة الفايبروميالجيا</h1><p>' + esc((S.plan.name ? 'يا ' + S.plan.name + '، ' : '') + 'سجّلي يومك علشان تراجعيه في آخر الأسبوع.') + '</p></section>' +
+      '<form class="card" id="fibro-form"><h3>سجّل النهاردة</h3><p>اكتبي اللي حسيتي بيه بنفسك. تقدري تعدّلي تسجيل النهاردة.</p>' +
+      '<label class="field"><span class="lbl">الوجع النهاردة: ٠ مفيش وجع، ١٠ أعلى وجع حسيتي بيه</span><select id="fibro-pain" class="input" required>' + fibroScore(saved.pain) + '</select></label>' +
+      '<label class="field"><span class="lbl">نِمتي كام ساعة؟</span><input id="fibro-sleep" type="number" min="0" max="24" step="0.1" dir="ltr" class="input" required placeholder="مثال: 7.5" value="' + esc(saved.sleep == null ? '' : String(saved.sleep)) + '"></label>' +
+      '<label class="field"><span class="lbl">طاقتك النهاردة: ٠ قليلة جدًا، ١٠ عالية جدًا</span><select id="fibro-energy" class="input" required>' + fibroScore(saved.energy) + '</select></label>' +
+      '<button class="cta" type="submit">احفظي تسجيل النهاردة</button>' +
+      (fibroValid(saved) ? '<button class="link-btn" type="button" data-act="fibro-delete" style="width:100%;margin-top:8px">امسحي تسجيل النهاردة</button>' : '') +
+      '<p role="status" id="fibro-message" style="margin-top:6px">' + esc(S.fibroMessage || '') + '</p></form>' +
+      '<section class="card"><h3>ملخص آخر ٧ أيام</h3><p>أيام مسجلة: ' + new Intl.NumberFormat('ar-EG').format(entries.length) + ' من ٧. الأيام اللي ما اتسجلتش مش داخلة في المتوسط.</p>';
+    if (entries.length) {
+      out += '<dl class="fibro-stats"><div><dt>الوجع</dt><dd>' + fibroMean(entries,'pain') + ' من ١٠</dd></div><div><dt>النوم</dt><dd>' + fibroMean(entries,'sleep') + ' ساعة</dd></div><div><dt>الطاقة</dt><dd>' + fibroMean(entries,'energy') + ' من ١٠</dd></div></dl><details><summary>تفاصيل الأيام المسجّلة</summary><ul class="list">' +
+        entries.map(function (e) { return '<li><b>' + esc(fibroDateLabel(e.date)) + '</b> · الوجع ' + e.pain + '/١٠ · النوم ' + e.sleep + ' ساعة · الطاقة ' + e.energy + '/١٠</li>'; }).join('') + '</ul></details>';
+    } else out += '<p>لسه مفيش تسجيل. أول ما تحفظي يوم، تفاصيله هتظهر هنا.</p>';
+    out += '</section><p class="foot">السجل على المتصفح ده بس، مش بيظهر لد. أمنية ومش بيتبعت تلقائيًا. استخدمي جهازك الشخصي. الأرقام وصف منك ليومك، مش تشخيص ولا خطة علاج.</p>';
+    if (FIBRO_LINK) out += '<button type="button" class="link-btn" data-act="logout" style="width:100%">خروج من الحساب</button>';
+    return out;
+  }
+  function writeFibro(remove) {
+    var key = fibroStorageKey(), today = fibroDay(0), log = fibroStorage();
+    if (!key || S.view !== 'fibro' || !S.plan || S.plan.expired || (S.plan.expires_at && daysLeft(S.plan.expires_at) < 1)) return;
+    if (remove) { if (!window.confirm('تمسحي تسجيل النهاردة من الجهاز ده؟')) return; delete log[today]; }
+    else {
+      var a = $('fibro-pain').value, b = $('fibro-sleep').value, c = $('fibro-energy').value;
+      var record = {pain:Number(a), sleep:Number(b), energy:Number(c)};
+      if (a === '' || b === '' || c === '' || !fibroValid(record)) { $('fibro-message').textContent = 'راجعي الأرقام وكمّلي التلات خانات.'; return; }
+      log[today] = record;
+    }
+    try { localStorage.setItem(key, JSON.stringify(log)); S.fibroMessage = remove ? 'اتمسح تسجيل النهاردة.' : 'اتحفظ تسجيل النهاردة على الجهاز ده.'; render(); }
+    catch (e) { $('fibro-message').textContent = 'المتصفح مقدرش يحفظ التغيير.'; }
+  }
+
+  function reminderCard() {
+    var r = readReminders();
+    return '<form class="card" id="reminder-form"><h3>تذكير المية والالتزام</h3>' +
+      '<p>لو اخترتي وقت، التذكير بيظهر جوه الصفحة في الوقت ده أو أول ما تفتحيها بعده في نفس اليوم. مفيش إشعار والموقع مقفول.</p>' +
+      '<label class="field"><span class="lbl">تذكير المية (اختياري)</span><input type="time" dir="ltr" id="rem-water" class="input" value="' + esc(r.water || '') + '"></label>' +
+      '<label class="field"><span class="lbl">تذكير تسجيل الالتزام (اختياري)</span><input type="time" dir="ltr" id="rem-check" class="input" value="' + esc(r.check || '') + '"></label>' +
+      '<p>سيبي الوقت فاضي لو مش عايزة تذكير. الوقت حسب ساعة جهازك.</p><button class="cta sm ghost" type="submit" style="margin-top:8px">احفظي التذكيرات</button>' +
+      '<p id="reminder-save-status" role="status"></p></form>';
+  }
+  function saveReminders() {
+    if (!S.session || !S.session.uid) return;
+    var r = readReminders(), w = $('rem-water').value, c = $('rem-check').value;
+    if (r.water !== w) delete r.waterSeen;
+    if (r.check !== c) delete r.checkSeen;
+    r.water = w; r.check = c;
+    try { localStorage.setItem('nova.member.reminders.v1.' + fuUid(), JSON.stringify(r)); $('reminder-save-status').textContent = 'اتحفظت على الجهاز ده.'; reminderTick(); }
+    catch (e) { $('reminder-save-status').textContent = 'المتصفح مقدرش يحفظ التذكيرات.'; }
+  }
+  function reminderTick() {
+    var spot = $('member-reminder');
+    if (!spot) return;
+    if (!S.session || !S.session.uid || !S.plan || !S.case || S.view === 'expired' || (S.plan.expires_at && daysLeft(S.plan.expires_at) < 1)) { spot.innerHTML = ''; return; }
+    if (document.hidden) return;
+    var r = readReminders(), d = new Date(), pad = function (n) { return String(n).padStart(2, '0'); };
+    var day = d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()), now = pad(d.getHours()) + ':' + pad(d.getMinutes());
+    var water = r.water && now >= r.water && r.waterSeen !== day;
+    var check = r.check && now >= r.check && r.checkSeen !== day && !(S.streak && S.streak.today_done);
+    var message = [water ? 'تذكير المية: خدي بالك من شرب المية.' : '', check ? 'تذكير الالتزام: سجّلي يومك لما تكوني جاهزة.' : ''].filter(Boolean).join(' ');
+    if (!message && !spot.firstChild) return;
+    if (!message) { spot.innerHTML = ''; return; }
+    if (spot.getAttribute('data-reminder-message') === message && spot.firstChild) return;
+    spot.setAttribute('data-reminder-message', message);
+    spot.innerHTML = '<div class="card"><p>' + esc(message) + '</p><button class="link-btn" data-act="reminder-dismiss">تمام</button></div>';
+  }
+  function dismissReminders() {
+    var r = readReminders(), d = new Date(), pad = function (n) { return String(n).padStart(2, '0'); };
+    var day = d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()), now = pad(d.getHours()) + ':' + pad(d.getMinutes());
+    if (r.water && now >= r.water) r.waterSeen = day;
+    if (r.check && now >= r.check) r.checkSeen = day;
+    try { localStorage.setItem('nova.member.reminders.v1.' + fuUid(), JSON.stringify(r)); } catch (e) {}
+    $('member-reminder').innerHTML = '';
+  }
+
+  /* ---------- daily follow-up ---------- */
+  var FU_ITEMS = [
+    { k: 'b', t: 'الفطار', meal: 'فطار' }, { k: 'l', t: 'الغدا', meal: 'غدا' }, { k: 'd', t: 'العشا', meal: 'عشا' },
+    { k: 's', t: 'السناك' }, { k: 'ex', t: 'التمرين' }, { k: 'wk', t: 'المشي' }
+  ];
+  function fuUid() { return (S.session && (S.session.uid || S.session.un)) || 'x'; }
+  function fuAll() { try { return JSON.parse(localStorage.getItem('nova.member.fu.v1.' + fuUid()) || '{}') || {}; } catch (e) { return {}; } }
+  function fuWrite(o) { try { localStorage.setItem('nova.member.fu.v1.' + fuUid(), JSON.stringify(o)); return true; } catch (e) { return false; } }
+  function fuToday() { return (S.day && S.day.today) || new Date().toISOString().slice(0, 10); }
+  function fuMealIdx(it) {
+    var ms = (S.day && S.day.day && S.day.day.meals) || [];
+    for (var i = 0; i < ms.length; i++) if (String(ms[i].s).trim() === it.meal) return i;
+    return -1;
+  }
+  function fuOn(it) {
+    if (it.meal) { var i = fuMealIdx(it); if (i >= 0) return ((S.streak && S.streak.ticks) || []).indexOf(i) >= 0; }
+    return !!(S.fu && S.fu.t && S.fu.t[it.k]);
+  }
+  function fuInit() {
+    var saved = fuAll()[fuToday()] || {};
+    S.fu = { t: saved.t || {}, notes: saved.notes || '', waist: saved.waist || '', wt: saved.wt || '', msg: '' };
+  }
+  function fuPrev() {
+    var all = fuAll(), today = fuToday(), best = null;
+    Object.keys(all).sort().forEach(function (d) { if (d < today) best = all[d]; });
+    return best;
+  }
+  function fuDelta(cur, prev) {
+    var a = Number(western(cur || '').replace(',', '.')), b = Number(western(prev || '').replace(',', '.'));
+    if (!cur || !prev || isNaN(a) || isNaN(b)) return '';
+    var d = Math.round((a - b) * 10) / 10;
+    return d === 0 ? 'بدون تغيير' : (d > 0 ? '+' : '') + d;
+  }
+  function fuPercent() { return Math.round(100 * FU_ITEMS.filter(fuOn).length / FU_ITEMS.length); }
+  function fuText() {
+    var f = S.fu, p = fuPrev() || {}, name = (S.plan && S.plan.name) || '';
+    var l = ['متابعة يومية — ' + name, 'التاريخ: ' + fuToday(), ''];
+    FU_ITEMS.forEach(function (it) { l.push(it.t + ': ' + (fuOn(it) ? 'التزمت ✅' : 'لا ❌')); });
+    l.push('نسبة الالتزام في تسجيل اليوم: ' + fuPercent() + '% (من ٦ بنود).');
+    if (f.waist) { var dw = fuDelta(f.waist, p.waist); l.push('', 'الخصر: ' + western(f.waist) + ' سم' + (dw ? ' (التغيير: ' + dw + ')' : '')); }
+    if (f.wt) { var dk = fuDelta(f.wt, p.wt); l.push((f.waist ? '' : '') + 'الوزن: ' + western(f.wt) + ' كجم' + (dk ? ' (التغيير: ' + dk + ')' : '')); }
+    if (f.notes) l.push('', 'ملاحظاتي: ' + f.notes);
+    return l.join('\n');
+  }
+  function fuReadInputs() {
+    if (!S.fu) return;
+    if ($('fu-notes')) S.fu.notes = $('fu-notes').value;
+    if ($('fu-waist')) S.fu.waist = $('fu-waist').value;
+    if ($('fu-wt')) S.fu.wt = $('fu-wt').value;
+  }
+  function fuSaveLocal() {
+    fuReadInputs();
+    var all = fuAll(), t = {};
+    FU_ITEMS.forEach(function (it) { t[it.k] = fuOn(it); });
+    all[fuToday()] = { t: t, notes: S.fu.notes, waist: S.fu.waist, wt: S.fu.wt, at: new Date().toISOString() };
+    var ok = fuWrite(all);
+    S.fu.msg = ok ? 'اتحفظت متابعة النهاردة، تقدري ترجعي لها في أي وقت.' : 'مقدرتش أحفظ على الموبايل ده. جرّبي ابعتي النتايج لد. أمنية.';
+    render();
+  }
+  function trackerCard() {
+    var hist = S.hist || [], pl = S.plan || {}, st = S.streak || {};
+    var map = {}, first = '';
+    hist.forEach(function (h) { map[h.day] = h; if (!first || h.day < first) first = h.day; });
+    var today = (S.day && S.day.today) || new Date().toISOString().slice(0, 10);
+    var start = (pl.joined_at || '').slice(0, 10) || first || today;
+    if (first && first < start) start = first;
+    var done = 0, cells = '';
+    for (var i = 0; i < 30; i++) {
+      var d = addDays(start, i), h = map[d], isT = d === today, fut = d > today, cls = 'tcell';
+      var inner = '<small>' + (i + 1) + '</small>';
+      if (h && Number(h.pct) >= 70) { cls += ' win'; done++; inner = berry('lg'); }
+      else if (h) { cls += ' part'; inner = '<b>✓</b>'; }
+      else if (isT && st.today_done) { cls += ' part'; inner = '<b>✓</b>'; }
+      if (isT) cls += ' today'; if (fut) cls += ' fut';
+      cells += '<div class="' + cls + '" title="' + esc(fmt(d)) + '">' + inner + '</div>';
+    }
+    return '<div class="card tracker"><h3>تحدي الـ ٣٠ يوم</h3>' +
+      '<p><b>' + done + '</b> فراولة من ٣٠ يوم. كل يوم تقفليه بـ ٧٠٪ أو أكتر بتاخدي فراولة.</p>' +
+      '<div class="tgrid">' + cells + '</div></div>';
+  }
+
+  function viewFollowup() {
+    if (!S.fu) fuInit();
+    var f = S.fu, p = fuPrev() || {};
+    var out = back('رجوع', 'go:home') +
+      '<section class="hero"><span class="badge">متابعة النهاردة</span><h1>' + esc((S.plan && S.plan.name) || '') + '، عاملة إيه النهاردة؟</h1>' +
+      '<div class="meta"><span class="pill">' + esc(weekdayAr(fuToday())) + ' ' + esc(fmt(fuToday())) + '</span></div></section>' +
+      '<div class="card"><h3>التزامك النهاردة</h3><p>علّمي على اللي عملتيه.</p><div class="meals" style="margin-top:8px">';
+    FU_ITEMS.forEach(function (it) {
+      var on = fuOn(it), lock = it.meal && fuMealIdx(it) >= 0 && S.streak && S.streak.today_done;
+      out += '<div class="mealrow' + (on ? ' on' : '') + '"><button class="tick' + (on ? ' on' : '') + '" data-act="futick" data-val="' + it.k + '"' + (lock ? ' disabled' : '') + ' aria-label="' + esc(it.t) + '">' +
+        (on ? '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>' : '') +
+        '</button><span class="meal-t"><b>' + esc(it.t) + '</b></span></div>';
+    });
+    out += '</div><p style="margin-top:8px"><b>الالتزام في تسجيل اليوم: ' + fuPercent() + '%</b> · من ٦ بنود، ومش تقييم طبي.</p></div>' +
+      '<div class="card"><h3>قياساتك</h3><p>اكتبي اللي اتغير عن آخر مرة سجلتي فيها.</p>' +
+      '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0">' +
+        '<label class="field"><span class="lbl">الخصر (سم)</span><input id="fu-waist" class="input" dir="ltr" inputmode="decimal" placeholder="90" value="' + esc(f.waist) + '"></label>' +
+        '<label class="field"><span class="lbl">الوزن (كجم)</span><input id="fu-wt" class="input" dir="ltr" inputmode="decimal" placeholder="75" value="' + esc(f.wt) + '"></label></div>';
+    var dw = fuDelta(f.waist, p.waist), dk = fuDelta(f.wt, p.wt);
+    if (dw || dk) out += '<p>عن آخر متابعة: ' + (dw ? 'الخصر ' + esc(dw) + ' سم' : '') + (dw && dk ? ' · ' : '') + (dk ? 'الوزن ' + esc(dk) + ' كجم' : '') + '</p>';
+    else if (p.waist || p.wt) out += '<p>آخر متابعة: ' + (p.waist ? 'خصر ' + esc(p.waist) + ' سم ' : '') + (p.wt ? 'وزن ' + esc(p.wt) + ' كجم' : '') + '</p>';
+    out += '</div>' +
+      '<div class="card"><h3>ملاحظاتك</h3><label class="field"><textarea id="fu-notes" class="input" style="height:96px;padding:10px;line-height:1.7" placeholder="أي حاجة حابة د. أمنية تعرفها: تعب، جوع، أكل خارج، نوم...">' + esc(f.notes) + '</textarea></label>' +
+      '<button class="cta sm wa" style="display:flex;align-items:center;justify-content:center;gap:7px" data-act="funotes">' + ICO.wa + 'ابعتي الملاحظات على واتساب</button></div>';
+    if (f.msg) out += '<div class="alert" style="background:var(--pale);color:var(--ink)">' + esc(f.msg) + '</div>';
+    var closed = !!(S.streak && S.streak.today_done);
+    out += trackerCard();
+    out += closed ? '<div class="streak-done" style="margin-bottom:9px">' + berry('lg') + '<span>اليوم اتقفل. برافو عليكي!</span></div>'
+      : '<button class="cta" style="margin-bottom:8px" data-act="close"' + (S.busy ? ' disabled' : '') + '>خلّصت يومي النهاردة ✓</button>';
+    out += '<p class="foot">الزر بيفتح ملخص في واتساب. راجعيه وابعتيه لو حابة، مفيش إرسال تلقائي.</p><button class="cta wa" style="display:flex;align-items:center;justify-content:center;gap:7px" data-act="fusend">' + ICO.wa + 'ابعتي ده لد. أمنية على واتساب</button>' +
+      '<button class="cta ghost" style="margin-top:8px" data-act="fusave">احفظي لوقت تاني</button>';
+    var all = fuAll(), days = Object.keys(all).sort().reverse().slice(0, 7);
+    if (days.length) {
+      out += '<div class="sechead" style="margin-top:14px"><h2>متابعاتي المحفوظة</h2><span>SAVED</span></div>';
+      days.forEach(function (d) {
+        var e = all[d], n = 0; FU_ITEMS.forEach(function (it) { if (e.t && e.t[it.k]) n++; });
+        out += '<div class="card"><b>' + esc(weekdayAr(d)) + ' ' + esc(fmt(d)) + '</b><p>التزام ' + n + ' من ' + FU_ITEMS.length +
+          (e.waist ? ' · خصر ' + esc(e.waist) : '') + (e.wt ? ' · وزن ' + esc(e.wt) : '') + (e.notes ? '<br>' + esc(e.notes) : '') + '</p></div>';
+      });
+      out += '<p class="foot">المتابعات المحفوظة بتتخزن على الموبايل ده بس.</p>';
+    }
+    return out;
+  }
+
+  function renderInner() {
+    var el = $('app');
+    if (!el) return;
+    if (S.busy && S.view === 'loading') { el.innerHTML = '<div class="spinner"></div>'; return; }
+    var v = S.view;
+    if (v === 'gate') el.innerHTML = viewGate();
+    else if (v === 'login') el.innerHTML = viewLogin();
+    else if (v === 'expired') el.innerHTML = viewExpired();
+    else if (v === 'case') el.innerHTML = viewCase();
+    else if (v === 'material') el.innerHTML = viewMaterial();
+    else if (v === 'plan') el.innerHTML = viewPlan();
+    else if (v === 'past') el.innerHTML = viewPast();
+    else if (v === 'day') el.innerHTML = viewDay();
+    else if (v === 'section') el.innerHTML = viewSection();
+    else if (v === 'system') el.innerHTML = viewSystem();
+    else if (v === 'followup') el.innerHTML = viewFollowup();
+    else if (v === 'exercise') el.innerHTML = viewExercise();
+    else if (v === 'fibro') el.innerHTML = viewFibro();
+    else el.innerHTML = viewHome();
+  }
+
+  /* in-app back button */
+  var H = { key: '', ready: false, popping: false };
+  function hState() { return { nv: 1, view: S.view, sec: S.sec, sys: S.sys, viewDay: S.viewDay, vArea: S.vArea }; }
+  function hKey() { return [S.view, S.sec, S.sys, S.viewDay].join('|'); }
+  var PUBLIC_VIEWS = { gate: 1, login: 1, expired: 1 };
+  function render() {
+    renderInner();
+    reminderTick();
+    try {
+      if (S.view === 'loading') return;
+      var k = hKey();
+      if (!H.ready) {
+        H.ready = true; H.key = k;
+        history.replaceState({ nv: 1, base: 1 }, '');
+        history.pushState(hState(), '');
+        return;
+      }
+      if (H.popping) { H.popping = false; H.key = k; return; }
+      if (k !== H.key) { H.key = k; history.pushState(hState(), ''); }
+    } catch (e) {}
+  }
+  window.addEventListener('popstate', function (ev) {
+    var st = ev.state;
+    if (!st || !st.nv) return;
+    if (st.base || ((st.view === 'gate' || st.view === 'login') && S.session && S.plan)) { try { history.pushState(hState(), ''); } catch (e) {} return; }
+    var needs = !PUBLIC_VIEWS[st.view];
+    H.popping = true;
+    if (needs && !(S.session && S.plan)) { S.view = 'gate'; }
+    else { S.view = st.view; S.sec = st.sec; S.sys = st.sys; S.viewDay = st.viewDay; S.vArea = st.vArea || ''; S.vId = ''; }
+    S.err = ''; S.busy = false;
+    renderInner(); H.key = hKey(); H.popping = false;
+    window.scrollTo(0, 0);
+  });
+
+  function setBusy(on) { S.busy = on; render(); }
+  function go(v) { S.view = v; S.err = ''; S.busy = false; render(); window.scrollTo(0, 0); }
+
+  /* ---------- data ---------- */
+  function loadAll(s) {
+    return keepFresh(s).then(function (sess) {
+      S.session = sess;
+      return myPlan(sess.token).then(function (plan) {
+        S.plan = plan || {};
+        if (S.plan.expired || (S.plan.expires_at && new Date(S.plan.expires_at).getTime() <= Date.now())) { S.view = 'expired'; return null; }
+        return Promise.all([
+          myDay(sess.token).then(function (d) { S.day = d || {}; }).catch(function () { S.day = S.day || {}; }),
+          myStreak(sess.token).then(function (st) { S.streak = st || {}; }).catch(function () { S.streak = S.streak || {}; }),
+          api('/rest/v1/nova_checkins?uid=eq.' + sess.uid + '&select=day,pct,award&order=day.desc', { token: sess.token })
+            .then(function (h) { S.hist = h || []; }).catch(function () { S.hist = []; })
+        ]);
+      });
+    });
+  }
+
+  function afterLogin(sess) {
+    S.session = sess;
+    S.case = readCase(sess);
+    saveSession(sess);
+    return loadAll(sess).then(function () {
+      S.busy = false;
+      if (S.view !== 'expired') S.view = FIBRO_LINK ? 'fibro' : S.case ? 'home' : 'case';
+      render();
+      window.scrollTo(0, 0);
+    });
+  }
+
+  function normPhone(v) {
+    var s = western(String(v || '')).replace(/[^0-9]/g, '');
+    if (s.indexOf('0020') === 0) s = s.slice(2);
+    if (s.indexOf('20') === 0 && s.length > 11) s = '0' + s.slice(2);
+    if (s.length === 10 && s.charAt(0) === '1') s = '0' + s;
+    return s;
+  }
+
+  function pwFor(ph) {
+    var msg = 'nova-followup:' + ph + ':v1';
+    try {
+      if (window.crypto && window.crypto.subtle && window.TextEncoder) {
+        return window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(msg)).then(function (buf) {
+          var b = new Uint8Array(buf), s = '';
+          for (var i = 0; i < b.length; i++) s += ('0' + b[i].toString(16)).slice(-2);
+          return 'Nv' + s.slice(0, 30) + 'a9';
+        });
+      }
+    } catch (e) {}
+    var h = 5381;
+    for (var j = 0; j < msg.length; j++) h = ((h * 33) ^ msg.charCodeAt(j)) >>> 0;
+    return 'Nv' + h.toString(36) + msg.length + 'a9';
+  }
+
+  function doEnter() {
+    if (S.busy) return;
+    var nm = ($('nm') && $('nm').value || '').trim();
+    var ph = normPhone($('ph') && $('ph').value || '');
+    S.name = nm; S.phone = ph;
+    if (nm.length < 2 || nm.length > 80) { S.err = 'اكتبي اسمك كامل.'; render(); return; }
+    if (!/^01[0-9]{9}$/.test(ph)) { S.err = 'رقم الموبايل لازم ١١ رقم ويبدأ بـ 01.'; render(); return; }
+    S.err = ''; setBusy(true);
+    var email = ph + '@' + MAIL;
+    pwFor(ph).then(function (pw) {
+      return signIn(email, pw).catch(function () { return signUpEmail(email, pw); });
+    }).then(function (sess) {
+      return quickJoin(nm, ph, sess.token).then(function () { return afterLogin(sess); });
+    }).catch(function (e) { S.busy = false; S.err = arabicError(e && e.message); render(); });
+  }
+
+  function refreshAfterAction() {
+    return loadAll(S.session).then(function () { S.busy = false; render(); })
+      .catch(function () { S.busy = false; render(); });
+  }
+
+  function toggleTick(slot) {
+    if (!S.session || !S.day || !S.day.today) return;
+    var uid = S.session.uid, today = S.day.today;
+    var ticks = (S.streak && S.streak.ticks) || [];
+    var on = ticks.indexOf(slot) >= 0;
+    var url = '/rest/v1/nova_ticks?uid=eq.' + uid + '&day=eq.' + today + '&slot=eq.' + slot;
+    var p = on ? api(url, { method: 'DELETE', token: S.session.token })
+               : api('/rest/v1/nova_ticks', { method: 'POST', body: { uid: uid, day: today, slot: slot }, token: S.session.token });
+    S.busy = true;
+    p.then(function () { return refreshAfterAction(); })
+      .catch(function (e) { S.busy = false; S.err = arabicError(e && e.message); render(); });
+  }
+
+  function closeDay() {
+    setBusy(true);
+    rpc('nova_checkin', {}, S.session.token)
+      .then(function () { return refreshAfterAction(); })
+      .catch(function (e) { S.busy = false; S.err = arabicError(e && e.message); render(); });
+  }
+
+  function saveWeight() {
+    var w = western($('wt') && $('wt').value || '').replace(',', '.').trim();
+    var m = western($('mu') && $('mu').value || '').replace(',', '.').trim();
+    var wn = Number(w);
+    if (!w || isNaN(wn) || wn < 25 || wn > 400) { S.err = 'اكتبي وزنك بالأرقام (كجم).'; render(); return; }
+    S.err = '';
+    setBusy(true);
+    rpc('nova_set_weight', { p_w: wn, p_m: m ? Number(m) : null }, S.session.token)
+      .then(function () { return refreshAfterAction(); })
+      .catch(function (e) { S.busy = false; S.err = arabicError(e && e.message); render(); });
+  }
+
+  function pickPlan(id) {
+    setBusy(true);
+    rpc('nova_set_plan', { p_id: id }, S.session.token)
+      .then(function () { return refreshAfterAction(); })
+      .catch(function (e) { S.busy = false; S.err = arabicError(e && e.message); render(); });
+  }
+
+  function readCase(sess) {
+    try { var c = sess && sess.uid && localStorage.getItem('nova.member.case.v2.' + sess.uid); return c === 'thinness' || c === 'obesity' ? c : ''; }
+    catch (e) { return ''; }
+  }
+
+  function setCase(v) {
+    if (!S.session || !S.session.uid || (v !== 'thinness' && v !== 'obesity')) return;
+    S.case = v;
+    try { localStorage.setItem('nova.member.case.v2.' + S.session.uid, S.case); } catch (e) {}
+    go('home');
+  }
+
+  function logout() {
+    clearSession();
+    S.session = null; S.plan = null; S.day = null; S.streak = null; S.hist = null;
+    S.name = ''; S.code = ''; S.un = ''; S.pin = ''; S.case = ''; S.fu = null; S.fibroMessage = ''; S.benMsgOn = false; S.codeVerified = false; S.gateSeq++;
+    go('gate');
+  }
+
+  /* ---------- events ---------- */
+  document.addEventListener('click', function (ev) {
+    var t = ev.target.closest ? ev.target.closest('[data-act]') : null;
+    if (!t) return;
+    var act = t.getAttribute('data-act'), val = t.getAttribute('data-val');
+    if (act === 'go:gate') { go('gate'); return; }
+    if (act === 'go:login') { if (S.busy) return; S.gateSeq++; S.code = ''; S.codeVerified = false; go('login'); return; }
+    if (act === 'change-code') { if (S.busy) return; S.gateSeq++; S.code = ''; S.codeVerified = false; go('gate'); if ($('cd')) $('cd').focus(); return; }
+    if (act === 'go:home') { go('home'); return; }
+    if (act === 'go:plan') { go('plan'); return; }
+    if (act === 'go:past') { go('past'); return; }
+    if (act === 'go:material') { go('material'); return; }
+    if (act === 'go:case') { go('case'); return; }
+    if (act === 'go:followup') { fuInit(); go('followup'); return; }
+    if (act === 'go:exercise') { S.vArea = S.case === 'thinness' ? 'arms' : 'cardio'; S.vId = ''; go('exercise'); return; }
+    if (act === 'reminder-dismiss') { dismissReminders(); return; }
+    if (act === 'benmsg-ok') { dismissBenefitMsg(); return; }
+    if (act === 'go:fibro') { S.fibroMessage = ''; go('fibro'); return; }
+    if (act === 'fibro-delete') { writeFibro(true); return; }
+    if (act === 'futick') {
+      fuReadInputs();
+      var it = FU_ITEMS.filter(function (x) { return x.k === val; })[0], mi = it && it.meal ? fuMealIdx(it) : -1;
+      if (mi >= 0) { toggleTick(mi); return; }
+      S.fu.t[val] = !S.fu.t[val]; render(); return;
+    }
+    if (act === 'varea') { S.vArea = val; S.vId = ''; render(); return; }
+    if (act === 'vplay') { S.vId = val; render(); return; }
+    if (act === 'fusave') { fuSaveLocal(); return; }
+    if (act === 'fusend') { fuReadInputs(); window.open(wa(fuText()), '_blank'); return; }
+    if (act === 'funotes') {
+      fuReadInputs();
+      if (!S.fu.notes.trim()) { S.fu.msg = 'اكتبي ملاحظاتك الأول.'; render(); return; }
+      window.open(wa('ملاحظات من ' + ((S.plan && S.plan.name) || '') + ' — ' + fuToday() + '\n' + S.fu.notes), '_blank'); return;
+    }
+    if (act === 'case') { setCase(val); return; }
+    if (act === 'login') { doLogin(); return; }
+    if (act === 'tick') { toggleTick(Number(val)); return; }
+    if (act === 'close') { closeDay(); return; }
+    if (act === 'checkin') { closeDay(); return; }
+    if (act === 'weight') { saveWeight(); return; }
+    if (act === 'pickplan') { pickPlan(val); return; }
+    if (act === 'logout') { logout(); return; }
+    if (act === 'sec') { S.sec = val; S.view = 'section'; S.err = ''; render(); window.scrollTo(0, 0); return; }
+    if (act === 'sys') { S.sys = val; S.view = 'system'; S.err = ''; render(); window.scrollTo(0, 0); return; }
+    if (act === 'viewday') { S.viewDay = Number(val); S.view = 'day'; S.err = ''; render(); window.scrollTo(0, 0); return; }
+  });
+
+  document.addEventListener('submit', function (ev) {
+    if (ev.target && ev.target.id === 'fibro-form') { ev.preventDefault(); writeFibro(false); return; }
+    if (ev.target && ev.target.id === 'reminder-form') { ev.preventDefault(); saveReminders(); return; }
+    if (!ev.target || ev.target.id !== 'join-form') return;
+    ev.preventDefault();
+    doEnter();
+  });
+
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Enter') return;
+    var id = ev.target && ev.target.id;
+    if (id === 'lpin' || id === 'lun') { ev.preventDefault(); doLogin(); }
+  });
+
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('#themes .sw') : null;
+    if (b) applyTheme(b.getAttribute('data-theme'));
+  });
+
+  window.setInterval(reminderTick, 15000);
+  document.addEventListener('visibilitychange', reminderTick);
+
+  /* ---------- boot ---------- */
+  applyTheme(readTheme());
+  var sess = readSession();
+  if (sess) {
+    S.session = sess; S.case = readCase(sess); S.un = sess.un || ''; S.pin = sess.pin || '';
+    S.view = 'loading'; S.busy = true; render();
+    loadAll(sess).then(function () {
+      S.busy = false;
+      if (S.view !== 'expired') S.view = FIBRO_LINK ? 'fibro' : S.case ? 'home' : 'case';
+      render();
+    }).catch(function (e) {
+      var msg = String((e && e.message) || '').toLowerCase();
+      if (e && (e.status === 401 || msg.indexOf('jwt') >= 0)) { clearSession(); S.session = null; S.busy = false; go('gate'); }
+      else { S.session = null; S.plan = null; S.busy = false; S.view = 'gate'; S.err = 'مقدرناش نفتح حسابك دلوقتي. اتأكدي من النت وجرّبي تعيدي فتح الصفحة.'; render(); }
+    });
+  } else {
+    render();
+  }
+})();
+</script>
+</body>
+</html>

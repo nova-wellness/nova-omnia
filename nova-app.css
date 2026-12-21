@@ -1,0 +1,256 @@
+/* Nova Wellness — app shell layer (nova-app.css)
+   Adds the app structure on top of the existing Nova pages:
+   an app bar, a home made of coloured cards, and a bottom tab bar.
+   Nothing here replaces the existing content or its own styles. */
+
+:root{
+  --ns-ink:#0d2233;
+  --ns-muted:#5c7183;
+  --ns-bg:#eef4fb;
+  --ns-surface:#ffffff;
+  --ns-line:rgba(13,34,51,.10);
+  --ns-radius:20px;
+  --ns-shadow:0 8px 22px rgba(13,34,51,.07);
+  --ns-shadow-sm:0 3px 10px rgba(13,34,51,.06);
+  --ns-nav-h:76px;
+}
+
+/* ---------- card palette: one tint per family, dark ink on light tint ---------- */
+.c-navy { --bg:#e7eefc; --ink:#12306b; --ac:#2f5fd0; }
+.c-sky  { --bg:#e4f1fb; --ink:#0b3f63; --ac:#1d7bb5; }
+.c-teal { --bg:#e1f4f3; --ink:#0b4f52; --ac:#17888c; }
+.c-leaf { --bg:#e6f5e9; --ink:#14532d; --ac:#2f8f52; }
+.c-gold { --bg:#fdf2d6; --ink:#6b4a05; --ac:#c08b1e; }
+.c-amber{ --bg:#fdeadb; --ink:#6d3208; --ac:#c96a20; }
+.c-rose { --bg:#fde7ee; --ink:#7a1136; --ac:#c2416f; }
+.c-lilac{ --bg:#efe9fd; --ink:#3f2477; --ac:#6d47c9; }
+.c-sand { --bg:#f7f1e2; --ink:#4a3b1c; --ac:#a9873f; }
+.c-slate{ --bg:#eaeef3; --ink:#26333f; --ac:#4b6478; }
+
+body.nova-shell{
+  background:
+    radial-gradient(1100px 480px at 85% -8%, #e2eefb 0%, rgba(226,238,251,0) 60%),
+    radial-gradient(900px 420px at 5% 4%, #eaf3f9 0%, rgba(234,243,249,0) 55%),
+    #f4f8fc;
+  color:var(--ns-ink);
+  padding-bottom:calc(var(--ns-nav-h) + env(safe-area-inset-bottom, 0px) + 18px);
+}
+
+/* the old top navigation gives way to the app bar + tab bar */
+body.nova-shell > .wrap > header.bnav{ display:none !important; }
+
+/* ---------- app bar ---------- */
+.ns-bar{
+  position:sticky; top:0; z-index:60;
+  display:flex; align-items:center; gap:10px;
+  padding:12px 16px calc(12px + env(safe-area-inset-top,0px)/2);
+  background:rgba(255,255,255,.86);
+  backdrop-filter:saturate(150%) blur(12px);
+  -webkit-backdrop-filter:saturate(150%) blur(12px);
+  border-bottom:1px solid var(--ns-line);
+}
+.ns-bar .ns-mark{
+  width:36px;height:36px;border-radius:12px;flex:0 0 auto;
+  display:grid;place-items:center;
+  background:linear-gradient(150deg,#12306b,#1d7bb5);
+  color:#fff;font-weight:800;font-size:17px;font-family:"Cairo",serif;
+}
+.ns-bar .ns-brand{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.ns-bar .ns-brand b{font-size:14.5px;letter-spacing:.4px}
+.ns-bar .ns-brand span{font-size:11.5px;color:var(--ns-muted)}
+.ns-bar .ns-bar-act{margin-inline-start:auto;display:flex;gap:8px}
+.ns-bar .ns-ico-btn{
+  width:36px;height:36px;border-radius:12px;border:1px solid var(--ns-line);
+  background:#fff;display:grid;place-items:center;color:var(--ns-ink);cursor:pointer;
+}
+.ns-bar .ns-ico-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- screens ---------- */
+.ns-screen{display:none}
+body.ns-on-screen .ns-home{display:none}
+.ns-screen.is-on{display:block;animation:ns-in .18s ease-out}
+@keyframes ns-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.ns-shead{
+  display:flex;align-items:center;gap:10px;
+  padding:6px 4px 12px;
+}
+.ns-back{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--ns-line);background:#fff;color:var(--ns-ink);
+  border-radius:999px;padding:8px 14px 8px 10px;font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer;
+  box-shadow:var(--ns-shadow-sm);
+}
+.ns-back svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.ns-shead h2{margin:0;font-size:16px;font-weight:800}
+
+/* the moved-in content keeps its own look, only spacing is tidied */
+.ns-screen > section, .ns-screen > div, .ns-screen > .list{margin:0 0 14px}
+.ns-screen .biz-hero, .ns-screen .hsec, .ns-screen .biz-sec, .ns-screen .usec, .ns-screen .tgrid,
+.ns-screen .ihero, .ns-screen .members, .ns-screen .bform, .ns-screen .tasb, .ns-screen .adh,
+.ns-screen .fsec, .ns-screen .faq, .ns-screen .offer, .ns-screen .slogan{ border-radius:var(--ns-radius); }
+
+/* ---------- home ---------- */
+.ns-home{padding:14px 14px 0;max-width:760px;margin:0 auto}
+.ns-hero{
+  position:relative;overflow:hidden;
+  border-radius:26px;padding:22px 20px 20px;color:#eaf3ff;
+  background:linear-gradient(150deg,#0f2a4d 0%,#164a7a 48%,#1d7bb5 100%);
+  box-shadow:0 16px 34px rgba(13,42,77,.22);
+}
+.ns-hero:after{
+  content:"";position:absolute;inset:auto -40px -70px auto;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.20),rgba(255,255,255,0) 70%);
+}
+.ns-hero .ns-hero-k{font-size:12px;letter-spacing:.6px;opacity:.82}
+.ns-hero h1{margin:6px 0 6px;font-size:24px;line-height:1.35;font-weight:800;color:#fff}
+.ns-hero p{margin:0 0 16px;font-size:13.5px;line-height:1.75;color:rgba(234,243,255,.9);max-width:34ch}
+.ns-hero .ns-hero-cta{display:flex;flex-wrap:wrap;gap:9px;position:relative;z-index:1}
+.ns-hero a{
+  display:inline-flex;align-items:center;gap:7px;text-decoration:none;
+  border-radius:14px;padding:11px 16px;font-size:13.5px;font-weight:800;
+}
+.ns-hero a.pri{background:#fff;color:#12306b}
+.ns-hero a.sec{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.32)}
+.ns-hero a svg{width:17px;height:17px}
+
+.ns-sec-title{display:flex;align-items:baseline;gap:8px;margin:22px 4px 12px}
+.ns-sec-title h2{margin:0;font-size:16.5px;font-weight:800}
+.ns-sec-title span{font-size:11.5px;color:var(--ns-muted);letter-spacing:.4px}
+
+.ns-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.ns-card{
+  position:relative;display:flex;flex-direction:column;gap:8px;
+  text-align:start;text-decoration:none;
+  background:var(--bg,#fff);color:var(--ink,#0d2233);
+  border:1px solid rgba(13,34,51,.055);
+  border-radius:18px;padding:14px 14px 15px;cursor:pointer;
+  box-shadow:var(--ns-shadow-sm);
+  transition:transform .14s ease, box-shadow .14s ease;
+  font-family:inherit;min-height:104px;
+}
+.ns-card:active{transform:scale(.985)}
+.ns-card .ic{
+  width:36px;height:36px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(255,255,255,.78);color:var(--ac,#12306b);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.6);
+}
+.ns-card .ic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+.ns-card b{font-size:14.5px;font-weight:800;line-height:1.35}
+.ns-card small{font-size:11.5px;line-height:1.5;opacity:.78;font-weight:600}
+.ns-card .go{
+  margin-top:auto;font-size:11.5px;font-weight:800;opacity:.8;display:flex;align-items:center;gap:5px;
+}
+.ns-card .go svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ns-card.wide{grid-column:1 / -1;min-height:0;flex-direction:row;align-items:center;gap:12px}
+.ns-card.wide .txt{display:flex;flex-direction:column;gap:3px}
+.ns-card.wide .go{margin:0 0 0 auto}
+
+.ns-trust{display:flex;flex-wrap:wrap;gap:7px;margin:16px 2px 6px}
+.ns-trust span{
+  font-size:11.5px;font-weight:700;color:#20455f;background:#fff;
+  border:1px solid var(--ns-line);border-radius:999px;padding:7px 11px;
+}
+
+/* ---------- bottom tab bar ---------- */
+.ns-tabs{
+  position:fixed;left:0;right:0;bottom:0;z-index:70;
+  display:grid;grid-template-columns:repeat(5,1fr);
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(14px);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);
+  border-top:1px solid var(--ns-line);
+  padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px));
+  box-shadow:0 -6px 20px rgba(13,34,51,.06);
+}
+.ns-tab{
+  border:0;background:none;font-family:inherit;cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;gap:4px;
+  padding:4px 2px;color:#7d8fa0;font-size:10.5px;font-weight:700;
+}
+.ns-tab svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ns-tab.on{color:#12306b}
+.ns-tab.on .pill{background:#e7eefc}
+.ns-tab .pill{width:38px;height:26px;border-radius:999px;display:grid;place-items:center}
+
+@media (min-width:760px){
+  .ns-grid{grid-template-columns:repeat(3,1fr)}
+  .ns-hero h1{font-size:28px}
+}
+
+/* keep the old modal-ish blocks out of the flow; their scripts still run */
+.ns-hidden{display:none !important}
+
+/* contrast guards against the page's own theme styles */
+.ns-card .txt{display:flex;flex-direction:column;gap:3px}
+.ns-card b{color:var(--ink) !important;opacity:1}
+.ns-card small{color:var(--ink) !important;opacity:.72}
+.ns-hero h1{color:#fff !important}
+.ns-hero p{color:rgba(234,243,255,.93) !important}
+.ns-hero .ns-hero-k{color:rgba(234,243,255,.85) !important}
+.ns-sec-title h2{color:#0d2233 !important}
+body.nova-shell{background:#f4f8fc !important}
+body.nova-shell .wrap{background:transparent !important}
+.ns-trust span{color:#20455f !important}
+.ns-back span{color:#0d2233 !important}
+.ns-shead h2{color:#0d2233 !important}
+
+/* inner screens: force a light, readable surface inside every screen.
+   The page's own rules use section[data-c] … !important, so these match that weight. */
+html body .ns-screen section[data-c] .hplan,
+html body .ns-screen section[data-c] .hmeal,
+html body .ns-screen section[data-c] .hitem,
+html body .ns-screen section[data-c] .ncard,
+html body .ns-screen section[data-c] .cl,
+html body .ns-screen section[data-c] .fcard,
+html body .ns-screen section[data-c] .payrow,
+html body .ns-screen section[data-c] .chk li,
+html body .ns-screen section[data-c] .acc details,
+html body .ns-screen section[data-c] .hintro,
+html body .ns-screen section[data-c] .hchips,
+html body .ns-screen section[data-c] .contact-card,
+html body .ns-screen section[data-c] .hnote,
+html body .ns-screen section[data-c] .hsteps,
+html body .ns-screen section[data-c] .hmeals,
+html body .ns-screen section[data-c] .htwo > div,
+html body .ns-screen .hsec,
+html body .ns-screen .hsec .hplan,
+html body .ns-screen .hsec .hmeal,
+html body .ns-screen .hsec .hitem,
+html body .ns-screen .biz-sec,
+html body .ns-screen .usec,
+html body .ns-screen .tgrid,
+html body .ns-screen .members,
+html body .ns-screen .bform,
+html body .ns-screen .tasb,
+html body .ns-screen .adh,
+html body .ns-screen .fsec,
+html body .ns-screen .faq,
+html body .ns-screen .offer{
+  background:#ffffff !important;
+  background-image:none !important;
+  border-color:rgba(13,34,51,.10) !important;
+  color:#0d2233 !important;
+}
+html body .ns-screen section[data-c] .hplan,
+html body .ns-screen section[data-c] .hmeal,
+html body .ns-screen section[data-c] .hitem,
+html body .ns-screen section[data-c] .ncard,
+html body .ns-screen section[data-c] .fcard,
+html body .ns-screen section[data-c] .payrow,
+html body .ns-screen section[data-c] .chk li,
+html body .ns-screen section[data-c] .acc details{
+  background:#f5f8fc !important;
+}
+html body .ns-screen section[data-c] .hplan *,
+html body .ns-screen section[data-c] .hmeal *,
+html body .ns-screen section[data-c] .hitem *,
+html body .ns-screen section[data-c] .ncard *,
+html body .ns-screen section[data-c] .hintro *,
+html body .ns-screen section[data-c] .hsec h2,
+html body .ns-screen section[data-c] .hsec h3,
+html body .ns-screen section[data-c] .hsec p{
+  color:#0d2233 !important;
+}
+html body .ns-screen .hmeal span,
+html body .ns-screen .hitem p{ opacity:.85 }

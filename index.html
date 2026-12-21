@@ -1,0 +1,1529 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="sky">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#58b6e6" />
+<title>كورسات نوفا ويلنس — Nova Wellness</title>
+<meta name="description" content="كورسات نوفا ويلنس مع الدكتورة أمنية: متابعة خاصة وأنظمة على مقاس كل حالة." />
+<link rel="icon" href="./icon.svg" />
+<link rel="apple-touch-icon" sizes="180x180" href="./nova-icon-180.png" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="نوفا ويلنس" />
+<link rel="stylesheet" href="./nova.css?v=16" />
+<link rel="stylesheet" href="./nova-img-plan.css?v=1" />
+<link rel="stylesheet" href="./nova-img-how.css?v=1" />
+<link rel="stylesheet" href="./nova-app.css?v=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+
+
+
+
+
+<style id="nova-games">/* ===== ألعاب ذكاء: قسم الألعاب ===== */
+.gtabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.gtab{border:1.5px solid rgba(var(--sc-rgb),.35);background:var(--c-card);color:var(--sc-deep);font-family:inherit;
+  font-size:12.5px;font-weight:800;padding:8px 12px;border-radius:999px;cursor:pointer}
+.gtab.is-on{background:linear-gradient(135deg,var(--sc),var(--sc-deep));color:#fff;border-color:transparent}
+.gpane[hidden]{display:none}
+.ghint{margin:0 0 10px;font-size:12.5px;line-height:1.95;color:var(--c-ink)}
+.ghint b{color:var(--sc-deep)}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:0 0 12px}
+.mcard{aspect-ratio:1/1;border-radius:14px;border:1.5px solid rgba(var(--sc-rgb),.35);
+  background:linear-gradient(160deg,#fff,rgba(var(--sc-rgb),.18));font-size:22px;line-height:1;
+  display:grid;place-items:center;cursor:pointer;padding:0;font-family:inherit;color:transparent}
+.mcard.on{background:#fff;color:inherit;border-color:rgba(var(--sc-rgb),.7)}
+.mcard.ok{background:rgba(var(--sc-rgb),.24);color:inherit;border-style:solid;cursor:default}
+.pseq{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin:0 0 12px}
+.pseq span{width:44px;height:44px;border-radius:13px;background:#fff;border:1.5px solid rgba(var(--sc-rgb),.35);
+  display:grid;place-items:center;font-size:21px}
+.pseq span.q{border-style:dashed;color:var(--sc-deep);font-weight:800;font-size:19px}
+.poptions{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:0 0 6px}
+.popt{min-height:52px;border-radius:14px;border:1.5px solid rgba(var(--sc-rgb),.35);background:#fff;color:var(--c-ink);
+  font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;padding:6px 8px;line-height:1.5}
+.popt.good{border-color:#2c6821;background:rgba(87,168,69,.20)}
+.popt.bad{border-color:#c94a3a;background:rgba(239,107,90,.16)}
+.popt[disabled]{cursor:default}
+.gnote{margin:8px 0 0;font-size:11.5px;line-height:1.85;color:var(--c-mut)}
+
+/* اللوتس بألوانها الأصلية: أزرق وأصفر ولبني (شيل الفيلتر الوردي القديم) */
+.bnav-brand img, .biz-hero-logo{filter:none !important}
+.flist.no li::before{content:"×";background:rgba(201,74,58,.14);color:#a8332a}
+</style>
+<style id="nova-followup-tiles">
+#tiles .tile[data-case]{background:linear-gradient(155deg,#fffdf7,var(--case-fill) 85%) !important;border-color:var(--case-line) !important;box-shadow:0 5px 12px #08182755 !important}
+#tiles .tile[data-case] b,#tiles .tile[data-case] span{color:var(--case-ink) !important;text-shadow:none !important}
+#tiles .tile[data-case] svg,#tiles .tile[data-case] svg *{stroke:var(--case-ink) !important;color:var(--case-ink) !important;filter:none}
+#tiles .tile[data-case]:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#tiles [data-case="fibro"]{--case-fill:#ffe074;--case-line:#eeac16;--case-ink:#533300}
+#tiles [data-case="pcos"]{--case-fill:#a9e9bd;--case-line:#4dae79;--case-ink:#123e29}
+#tiles [data-case="insulin"]{--case-fill:#ffaaa3;--case-line:#ec706b;--case-ink:#591620}
+#tiles [data-case="sleep"]{--case-fill:#d5c6ff;--case-line:#b097e3;--case-ink:#34245c}
+#tiles [data-case="calm"]{--case-fill:#a5e7e7;--case-line:#56b7ba;--case-ink:#123c43}
+#tiles [data-case="anemia"]{--case-fill:#ffcba0;--case-line:#e89350;--case-ink:#572c13}
+#tiles [data-case="member"]{--case-fill:#f3bcd8;--case-line:#d885b0;--case-ink:#4a1637;grid-column:1/-1}
+</style>
+<style id="nova-benefits-msg">
+#benmsg{margin:0 0 16px;text-align:start}
+#benmsg[hidden]{display:none}
+#benmsg .bn-in{display:flex;gap:10px;align-items:flex-start;background:linear-gradient(165deg,#fffdf8,#eef7ff 62%,#fdeef5) !important;border:1px solid rgba(47,143,196,.3) !important;border-radius:20px;padding:13px 13px 12px;box-shadow:0 14px 30px -22px rgba(9,40,66,.6);animation:bnIn .45s ease both}
+@keyframes bnIn{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+#benmsg .bn-av{flex:0 0 38px;width:38px;height:38px;border-radius:50%;background:#fff;display:block;object-fit:contain;padding:3px;box-shadow:0 0 0 1px rgba(47,143,196,.35)}
+#benmsg .bn-k{display:inline-block;font-size:10.5px;font-weight:800;color:#1f5f86 !important;background:rgba(47,143,196,.12);border:1px solid rgba(47,143,196,.24);border-radius:999px;padding:2px 9px}
+#benmsg .bn-t{display:block;margin:7px 0 0;font-size:15px;font-weight:800;color:#0d3a63 !important;line-height:1.55}
+#benmsg .bn-list{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:5px}
+#benmsg .bn-list li{position:relative;padding-inline-start:21px;font-size:13.5px;font-weight:700;color:#16394f !important;line-height:1.65}
+#benmsg .bn-list li::before{content:"\2713";position:absolute;inset-inline-start:0;top:0;color:#1f7a4d !important;font-weight:800}
+#benmsg .bn-f{display:flex;align-items:center;gap:8px;margin-top:11px;flex-wrap:wrap}
+#benmsg .bn-b{display:inline-block;text-decoration:none;font-size:13px;font-weight:800;color:#fff !important;background:#2f8fc4 !important;border-radius:999px;padding:9px 15px}
+#benmsg .bn-x{font:inherit;font-size:13px;font-weight:800;color:#0d3a63 !important;background:#fff !important;border:1.5px solid rgba(47,143,196,.42);border-radius:999px;padding:8px 15px;cursor:pointer}
+#benmsg .bn-x:focus-visible,#benmsg .bn-b:focus-visible{outline:3px solid #a26100;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){#benmsg .bn-in{animation:none}}
+@media (max-width:420px){#benmsg .bn-av{flex-basis:32px;width:32px;height:32px}#benmsg .bn-t{font-size:14.5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="bnav">
+  <div class="bnav-in">
+    <a class="bnav-brand" href="#top">
+      <img src="./icon.svg" alt="" />
+      <span>نوفا ويلنس<small>كورسات ومتابعة تغذية</small></span>
+    </a>
+    <nav class="bnav-links" aria-label="أقسام الموقع">
+      <a href="#tiles">اللي بنقدمه</a>
+      <a href="#courses">الكورسات</a>
+      <a href="#how">إزاي بنشتغل</a>
+      <a href="#aware">التوعية</a>
+      <a href="#booking">الحجز</a>
+    </nav>
+    <a class="bnav-wa" href="https://wa.me/201060713242" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.24-6.16-3.48-8.4"/></svg><span>واتساب</span></a>
+    <button class="bnav-burger" id="bnavBurger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="bnavLinks"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<section class="biz-hero" id="top" data-c="sky">
+<section class="benmsg" id="benmsg" hidden aria-labelledby="benmsg-t">
+  <div class="bn-in">
+    <img class="bn-av" src="./icon.svg" alt="" aria-hidden="true">
+    <div>
+      <span class="bn-k">رسالة من د. أمنية</span>
+      <b class="bn-t" id="benmsg-t">إيه اللي بيوصلك لما تختاري نوفا ويلنس؟</b>
+      <ul class="bn-list">
+        <li>متابعة شخصية مع د. أمنية</li>
+        <li>نظام على مقاس حالتك</li>
+        <li>دعم واتساب طول المتابعة</li>
+        <li>أي كورس معاه متابعة مجانًا</li>
+      </ul>
+      <div class="bn-f">
+        <a class="bn-b" id="benmsgGo" href="#services">شوفي الكورسات والمتابعة</a>
+        <button class="bn-x" id="benmsgX" type="button">تمام</button>
+      </div>
+    </div>
+  </div>
+</section>
+  <img class="biz-hero-logo" src="./icon.svg" alt="نوفا ويلنس" />
+  <h1>نوفا ويلنس</h1>
+  <p class="tag">كورسات ومتابعة تغذية أونلاين</p>
+  <span class="biz-badge">أونلاين من أي مكان · متابعة على واتساب</span>
+  <p class="biz-lead">أربع كورسات، ومتابعة أونلاين، وصفحات توعية — كل حاجة واضحة من الأول: السعر، واللي هتاخديه، وإزاي تبدأي.</p>
+  <div class="cta-row">
+    <a class="btn-wa" href="https://wa.me/201060713242" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.24-6.16-3.48-8.4"/></svg><span>كلّميني على واتساب</span></a>
+    <a class="btn-soft" href="#courses">شوفي الكورسات</a>
+  </div>
+
+
+  <div class="hero-sec">
+    <a class="hsec-btn" href="#usage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H10a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H5.5A1.5 1.5 0 0 1 4 15.5v-10Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H14a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h4.5a1.5 1.5 0 0 0 1.5-1.5v-10Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>طريقة استخدام الكورس</span></a>
+    <a class="hsec-btn" href="#online"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4 9 9 0 0 1-3.7-.8L3 21l1.9-5.3a8.2 8.2 0 0 1-1-4A8.4 8.4 0 0 1 12.5 3 8.4 8.4 0 0 1 21 11.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="8.6" cy="11.4" r="1.1" fill="currentColor"/><circle cx="12.5" cy="11.4" r="1.1" fill="currentColor"/><circle cx="16.4" cy="11.4" r="1.1" fill="currentColor"/></svg><span>كيفية حجز المتابعات الأونلاين</span></a>
+  </div>
+
+  <div class="inst-top">
+    <a class="inst-main" id="installBtnTop" href="./install.html" style="text-decoration:none">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4-4m4 4l4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>ثبّتي التطبيق</span>
+    </a>
+    <button class="inst-ios" id="instIosBtn" type="button" aria-expanded="false" aria-controls="instIosPanel">كيفية تثبيت التطبيق على آيفون</button>
+    <div class="inst-ios-panel" id="instIosPanel" hidden>
+      <ol>
+        <li>افتحي اللينك على متصفح <b>Safari</b>. لو فتحتيه من انستجرام أو فيسبوك، دوسي على النقط التلاتة فوق واختاري «فتح في Safari» — التثبيت مش بيشتغل من جوه المتصفح اللي جوه التطبيقات دي.</li>
+        <li>دوسي على زرار <b>المشاركة</b> (المربع اللي فيه سهم لفوق) تحت في النص.</li>
+        <li>انزلي شوية في القايمة واختاري <b>إضافة إلى الشاشة الرئيسية</b>.</li>
+        <li>دوسي <b>إضافة</b> فوق على اليمين، وهتلاقي أيقونة نوفا على شاشتك.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+<div class="trust">
+    <span>متابعة شخصية مع د. أمنية</span>
+    <span>نظام على مقاس حالتك</span>
+    <span>دعم واتساب طول المتابعة</span>
+    <span>أي كورس معاه متابعة مجانًا</span>
+  </div>
+<div class="biz-sec" id="services">
+  <div class="biz-sec-head">
+    <div>
+      <span class="biz-kicker">اللي بنقدمه</span>
+      <h2>اختاري من هنا</h2>
+      <p class="sub">الكورسات والمتابعة، وصفحات التوعية، والأدوات اللي جوه التطبيق</p>
+    </div>
+  </div>
+</div>
+<section class="tgrid" id="tiles" data-c="blue">
+  <a class="tile" data-case="member" href="./members.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg><b>متابعتك مع د. أمنية</b><span>دخول بكود المتابعة · سمنة أو نحافة</span></a>
+  <a class="tile t-blue" href="#courses"><svg viewBox="0 0 24 24"><path d="M12 3 3 7.5v9L12 21l9-4.5v-9z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg><b>الكورسات</b><span>باقات المتابعة والأسعار</span></a>
+  <a class="tile t-yellow" href="#games"><svg viewBox="0 0 24 24"><path d="M7 4h10v3a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3"/><path d="M7 5H4v2a3 3 0 0 0 3 3"/><path d="M12 12v5"/><path d="M8 20h8"/><path d="M9.5 20v-3h5v3"/></svg><b>العب وخد خصم</b><span>ألعاب ذكاء وكود خصم</span></a>
+  <a class="tile t-gold" href="#adhkar"><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .8-4.4 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.4 9.4l6-.8z"/></svg><b>الأذكار والأدعية</b><span>أدعية وأذكار ومسحة إلكترونية</span></a>
+  <a class="tile t-pink" href="#features"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5A1.5 1.5 0 0 0 20 18.5z"/></svg><b>التوعية</b><span>معلومات عامة للتوعية</span></a>
+  <a class="tile t-yellow" href="#members"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg><b>متابعة VIP</b><span>متابعة أونلاين أسبوعية</span></a>
+  <a class="tile t-sky" href="#tasbeeh"><svg viewBox="0 0 24 24"><path d="M12 3.5s5 5.6 5 9a5 5 0 0 1-10 0c0-3.4 5-9 5-9z"/></svg><b>المسبحة الإلكترونية</b><span>٥ ألوان وعدّاد لمس</span></a>
+  <a class="tile" data-case="fibro" href="#fibro"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z"/></svg><b>الفايبروميالجيا</b><span>القلق والأعراض والأكل</span></a>
+  <a class="tile" data-case="pcos" href="#pcos"><svg viewBox="0 0 24 24"><path d="M4 20V9M10 20V4M16 20v-7M22 20H2"/></svg><b>تكيس المبايض</b><span>الأعراض واللي بيساعد</span></a>
+  <a class="tile" data-case="sleep" href="#sleep"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8.2 8.2 0 1 0 10.5 10.5z"/></svg><b>النوم والأرق</b><span>كام ساعة وروتين ما قبل النوم</span></a>
+  <a class="tile" data-case="insulin" href="#insulin"><svg viewBox="0 0 24 24"><path d="M3 15c3 0 3-5 6-5s3 5 6 5 3-3 6-3"/><circle cx="6" cy="7" r="1.4"/></svg><b>مقاومة الأنسولين</b><span>الأعراض واللي بيساعد</span></a>
+  <a class="tile" data-case="calm" href="#calm"><svg viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16c0 2 1 4 1 4s2-9 15-12"/></svg><b>القلق والهدوء</b><span>٥ خطوات وقت النوبة</span></a>
+  <a class="tile" data-case="anemia" href="#anemia"><svg viewBox="0 0 24 24"><path d="M12 3.5s5 5.6 5 9a5 5 0 0 1-10 0c0-3.4 5-9 5-9z"/><path d="M9.5 13.5h5"/></svg><b>نقص الحديد</b><span>الأكل وحبوب الحديد</span></a>
+  <a class="tile t-blue" href="#diets"><svg viewBox="0 0 24 24"><path d="M6 3v8a3 3 0 0 0 6 0V3"/><path d="M9 11v10"/><path d="M17 3c-1.5 2-2 3.5-2 6s.5 4 2 4 2-1.5 2-4-.5-4-2-6z"/><path d="M17 13v8"/></svg><b>الأنظمة الغذائية</b><span>نماذج يوم كامل</span></a>
+  <a class="tile t-sky" href="#track"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="16" rx="3"/><path d="M8 3v3M16 3v3M3.5 10h17"/><path d="m8.5 15 2 2 4-4"/></svg><b>متابعاتي اليومية</b><span>ماء وخطوات ونوم وستريك</span></a>
+  <a class="tile t-green" href="#booking"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b>استمارة الحجز</b><span>اختاري كورسك وابعتيه على واتساب</span></a>
+  <a class="tile t-wide" href="#diets"><svg viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16c0 2 1 4 1 4s2-9 15-12"/><path d="M5 20c3-6 8-9 12-10"/></svg><b>الأنظمة والنصائح</b><span>نزول، زيادة، مشروبات، وصفات</span></a>
+</section>
+<div class="biz-sec-head" style="margin:26px 2px 10px">
+  <div>
+    <span class="biz-kicker">التطبيق</span>
+    <h2>نوفا ويلنس على شاشتك</h2>
+    <p class="sub">يفتح في ثانية من غير متصفح — مجاني</p>
+  </div>
+</div>
+<section class="ihero" data-c="blue">
+    <span class="ihero-badge">مجاني · بيتثبت في ثواني</span>
+    <h1>ثبّتي التطبيق على موبايلك</h1>
+    <p>الكورسات، والنظام، والتمارين، والمتابعة — كلهم في مكان واحد على شاشتك، تفتحيه في أي وقت.</p>
+    <button class="inst" id="installBtn" type="button">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4-4m4 4l4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>ثبّتي التطبيق على الموبايل</span>
+  </button>
+    <div class="ihero-hint" id="installHint">آيفون: من Safari دوسي مشاركة ثم «إضافة إلى الشاشة الرئيسية». أندرويد: من Chrome اختاري «تثبيت التطبيق».</div>
+  <div class="acc"><details><summary>إزاي أثبّت التطبيق؟</summary><p>دوسي على زرار «ثبّتي التطبيق على الموبايل» فوق. على أندرويد هيفتحلك نافذة التثبيت على طول، وعلى آيفون هتلاقي الخطوات مكتوبة: من Safari دوسي «مشاركة» ثم «إضافة إلى الشاشة الرئيسية».</p></details></div>
+    </section>
+<div class="biz-sec" id="courses-sec">
+  <div class="biz-sec-head">
+    <div>
+      <span class="biz-kicker">الكورسات والأسعار</span>
+      <h2>باقات المتابعة</h2>
+      <p class="sub">كل كورس معاه متابعة — والسعر مكتوب قدامك</p>
+      <span class="hslog">وهتخس من غير مجهود</span>
+    </div>
+  </div>
+</div>
+<div class="sect">
+    <h2>الكورسات</h2>
+    <span class="chip">٤ كورسات</span>
+  </div>
+<div class="list" id="courses">
+
+    <div class="cl"><button class="cardx cardx-out" data-dismiss aria-label="إخفاء الكورس">✕</button>
+      <img src="data:image/jpeg;base64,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" alt="كورس السد" />
+      <div class="m">
+        <div class="nrow"><b>السد</b><span class="pr">٣٥٠ جنيه</span></div>
+        <p class="ln">يخسّس من ٥ لـ ٨ كيلو</p>
+      </div>
+      <button class="bk" data-book="sadd" data-name="السد" data-price="٣٥٠">احجز</button>
+    </div>
+
+    <div class="cl"><button class="cardx cardx-out" data-dismiss aria-label="إخفاء الكورس">✕</button>
+      <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAwICQsJCAwLCgsODQwOEh4UEhEREiUbHBYeLCcuLisnKyoxN0Y7MTRCNCorPVM+QkhKTk9OLztWXFVMW0ZNTkv/2wBDAQ0ODhIQEiQUFCRLMisyS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0v/wgARCADwAPADASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAwQBAgUABv/EABkBAAMBAQEAAAAAAAAAAAAAAAABAwIEBf/aAAwDAQACEAMQAAAB3ILW0adPNRE8ET0hK7C+dGmQ5bdL0xvLaC1TA161ZxQwD8rMyoHurloqaBJLLFqq1QdFV9a05AzadOvDVOvLQ+JCdVnU02BMAyz0uoMOTp9KuW+RPWTxMdPPXTy357ixqQrnXIlIIrrJVF26dk2jqNXxPCIEhuBNiybDRE2FgaFK2G9l6mfTORorN8vWIXLiakdu7jroZvoMNLjRKufdheKYTeToEWaGDUjHtsytYGKL0Q1ZOGneEVqsUZlpkFV7zpYM8/TYZFMb7uD3cL25nMwoMgiGoEwKZZTSy9ALs3SpImKIEHrvNanGwRIui01by6CtXFBDIlWZlSdvC9i1YC1rvPFDXmoY+YWe9lhYT07lFjFdCmfqUlktQERVjU1lmtYSmJstUekZqvRLEVr6FZpheT1ma9XWbjmWmzUNz9Hm2GJmnQ0AUZYSdlRYcWrOssipKZJbSCnpLQYtepdutaWN1KmV5SiQdMXT4HT1tUzZG5W0Uk2UJubpXVOu8lXz9WFBTQmFzuIamXgEvUm4uaK0i+DoahlSKGXbtm7WPWK0Cm8pjpDrjID8TQTxRF5elC9NLWfPazBY7Hm62dSYl4ZY2POimXRglhOFVGx2eeFzJglamSB6+RAlKsv1+QMwjIdrU+dtWExGqlqWtE01hBrq0B+ufUaXQSdLwOrySRWpi96Waqo4OdHk+PaeZWea2yDjh6BgnTzvJuyu4nOk1WgCLm6uW/GiehGjmupagArmTy9TIYLSaHbb+k1ZDLmbAMXZyAV00M2EPS7r5k5pbBJ0KmnYzGGng1tTJTrvazbo7Lma8HDuNBS0r5/UYuXo1HFkK6V4CxhB0E7Dpzy7aqrlstK+siSmK2oUWImh8kC1lg65aq89UOjN0xVG1XRlQM3NeldbQ2sPWenWQgahGfXS5mevrJ40Idw5auijovMBsKdajdqmzmcYiI/L7buE7ONpMU2szzidW2NFrCvc9H2VootS4wno5nWrfOqViQ6J5OkzdrNBq3TxbaqyMN9mzzK51o2XdA+wcgDlDWg1ZQ6jOBnQy9CxodMbz3dzB3HfGq16U6xbg69OCZrAF6shF6XQNJ7gzB7HBj01ZDDIbJj1f//EACgQAAICAgAGAQUBAQEAAAAAAAECAAMREgQQEyEiMTIUICMzQUIwQ//aAAgBAQABBQL/AID3f+6diLfin6EHlT2JwIWmTFs5t7JADgGbawEBe5iDvqjwzH3j3f8AujqTLPgn6axkt2BznnU3JvbrsLK8xEAh7jUNEC616lcg/wDAe7v3R8iWfEfoZxTU44i6LbZSYeWccm9x3IYKY8JgXxp8QjIPtx9lv7o3aWfFj4Eo7wqCEBrY+v4fVXdPGMUwdQlR/MzZNx2mNVrzAquv2M2IDkcrf3swWPgyz42nE6tbrXnV7ND1FeHk0oB6be/467mtADGIVioK1HwoaE4ljYinIJjQHELeKNmXdrm8kI72fG9fxW0C1VUKOJZkUcQ2n9h7mpda7vapsLAUi9zGrxB4ImCEBhbt3YZm2IGE2m0Hi1/7NjtmWfE4NC/GGBcT/R7Sivdpd7qj5L1msMa4+FiJg0lcFzGM27tblhttsSFJM3Od9rOI+eG201hbuxxZZlHxMhQ1mx+IB2ZG0qNne096pY2AlS7n1ZrcXWLSEhCkMq66ia96ECuUTKoMFYo8ru7/AAEYS0dj+SvvOnMYBBaL2mzEh2xuFgs8tmsb4xmGo/ZtlaviT5ZysDZi+8Q9p2xnz/03ylhwlT9RFPTY4PLM7tywIQVKuIlxUZ7XEqF9GKcXZGax4M2JsCqkRXyWzn5RtdaSbC8PucWcJwydnGZ3HLvyzKV7MoYOe9HvZhL2xKwc4n/txDfkGglmuPCAVlc1xnEFixdTBhA3cyrynGedlKa0WJmZnabTGQPjV8ZZRs6eBsy6N2FTYmfFf3OnkpyDNTNDCCoayU+cqXSHkxxB+OmCxq1TiEaFFedES4BUn8r+E/2xxZkVoxyRnX6gKF7NSweDxW1u+3eYVoeHSU1hK9Z65Wd5xDcrPhMkTq2Cbs7cqvjGP5n/AGkymotV9M4FHDR6mVktdLXPlZ3I2MydsHKjJheMe80acSx6m5hOfsT58q/jLP2msgmoAcOwpn+bDrDfrFbqWizaOTn80Wu4zpXRMiWtrUhyGGQhGesJxY+6v58q/jLv2YDr0lgQGa+NtbZZbJQup6rQ3GdedYTqzqwv1KgQi2P2J8ctGz0s8s86O/2d5bEtcL159Qs66TdDO0Y6LqJgfZmJZhR3XjmwitvWi5hM/ns6NOnCFlZFdeylMqFV57lsq9csLOmsNSwoRDZWILazB5QqZjnmWjeVjpt8a9fxv6RsN0FYsvfDLAFMHCtk1iqP2lRzXYfOqGsTV9UDLyMf0eFWdOjX6QsNLa5vdBZM7cjOLIsSjdR7j94PVDFqg42qcLc2Ghbs+yx+8yKqv7X8p35Z5Wes2iGyvH1CpH4pmjWs0VS0qArpIUzWku9Otj1Ot1bjTRYUKDh31sNJ2RURjck6qbKys3USEl2MQHP2GWerFYWfT3GfSWxeFEroTYVy59UqvuZGGZ+c17nWxFcoPFoLlL4DQosNOYykSpW2uQ9T0YPQ+2z0lwUdVTM7xUSALHOo6mX6eyhESzyI9RxibBBeLHK8P1otXQa7GNRGlp0Ct1a+8AE7AYhUjn/bPV1Q1+mrZa0rydUDcSolbvfCALM7D0KX7gYjkMcAMtWLdzGzgHIHaX+dGjdNeEZFse0tW2a/cELYjcWUfYTEesGW0XNDnUOVADPF4YmUUaTAh4esz6ciV0FWdhkfCrGAZZYdnJKJqiEBy1e7aHc2rCfIJ5pCyrL3Ndlid7OGVFHGJrw1uzZLxaSZXwsWgCYA+z+LHVWjcMhhptEIedIlqxhWEXzB7JsTLLtZX3HSLP8AkEHnMk2NWLD0w0srrq4htesESLWvM/Z2n8+wgQ1qVel5+RAlihT3BXL1DWwjRdsqSm9abRgsNmBfYc1sSw7xHzFtYMrZB+/P3lEafToCacTSWt37b1LiE7QMGNj+CAuMqJiyxa0wK2zK+wHrmYPR5Z555r7/ALBLEVoeGE6VtcDlT1Np0ti57qg6fX1u4t5w3dQdj/2X3/eR54zDUhgrxLq94XM//8QAJBEAAgICAgIBBQEAAAAAAAAAAAECERASITEDIEETIjAyUWH/2gAIAQMBAT8Br0XRDsYiyxc+ixRRRXBFDIQ45PJD5xEoocaKWKKKGJEiNj/g1Toh+Cx4bPHK0OSS5G7diVerdGzNuC2cvEy6G2+8KWEa/A1TFRxQqLWe2SVZXWFhv7iMeTUoSxLrG/8ATZen6lyY7+Sy8RRJUPr2j2xvg2kujaT7NjY5PG7JvhrNFEIWxqh/sWzY2PpH0mODOUXuNViMqN7+MN8F8lvLmzZ5XBcZdjiI2ZsSb9dikyqFTKENRGjVscWs0ijU+02G87M3O2JUWyRGFj8Y4jL/AA7PCaof+HRV/m5PGkz/xAAkEQACAgICAgIDAQEAAAAAAAAAAQIREiEQMQMTIEEiMlFhMP/aAAgBAgEBPwG/g+yfQhiSKQ1Q3SFAwoRZZZZ9kmInPZ4p7riY5UJ7Q56LfFl8fZJkCQv6J2rJ9H0dP/SWlxd/BHYkeSNMSbdISxRKV8fYyJGKZiujHZ+Ja+uIFWJJdcT8f8EzrZluxb2NNCuycnWypNaEq4/WJF3y+yh8JfiSloyJRbdm6riKt8Yfwxf3yxybJOuyEtDRS4kyLsj38pXSIxpnq8cttC8XjhtGJR+J5FRBbRXFockiXkSRdi/UpGJie49qFNGmViRaa1x5e6FEXYlsrRS5UUKK4zQ52RtdGZJRmetHrj2RSH8HEi8UNtlMXYzZGxTo9ovKZWZGZkJNmJXOCPWY4l2aIovEu3ZtEbbsrmvliihpoQ0pPoX+mUiLv/pSJH//xAAyEAACAQIEBAUDAwQDAAAAAAAAARECIRASMUEgIlFhAzJxgaEwQpETI7FAUoLRYsHh/9oACAEBAAY/Avo04Q8PbB2OZlqVhzcFyzSp6j+WVtqblyXoTE/Sp4PbCxfgy8CXyT01Oy17YXdjl0LP6NPB7GZ6vRF6sq6JmXxZq8PrwTwLLeSqPUffUclyC30aeCinqZpTelK6YQz9Pb7eBFy0D6rQn8lkQtUTXsStGafRp4KX2KaPETphWbLuTyVP0N0+6jgnvimjNhCvOpcdUtwRhYXBYRSdxLCko9CFoZqUmTV4Ty6WEtMPQpWDJgTwfcvscnUbF1JLbK5HUhnNbBIREF1j6Wx0G+uH/Fa4sj7T9PfCarFU6NEUk6SSyNELKcuCYhYQty9REnZEr3RKdi7Io03eNOWO4oWuDNNTN9ywppdi1OlkW3P/AA8o4/gv8EsdjQVse+E9CruU1rUhVOk/uNPZF17YRoj9NLM/7hzE6aiU5b/kh0xT3EO57HLDZrJZk4a4WxpJxbFOqsxrZ7cHTFapFTqM2t9xOqpub+h1Qhi9CNxJ+Y7GaGhbEFsVtGvBHUqqO/BYtcncgv8AaZevU/cvctoa2Gf4irp9Gef4LVb3HDehTmzSfcZfwaWMqo178E9C2iKSVqXthZF+Ct5tewlZtuJFHUpQ3h/iZvsfm/2ThozRkaSO8shJF9eDvg2i/Kyf4LlusYrCtFHqU97lhmWvWDP10F/2JSK4lhlr0Zv+RZT/AHwU0+/BZwedlKqc3xWHsI9iafcq67JMqdcJbIWWao0RmqVuhSP0E8zZEYJQ8OX8l1rhdC9OKn14pqaRr8lVD01kmZzEXk5aRKDQ0ktQxzSLy/kUun2Yz0wublNX0/YXKmeRF0QiYzHkZobF6zzmrNGeUXyQjsJo8zKrl8LY1PBLrhqJ7iWSS/h1H3I85rS8HUuNqMFl6lOFT+2mxfD7Uec83wNubmb7SU05LrBDx2NDc87POjznK0/Rl01w+GRs8FT1uy2iKamTs9IFlUFoq+RfZHXVnNXbpuU3mhiFg8IVViHdcHlrPLDX9xNKgt4jL0z/AInPSqfc5VU11jGTL4nsVECERpOzIvchsdKu/goUrXpgsdcNHgsNbCzP2ZFLqjpsWVKL1MsimnojyT6kTTPQVrSZlVansNtzL22LVflG0diHozM3vqS6vQ1M2dXJzS1sd+hfCY4Vg6b1FvCq/BzKC8sVoRywjzOR03anU/UocubDzNSZ6eanpJOjEuhdodMI8sx0PuRape5cTyuBVJWxXCsNHJ5i2nUuWwct9l1OemF2E1JtA1+CXCk39WjPTfuh2hLc5py6WFkfrYmCflktyJptXw8vEsM9XiOKS2Ze5lXi36F3HqWllSenYpluw1sco0TUy9M9Caao7MzfwNKku+xy6nNKJy/I89KTfViy1wtx+FkVr2FM5i+HwRCaFpc0IP3PF+TK/Hqq7IimKUbsu/wdC9yygtUTDZ6D1Ummm7JmXJCYmlmkzxDZzadNDRZPkiqak+uxGvYW+w74cw2sypFTTSqdnIsrll08xVS3MXRu2XcGn5LluK6RyyizVSFmoJY51RbRFfV7nIvZEmxE83oToo1LU6boXNn7VI/cs1ompOfV1aFxOLVIzR5ti1S+tphy1Ih0OOxG4jr2JGjlu+5ejT7iXPuJ5FYmGTv/AAMaOkEa/wBBdFlphpc0/I7bDpiU9SJOiWxKY6vlllPqWt3OZw9zN1Pa/wDR3Ry1NDiGc9LQ7pFK2dzstEOqp36Fa2EqXdmWBUrT+n0LE069CKj/xAAoEAEAAgICAgIDAAIDAQEAAAABABEhMUFRYXEQgZGhsSDB0fDxMOH/2gAIAQEAAT8h/wDhr9z/AKvfxSEpn9ZonEivFuIWWx6uG6H7nU16lGPy/wAG1OiVUAbbaXyTRpKiZKLMd6nBYkXolpX+Wr3P+r38IDouf2mn4qsRt4CdxfyzJb6+fgbeIAobGqQdx19fMFCPkOYtXeOWArYXcyEjEB+Pr4qVK+NHx6lDGuu5/eKhA4F0O3xG7uuhUzPGllPuemzhOYqL+NPXPynmFuB3U4SDoMA5GPteqhNA28y9gRu4HEc5uVQfutypUqV8KJUN/HSyZMrP6y4/hGFJ2dOWVGQWMsbO6/1NnqGnr416WJWLW/c2C0x3M6gOHhAsT8QShkzMW96Q5kvZLbhefuVRUr5rYhXHwb+CTbEZn4WIcQpakYGfDMEsHPcxntiNbTySP9kY6PuOcDF0sXKw1/qOBtxUpiAeTxlIyNzILDJBtW4dObYsrEpaS7BDgjOyb0YB3FY6jGbCk3oxmz47G8SwGqM+pAgKobuNF3ez9S7oYZp6l58EwPsy7d1n3Bwm4VB0WxVcQVpVYfgLVtVhNngtqK0aNiYcGDmCcy2TTFHMMMjsTZtT8S+2WTgcm4bFXemoleruYNVwwoSW7bcV8BEbxMgc5o5fEFkDSkcg3geo6ARyeTLv4/hNYrb5GSpRI5sqtJYsOBczb1LlxdjuYmHi5mvMromLChmmYgodhHRhd1uLOhNy3EoxuJtxcDf3ZqYBN1Dnj+kCOR6JaGm2WiuvHuWGasdh3MnbZxGw+9j1UGEV9sRu+uiCXFe8YD2nj3CaiTWKos+0CSP9I6UyBO/qb1W5RBGsUDcFDs+IeY8xrpxsQBYVL3ZvpgsGN9zoZSMG4EQyysPPbNsqQ+U1rmkfSmY2LH4lhty8stsV0SqUo1AdD3HmRwPMbkLS76ixCnQjJXgxBYzV2GDQLitxdB1LXXXKZOp1coVHk7mE2Y1BFhFS8wLpgYiDPJKW0q+o0m2XkYAALtiFn6I84bnh6Z2uYuw3QdGuGFnmJ6Zk6SqKMR5sz0bDRLFK73CmDyvKFAFgEpg2mVmXogplKuP/ANylWCl1KT8MWe5aC8MrL+9OF2QGNW74hdsN8TFyxBquzuMvh/jKkInkDiK0y6uV/NTBd3RODgTwY6l9EzctHiN8J9i6XqBkz2iBaY7Q1mPuPDEvsXmFTaUiUHleJq7Ulk9pdioqX1+aK/tGEI2DDi5WLLRSURgwDIEwOFfrEpps/aLva2KY8qzzBrHdxZYw2OH9RODeGH2ktiHh/ufclrb+I8WZZrfRDX7T+kZQNbagPJQCqgtebGGXW4ItYuOT1c/QJW1po9dQh9oWqzlP7P8AxPhMwC0uV1BdWTMtgFQTezcwX5Cz+32yu8xCLL06mE+5qeYdx2FOoTrVjD3HEP5n2JzP1BmYcxnban66hH0xKKdkbnrZ4lLGDGzslgrDjCPrxU2On/MfaRhbDBsird+4BLW/mo49+0V21/Jv6lrV3CUNV8Nwd5+BGT0Yan5ZfWAsZxN5hKPekFicCzEA6Z+5Q8osEym3/tWI0hUBmVXPzr9yysJ4E/JRoraMpmwDgJbk+48KIkA7ah41FXArtHwKuRBzj1L3KTYOM151FT5+a+EYzR6PjVW8RZxS5qDPtCENmkUiD4Vltuf0gUa2srzH1V2OYD/4wu191MiMC0Yx7nMCVm41Ari2W83omMDGEBBh8rZ0bnt+5pPU5+B+LmrxGLhYMF6x8YKLKgS4hnJ6hr/CeEDXiWti7j2SnbXuJdPqcY/MTVP7zyn1KM7cfvDx83Q8wRmSVLikawpZ2QxFlEaZh6M1m430ld5i8s/UEXFzGYu2oZzX+6jwxZVOA0wiAGLuXND1O/7CDcPucT7ky0H1OQAXlngniJR8LUrGzAYhGL4Z+CGo43Lq9f2WZsNPPcXQbgVVd9R7Q95jff4DDYVUDlRYvEKNfZlagPGZWBi7iA7IcO83UzDzL8TEU2QrxgKqmeGEAUOM6m0t6MwCwHsSH+BIb9gSso6+BGnErAwqz8LPD1N6bqKpbXomKcQwRTODMVbpS0Q6bQW5qOSLu8vqLEGhveCOIcF/iWMuKGICPjF1eBqbH1FKikoWa4n9wJR1Nj3NHuHxQ93f6hgHs2Y0UtpGyGJ6AuZk/ZgLwHeP6gQLz0/n4FkEDAgOOe4ganLu7JY7aupwCG/FDMaCzzNCtp0EL9zmyCgd9VqYAYgFqbEWxvBuBF6xHOU2ZTEz0+yeg/cthXlr3FFy5miZN2R7lCEA7GVFfoAhbwmrmyni6iRy8updvgxzCcgdioC1up3LGZxWMRsYJrbE3BrpCmYh1bLlXDua/XGUacPMS2qgGURBAaVVZmSutSiI2Dh9oJXzFTMywqXLly2bab6+B7ObHNwJoRiuj5nI/ohrByIRRwLurZdUJxqrlx8hb9x62Co5jcYq6P8Ac4bTZsj0ng6h1QdMzAAFcMuI3dKYjaALa8t8n5nZJxhEaFJD+aGoFGraEIN8x/imnzojv2n++DbwM2T/AMSANWr+UDy+5SyPqBk4uFdQ64Tj7sCqp1RqH/cHcs64jqmDpKaHkNTE4X0CBAB+iYMq9cZj3pYKmfDMgxTtbEMIJ5YO5cMjkvcOvhXU6Yfc5Q+oGYoE4AxCV8MP987RCqAZXYibHCmzaqOYuDuVNdX8E4iDUOHvMRoHLd7lggPD+Z7uYl/Q9ahJ2sN/cwktwY+uoF/bu+GIYDi4FkL04jEB9JgcAORjxAZ1BmBKMUwamjq/UrbA0/udcNa5nZTLX7nLbvD3HXoE7nRArn8Wbgk0uhq4eAXTR+ZW8HNZ/MWsPKz+RRQaMvzFAPzSwbPiIAvBuqgK4uOfFucZgDkF3eQgw0z0bmhrAtl1X1XZLXDY7mVnib+pfVdLL/tMnUOjJ9wyVABGRALYVco46K/mMJgOiUpxWZnFQ1MhQq63GMcBMsd3L+wtta1DFtMI4Bj10Fj1Ff8Ayprrx3Awl/MbBcNVUvDEeonmP9TaDZ3uWFvSwX1hxMAm+44wG8dy5wWZaZPDBa5dJTStemWBU248Rmmz1MIE53wm00+SNqtXYP1L4CvcIgHhIP3DNQxg8SzZvy/6hI31eSVMUwOlE1qPiFqkYFFHxh8Z4l9xYHpHJqZ9S8Zm5byJoVPCbJatHhJwEG1c3IbN8xpx325m7scibG11KYMc9/U1zkp6S7bni4gWJnQSdxWJuF4iQC3s6SwHXEDccOq/sduy854lAOlzPY8+JSDUtlRg4l/Cx3K6YmY4PqX38GY2VCRwiLAPqXdOLMKLhMIGZdLXwy95EZCWE4BmtsZV+yhag6ixaHENBPLAlRURtbuLaWwERtqsVDd9lFZvqJ8rMvAp3FqeWIZ25l1G82/I7zPwoc3mMVufMyGTvzLTgKWpTDVMeZzmvWZ5VYOiJC01FDM344grW7ZtMTmfbs9/4uWXRiO5Uq9xzxNfFS7amMrncH8Q0wN4h6mTzEbE6zM1WaqXnHzgTVScM//aAAwDAQACAAMAAAAQQIeqNmHVwinaAZA/uBWmVJvzRvn461p13Puz9SD0XUnLrcI+FirVGreLlM/hGzq+9N42UVDgec9K5rUsp56G54vAJB5VT9IeMnwl89CQoF1m3sXj6OBP2nd1mw2HWjWjz83LXXVOXBi29aKsbRV2r/SvuWLRTVmqxyEEX+FUPojJsRkJo52RvdJys1/MDiD04eRbbP8AWrUjSJYYaUW6HJ8KUkorSU+x5Zv/xAAfEQEBAQEAAwEAAwEAAAAAAAABABEhEDFBUSBhcYH/2gAIAQMBAT8QUWeMvZcT2uOymGSxvhnvIfJGV5TEAZZH1MzHh/LebOHP2AbsE2b6uI51vaGHkAHZHszMod8fZvtwOWlt+pnzx0uc+y3UZl9snnFNLJficNy+n24wB2IGwlo3tHhn3bDXIGTkSTkqgHqdMg8GPKrPA4s+xBEYbBWGrNwYQnfCyCnSOMG3DA8HqHT/ALGDYZyYYI+Wn3Fr1sGl2v4/JGDbz11HOuX+LT6LfzEMfcH+C18CZUlJ7TTiy92vyP62505AYV092+p3j4I7nbBhx4XNs61Aenwe4HAlft7nnG7epJkwbgyC4EJezHGPJ7gfSemfdD2Tk9xz5O4wDyKe8JP2wms/G0Mgn8yNyyAgfYfd9gHG6ZLeX6Yc99sXPdo4xEttvnlunpgb+25Uj1xIhdhrS4dj9t8Hr+G+cLp6ZVx9THfl/8QAIxEBAQEBAQEAAgEEAwAAAAAAAQARITEQQVEgYXGBkaHB8P/aAAgBAgEBPxAFvzbxu8ZeIbyFLWjJkQ2Z5mSsY+QNgfwG8TZHSfgtdPg8bM5AI6srjIB4W578eslhjZkpG8g+IiE8ius9uHzV/wC2ToFvj+btrb+rtiuW9kZzu9+H5oDD8ELjyOcvZ/j1tbw4fABdPb/RPbv4kX43kgYm3iPhnf8AWwMswxfhLBAuQPUMQ0fH0Lh+2EW58Xcd5JREk7aC0y/0t/HhGnzAJBMZ71ZdxXx9hj/iwwNumMj8kKJsAcnzkpwvAyw/x/MUhYrsp9X+bgPf7vxk9v7pVp5dD+sD9XkldRZgHWB4sO2F8sT/AFWIY7IOSDjZuqmSdJtD2SY2fxcZlvT4+SzVvwSeTs5+LHjJ9oc1kN3IM6yUMafwPknAkwGFwOyMD8LL4yZ17AdWA5bz9dgzyNMlnrBbDz4h+8A8+qSnyMVJ/IWM5tm8/wCba1LeqUDska5PPzPh42WfEH0l7P4kltZr2If9rGRTg+2Pyz4+/wAM+Zazj6QPT2TnL//EACcQAQACAgEDBAIDAQEAAAAAAAEAESExQVFhcYGRobHB8BDR4fEg/9oACAEBAAE/EE/9VKg9lPkxUrpWkXoT6UGN6vzAaO/1FYLmWgb5ZfkM1pMIF1S3zORfYlgorpNeSAOZU1+kbk05jOSAdF8HNRWVsKZ6D/kcIig4HC2PSUFZyhpllIm1XpxCqEmFthoxS7iNJUqVKlQe2nyYqGlooo6OJmPCfLfmOVNBtIpvpoGobHM6krEyYff+DC0Vfb1Pz7/wMfSBTTTbQvMHWStJZ0lPaABQCnA8SwEZXRQaTmXCpm21X7dxHSptu+fjUVgLN4xnmOKA6MVqklF6RBdV/JSUcEPHyQX5vzL9JeqyotkjT4Q2LRjcVm4bC6HplfMdcbMA8GV8yrCFI8k5eH0mGkGB0A6SWNLqJY94OltkCIJpyTV6RAWqIRO5jFXWO+4igDFVau/c7wi9cipsNug/2ayKI1jzxLjCQuCqx69oRVTXTESWLwOGc8Yj+IMLmOgJXExFdZ8s+4zHWE1l0GiavCPwCL1x9fcQN6oFt0dVPav4gyFSJHCKizgvP5e8Fj3TmdH1MKeIqXKLejUxpPO4uzP4XiWR00xcmGveCAuKuR6k20TUPTTXrIf9YJNXsXD+WWQGwPUJHO0wnVAgOD+FSpmKtJ6wt650lVA08z5p9xDlrg3L+TfBxNXk+pssuPNFQArnXQGR5yczILCuUjhe810dGn3KmD9LWeguG/MEMZKj99ZQK9J7I+MysFlvolVvEqpxZoLYzyrbvGkW2r7OMyrbAmpKDnIZp1tL45It9EOGuKiH2xeXBU43QMOoeY73uHSgLO2evWWB3nEzk6wgVt4zxDC1ZavmYDvBr1liadHRjACMjVb4mjyfU6cpH99SBbpKVYtQCKDCN0dIFPeLfgCb9JkFenL4lCkHUqRDWPP1Mm9n1mw0PUeI5DG3ky/cMxBgYwi6q9GKSVA2l3uO+4qNYImo3cl0n6ytrjkEb1ayFWvaGBiwm3mO2OYYHhl0QN5PJKysO0QQpWVI4tM6INKYjS9XLDMQrzasG+YPKRyLpY6KwNdczAMi616y6myAFqusFnyRgogabSI7V/jT6kaSAAArVS8EEdjKMIF0cF9JStNSVof6r7Qs6XR1i9LtdVuv3iXPqT6EJqwLsKvbERifqWcD4lBNlaYgBKyKtipJMKvf6SinIo3BArYIbPJghgpdGCDOFvkEhjpNdBLFcqawYGryJxct4NaxbUN7mKF2EezoHDeImgIse8zBTLrQ8xYUUWXVKO7Q6cTC8JBq0ZfeAZU6fPodz7O8ECAaWx7StIOqEtX6jGOh08vEG69GjHgmAGxpvoXojeqy2FXtjaEq6K8o4xEqSBYMd+hMAFUpSjzAgRyurG4C3QXCsgtpm9PRhhXEHs1n4iC2Vp0xqC04cucaCW3p5q4Bpb7SbOkqbPAAVBiBqPFpUpK+a0tstmmuJAXKTasuwglLWyGLaUCbbgDKIFEVC8rOQTPIvJDUBwq2UM1pwX4eR9ZdWDasz6MUb15W/wB9YIXQyQNBEwuDuvMbB1G1YEchzgCAuYjO1E72bPjUwB+rWtvaE5rVXWsHbOOmYtSy1AoddShJNF9TrAhKqgdwAhqQ4buZJgNLC+8vaGS7jevErME08wFYvSAoGNgZhiAtl6wyt6SYiLpdmkUAvQg4uo5uOjB5M1MOrMj8xE/B8QX6GXBgK57a+YyqH32tPqfTA0XrTkeTvNovgbqEaWnCbglBE7VLqUjvFLAlQOA3KgAS4HKyqKuhveLTyweAbU5p0Xz36QNHApB0OnMesHPo3sm12ntiG4Y2p7zEewe0vA0yrmEoctsXXWoLAXblVt7TBEGkcH9xAidoHLV4+SWyk1W6LrC1NxG0vojK6MOIdg4WmKelQHXNaLsOal9xVusdjy7nQoalycgzA+dEd3jvgyx9chZprf3KA5Hn5GWt3tv+kslp6tQKYHvk+sYwC9VwTVtjcBMFiIoszvU0H1MqNu7q2WVPF5i6cdIwVmNGG2vSWucxmXKdLDrxFzilt3xA3llEfLLFbPdAaeyMaQl7uJaSrpWuhExskgyD3jwAIJVxrW0vh4EIauEjpzcJrUoa0633lo1kt+dRJWWkGVXbDUaTE2O+IiGdl+j8MX423HbyxSc+4Nw09Hrg9H8SppwNjVx1lirJTnQQX7rDAV+Yd9Ri+6T3qaBFqKou1WDu4n8BWRT/ACIRvRTVkNBXxt3mYCzW+IIqorp6RKxxQqCqwgbZo8c9rmZ2F4IUItQs3hBv7EFkl2N4Y7RLGBYvHQ3GlQ3zlf6mNh01odIChbeS+kXJDBfGWFd2HLnIffxFONmVeWLxZ3uFwgT9Df8AcxVtc13+GCpTOVF+0HQrxpkfi4AV0IcSGhHAPWo5J0Jd/oZX9Qi0pOLrEALYOMU/6lsLCLzChtUHeArE97U8TMOVQYDCeZajL6WD6dJVNaAXS+IluVCithTJEoN5qq2VF1WYkKSiN8ZIemzue8riWq76RfSMJPKxfciBm3q7t/xBE02qmKjTIDwb/McDkfR+YsVdAeiEtTHVCGV6q33AWRJQZ9JkLAoHaFsNinfqzRessjgvhf4jaovGWWQGXqFm7c3RjvLwkN2xnleSBjjQKptze4yO1pkju48R5f3nRiva4KN6tDohacDcFVAIGnHaUJIpdsvTtKClh6kVGWRB7wjgAMUcxwIDXAvY58wPAAvC+icXKgpUFdca/EDEim8axGAoAA9X8xbaUrHMQVxuTWolZ5hydw8XCaPiKp8e+I9CWspg863CU6UVV43MpFDaBZbwEvdOo06R9onboUFB0MSngdIlvJzLrTogXqlOFqVAlQBVUdosqBwUB6vxHX4YMIRJymqh2cwa5DABb6RsNQG29EivqqN3cQsYAhmqE30iZOuHc4fiVa6OkBL9trw6/MHIl4lx3ihllYhTpv5D8zWurPHhiazAD9yqge4FfMQilw2kp9JeL1mNh0NAw2VTrwwu08EQQigCPSWDhbQlY4jFi/UBEmB2oRly50Jiv00xdY3pRM+YeqSczvIlD83B45GcX5isXAXq3D9UkLxLPpUQC1YJdF5/EHni0W6R1GslCJh6jLGWqJVtBxLLv/Jc9MLg2QoYbTcYdi9Sn0iCdgwA+n+y6cKL5/EuJOBVaek5kctGD4fkYXQHYJ9kNkPCCNo8pRRVAwMeS3luA69qAaD0IC4BnIx5lfPsTOArpaR63AA7D8wUs01Bw/8AGPmXhTFNYiAUcF/Wty+NanV7e5dW9ZYAtLTZK9mpSLvsQDTZVm49KjIoTaoxKypcG/qsUBzwLY4Jat4ImuzG+BPJXQ6d5eBgYdO5MhBPaDictOXH41LAlpjnqEWNKHkxiKtnuTeryE2foRC22kCjVuNQJ0iNM7l/BUL3FoHPqGb7Eh9rucTnKENtX6wLhOIeiC2dYzINC5Bqs+tejEYCOhXTt+uv9ilMo2+7NcrI6AcxlgQ6z3e7NdtoZvhx4jxJ5Yqm4Wq1YUBjhL94ioglB6tqq59+YhOwIQlWOk1r4hW8vFlPh6ECvgTxdtPzFGacF84iNe4eBaisMKHvmPM6L7l5NbrZFpeZY+YJg4FskzaT9/zMf1aYqYepWB+TBX7qAjrsWuIQCHJJ4mIV4BB1DSRCwg2FfnFMxFQ0s91swQ2ug9ct+kpdVHpvI2V1JR6czgbFWclmpkqC1oNegkAa/wAMXDC74ohuYCGG26CZr4hAAkWggN7euWEm1qWDxsDDB0zRKTa4Nl54Xdf1nUAUYcrWfMFFwipy32iANgDtVzLAq1bWamRxrqROCej9M/wq/cS36Rf1KfoElQB7XsxV5n6YOoI25fi3zMIXlu1kL7+8dAVC07XaRa2Jk21Vc4+IQAmjA9iHCAqqoeWCG1adFtfVWK0QZB9swk8K/L136Qc9euCyxmIS5TFV4vt8RGSclEOtOsF1Ms8mCj5IoSGKjx2g4oEVcLV+z9TNSVtkchOv0A681uLt5eOOYSGAXOF5aO8D70uiO/XvGEW22JY/dy2ZwDR4hEqFEKUF2XG64hcumV5x5gOEgXLXmUuqztS9MVH1+mOH9LaLnU3YutPuAur7Rf1A1YeaQktmwfeVrZAWj1jFPLhkJd3XS2CjEB2AVS1OpiIIm8Ujh82S+eBRyVvDY1qYtw6U9Bdp394gRgGp8zmHZ+BAvWK4qluY/e0w9gBITzqN6qaFX4aiSVa019qlynZCxv4+YAfvjNzlSUKecykpOYB1x2iCUyOnEsFVqcS5Oo+osZcQdhCkrGY7/dpi+P0YUBWCjHKM3V08KjfOsoyulR6inrkfENSv0oQMYgFvAf5UNoXpPsfqZ9tZCLVWsGYONDAWWjmm3EvQhoJx5TiwA4H04IgF0KLLsPPaAVjyUlmt5IdWFOgC053jGNy2YA05VtKxe4DJxR7vsNVAVEDsOjrc1Asp2+nSKWAVX8FEUg8oeh/z5lBedmnGIZWewI7rOXUfAZQJepUsETaVKAg+GK6MXE+a/Ufx+krBB3mp4M23jMASsBYQXVyvokFlLub7xtOuk/0+IKEBoFpbvO/8gDlx2shUGwVKjIO6YtApEDOP9RnFtaVRcABKLRCc8xPF3Y0DlDiNXdU/tnc3LVFR8JrQfMeZAUSVb0CW8cAHSDi31iFfRZTH/MxB0ou1fGzcU6qENmrxYc9pdwAugmd4NhjLcYGyFqupFUMqdRb27b4l+FtmgdXV9oNQifJ/X33gphgxcHVBoyDldfpEbYUmC82M6rwAplePMBbDTRCKOR2GLJTuYlVXi/6gxT9aR5b9oW4Yg+9mWsjtse7ES3PB+X+oFfALVbMriOsLZfI3LSNLryHtKGJZFvHbiFK1srJ5dIBCiDJ4HHjUUQDTUXFydN1MFK1GndYB3FtrKpYy4z4gBbHV5L7Q0sgOyy0AmzeJjDO8jsfiMSOlXINNHFQ9dQI2t9cecEBCLOoVzFqrOt5WD1LYnLERdVzf9R2EUta/MUuLAnV16d44Ts7EO6402TMUGMFTZdPSLT9Y9mXpuqjUl6D6Ba+YfwR6m3Cu6mSvX5+XEesTkZf1Hlt69/5KhxOCYwYBVdL1lkUJ2nKUXrA1xbyID07hOxeiCJd7h7Mo1suiz6kPSUItKrrg3KCEyAK9eJZEwYaun/ksG5sSw5ROTncG7LRVgqt3vkogMLUEC1zbFsJcDLUyN83xEedXql7YTYAOBRiuviF8tQgyeCo7lBBEfW2+8b4CsdbvFtnnNSjy+n4e6bfZJ0uAOh/ob5lYcFYdnQaqUscF0bL83Mg88gBtNd6lOiPGEHTPVbhEFBEjUZ3NvLMI8D5lIKbG41uzEFNB9Ylqr2bggaeIogqx6sXe2O6zHx3jSFmFqudFPZAymeYsTbQKK1i+0xD1dg3226IbCAlBaDi+JT5hM8gY55gZQF0uz+tQrUpo68ms+naOWPMpw2MrXLQpa77nPurVS848sG8vgmX+phUqwx0A7RVpBQu/WUzq2TSHA7RFG7I9h7wM4Uy6TNmw0L27y6ldTKNkUcVM8rmUJftG7zBdb8x0D6QNiPhjLyVEmFNRk2GZeBOtytWXUiyxaiWETVy22bYWq/DpDvwcL1X27kay0TMR3519wMMNsnIDOjmvEKo7Rx6Hg3D22CrOFm9QTUIeVVBlu4Qf3DZSU5B8bgIpW5kOPEaEwnYV5Yw6wM6EDNzgHDGTshZZon3LlzzLBklzUaFq9CYOHrjFlhdatuMlqrqKESzVpU1hqV18sLODE4jFUCDFqT1jo7bYhQPNBT3eYW0KLLAKNal+jx4gMasFXgcnviEKKq2qQiti3mF/0OVtzKx40cJ0Y1FNYsoOsDkQq/WJrHT+Nu5dQjKRpiio27iNhmPMsmCgeWUbMywF3KoWkjQ1CUDzEHLcMUOCcwxNqsXLSsQZgeyXEFQnacwqEqpTNEqgBnrvUlqb6Qq5/9k=" alt="كورس السد الميني" />
+      <div class="m">
+        <div class="nrow"><b>السد الميني</b><span class="pr">٥٠٠ جنيه</span></div>
+        <p class="ln">من ٨ لـ ١٠ كيلو، ومناسب لحالات مقاومة الأنسولين وتكيسات المبيض</p>
+      </div>
+      <button class="bk" data-book="sadd-mini" data-name="السد الميني" data-price="٥٠٠">احجز</button>
+    </div>
+
+    <div class="cl"><button class="cardx cardx-out" data-dismiss aria-label="إخفاء الكورس">✕</button>
+      <img src="data:image/jpeg;base64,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" alt="كورس السد الوسط" />
+      <div class="m">
+        <div class="nrow"><b>السد الوسط</b><span class="pr">١٠٠٠ جنيه</span></div>
+        <p class="ln">من ١٥ لـ ٢٠ كيلو، بيكفي شهرين، ومناسب لحالات مقاومة الأنسولين وتكيسات المبيض</p>
+      </div>
+      <button class="bk" data-book="sadd-mid" data-name="السد الوسط" data-price="١٠٠٠">احجز</button>
+    </div>
+
+    <div class="cl"><button class="cardx cardx-out" data-dismiss aria-label="إخفاء الكورس">✕</button>
+      <img src="data:image/jpeg;base64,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" alt="كورس السد الكامل" />
+      <div class="m">
+        <div class="nrow"><b>السد الكامل</b><span class="pr">١٧٠٠ جنيه</span></div>
+        <p class="ln">بيكفي تلات شهور، للأوزان فوق ١٣٠ كيلو، ومناسب لحالات مقاومة الأنسولين وتكيسات المبيض وزيادة محيط البطن وشد الترهلات</p>
+      </div>
+      <button class="bk" data-book="sadd-full" data-name="السد الكامل" data-price="١٧٠٠">احجز</button>
+    </div>
+
+  </div>
+<div class="acc"><details><summary>إيه الفرق بين الكورسات الأربعة؟</summary><p>السد ٣٥٠ جنيه بيشيل من ٥ لـ٨ كيلو. السد المبني ٥٠٠ جنيه من ٨ لـ١٠ كيلو ومناسب لمقاومة الأنسولين وتكيس المبايض. السد الوسط ١٠٠٠ جنيه من ١٠ لـ٢٠ كيلو وبيقعد شهرين. السد الكامل ١٧٠٠ جنيه من ١٧ لـ٢٥ كيلو.</p></details><details><summary>مش عارفة أجيب أنهي كورس؟</summary><p>ابعتلي على واتساب وقوليلي وزنك وحالتك، وأنا أقولك الكورس الأنسب ليكي قبل ما تدفعي أي حاجة.</p></details><details><summary>فيه متابعة ولا الكورس لوحده؟</summary><p>الكورس بيوصلك لحد باب البيت، وأي كورس معاه متابعة مجانًا على واتساب. وفيه كمان متابعة أونلاين لوحدها بـ٢٥٠ جنيه في عرض الشهر.</p></details><details><summary>إزاي أحجز؟</summary><p>دوسي «احجز» جنب الكورس، أو املأي استمارة الحجز تحت. في الحالتين هتوصلي على واتساب على ٠١٠٦٠٧١٣٢٤٢.</p></details></div>
+<div class="free"><i></i>أي كورس معاه متابعة مجانًا</div>
+<section class="offer" data-c="sun"><button class="cardx cardx-in" data-dismiss aria-label="إخفاء">✕</button>
+    <span class="tg">عرض الشهر</span>
+    <h3>خصم خاص على المتابعات الأونلاين بـ٢٥٠ جنيه فقط</h3>
+    <p>بدل <span class="old">٣٥٠ جنيه</span>، والعرض ساري لحد آخر الشهر.</p>
+    <div class="tm" id="timer"></div>
+    <button data-book="follow" data-name="متابعة أونلاين (عرض الشهر)" data-price="٢٥٠">احجزي المتابعة بـ٢٥٠ جنيه</button>
+  </section>
+<section class="usec" id="usage" data-c="teal">
+  <div class="biz-sec-head"><div>
+    <span class="biz-kicker">لعملاء الكورسات</span>
+    <h2>طريقة استخدام الكورسات</h2>
+    <p class="sub">النظام الغذائي وطريقة الاستخدام — مفتوح للكل</p>
+  </div></div>
+  <div class="ugate" id="uGate">
+    <label for="uCode">اكتبي الكود اللي وصلك مع الكورس</label>
+    <div class="urow">
+      <input id="uCode" type="text" dir="ltr" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD-2345" aria-describedby="uErr" />
+      <button id="uGo" type="button">افتحي</button>
+    </div>
+    <p class="uerr" id="uErr" hidden>الكود مش مظبوط. راجعيه، ولو مش وصلك ابعتيلنا على واتساب.</p>
+  </div>
+  <div class="ubody" id="uBody" hidden>
+    <div class="ucard">
+      <b>نظام غذائي ٧ أيام — كورس السد الميني</b>
+      <div class="uimg uimg-plan" role="img" aria-label="نظام غذائي سبعة أيام مع كورس السد الميني"></div>
+      <button class="uopen" type="button" data-img="plan">افتحيها بحجم كامل</button>
+    </div>
+    <div class="ucard">
+      <b>طريقة الاستخدام — كورس السد الميني</b>
+      <div class="uimg uimg-how" role="img" aria-label="طريقة استخدام كورس السد الميني"></div>
+      <button class="uopen" type="button" data-img="how">افتحيها بحجم كامل</button>
+    </div>
+    
+  </div>
+</section>
+
+<section class="biz-sec onsec" id="online" data-c="ice">
+  <div class="biz-sec-head"><div>
+    <span class="biz-kicker">المتابعات الأونلاين</span>
+    <h2>كيفية حجز المتابعات الأونلاين</h2>
+    <p class="sub">من أول رسالة لحد خطة الأكل — كله على واتساب</p>
+  </div></div>
+  <div class="onsteps">
+    <div class="onstep"><span class="onn">١</span><div><b>تختاري «متابعة أونلاين»</b><span>من استمارة الحجز تحت، أو تبعتيلي على واتساب على طول ومش لازم تكملي الاستمارة.</span></div></div>
+    <div class="onstep"><span class="onn">٢</span><div><b>أرد عليك</b><span>أسألك على حالتك وهدفك وتاريخك الصحي والأكل اللي بتحبيه، عشان الخطة تبقى على مقاسك.</span></div></div>
+    <div class="onstep"><span class="onn">٣</span><div><b>نتفق على الموعد والدفع</b><span>بنحدد ميعاد أول جلسة، والدفع فودافون كاش على <span dir="ltr">01008615980</span>.</span></div></div>
+    <div class="onstep"><span class="onn">٤</span><div><b>نبدأ المتابعة</b><span>خطة أكل واضحة، ومتابعة كل أسبوع بتعديلات، ورد على أسئلتك على واتساب في أي وقت.</span></div></div>
+  </div>
+  <div class="oncta">
+    <a class="on-main" href="#booking">استمارة الحجز</a>
+    <a class="on-wa" href="https://wa.me/201060713242" target="_blank" rel="noopener">كلميني على واتساب</a>
+  </div>
+  <p class="onnote">المتابعة أونلاين مش بديل عن زيارة الطبيب، ولو في حالة محتاجة متابعة طبية بقولك عليها.</p>
+</section>
+<section class="biz-sec" id="how" data-c="sky">
+  <div class="biz-sec-head">
+    <div>
+      <span class="biz-kicker">إزاي بنشتغل</span>
+      <h2>من أول رسالة لحد ما تبدأي</h2>
+      <p class="sub">أربع خطوات، وكلها على واتساب</p>
+    </div>
+  </div>
+  <div class="steps">
+    <div class="step"><span class="n">١</span><div><b>تختاري الكورس</b><span>شوفي الأسعار والتفاصيل تحت، واختاري اللي يشبه حالتك — أو ابعتي ومش عارفة تختاري، وهنساعدك.</span></div></div>
+    <div class="step"><span class="n">٢</span><div><b>تبعتي اسمك ورقمك</b><span>من استمارة الحجز تحت، أو على واتساب على طول.</span></div></div>
+    <div class="step"><span class="n">٣</span><div><b>نتفق على التفاصيل</b><span>بنسألك على حالتك وهدفك، وبنحدد الكورس أو المتابعة المناسبة، وطريقة الدفع.</span></div></div>
+    <div class="step"><span class="n">٤</span><div><b>تبدأي</b><span>تستلمي النظام والمتابعة، وكل حاجة موجودة كمان جوه التطبيق على موبايلك.</span></div></div>
+  </div>
+</section>
+<section class="biz-sec" id="aware" data-c="ice">
+  <div class="biz-sec-head">
+    <div>
+      <span class="biz-kicker">التوعية</span>
+      <h2>معلومات مبسطة للحالات الشائعة</h2>
+      <p class="sub">مكتوبة بهدوء وبمصادر موثوقة — مش بديل عن دكتور</p>
+    </div>
+  </div>
+</section>
+<section class="hsec" id="fibro" data-c="blue"><button class="cardx cardx-in" data-dismiss aria-label="إخفاء">✕</button>
+    <h2>فايبروميالجيا (الألم المزمن)</h2>
+    <p class="hlead">ألم منتشر وإرهاق ونوم مش مستريح — واللي بيساعد فعلاً</p>
+<div class="hintro"><b>مش خيال، ومش ضعف</b><p>الفايبروميالجيا حالة ألم مزمن بيخلي الجهاز العصبي يبالغ في إحساسه بالألم والإرهاق. مفيش تحليل بيشخصها لوحده — التشخيص قرار طبيب بعد ما يستبعد أسباب تانية. الخبر الحلو إن الحركة المناسبة والنوم والهدوء النفسي بيفرقوا فعلاً.</p></div><div class="fibro-offer">
+  <span class="fo-kicker">متابعة الفايبروميالجيا والأمراض المناعية</span>
+  <div class="fo-price"><b>٥٠٠</b><span>جنيه — سعر المتابعة</span></div>
+  <ul class="fo-list">
+    <li>الدعم الغذائي المناسب</li>
+    <li>الدعم النفسي</li>
+    <li>مكالمة أسبوعية</li>
+    <li>تطبيقات عملية لتخفيف الضغط النفسي</li>
+    <li>توعية بكل ما يحمله المرض</li>
+  </ul>
+  <a class="fo-cta" href="https://wa.me/201060713242" target="_blank" rel="noopener">احجزي على واتساب — 01060713242</a>
+  <p style="margin-top:10px"><a class="fo-cta" href="./members.html?track=fibro">معاكي كود متابعة؟ افتحي سجل الفايبروميالجيا</a></p>
+</div>
+<h3>🔎 أعراض شائعة</h3><div class="hchips"><span class="hchip">ضباب ذهني وصعوبة تركيز</span><span class="hchip">إرهاق شديد ومستمر</span><span class="hchip">اضطرابات نوم: أرق أو انقطاع النوم</span><span class="hchip">قولون عصبي ومشاكل هضم</span><span class="hchip">قلق واكتئاب</span><span class="hchip">تنميل ووخز في الأطراف</span><span class="hchip">حساسية زايدة للضوء والصوت</span><span class="hchip">ألم عميق ومنتشر في العضلات</span><span class="hchip">صداع توتر مستمر</span></div><h3>✅ اللي بيساعد فعلاً</h3><div class="hgrid"><div class="hitem"><span class="hic">🏃</span><div><b>برنامج تمارين مناسب لحالتك</b><p>هوائي أو مقاومة أو الاتنين مع بعض. الفايدة: بيقلل الألم وبيحسن النوم والمزاج والحياة اليومية. NICE بتوصي ببرنامج جماعي بإشراف مختص.</p></div></div><div class="hitem"><span class="hic">🧠</span><div><b>علاج كلامي: CBT أو ACT</b><p>الفايدة: بيساعدوا على الألم والنوم والتعامل مع الأفكار والمشاعر. بيتقدموا من مختص مدرَّب.</p></div></div><div class="hitem"><span class="hic">🌿</span><div><b>استرخاء وتنفس عميق وتأمل</b><p>الفايدة: بيقللوا التوتر، والتوتر بيزود الأعراض والنوبات. حاولي تخصصي وقت كل يوم، ووقت هادي قبل النوم.</p></div></div><div class="hitem"><span class="hic">😴</span><div><b>نوم منظم</b><p>تصحيحي في نفس الميعاد، روتين قبل النوم، وأوضة هادية ومظلمة. ابعدي عن الكافيين والنيكوتين والكحول بالليل وعن الوجبات التقيلة.</p></div></div><div class="hitem"><span class="hic">💊</span><div><b>أدوية بوصفة طبيب</b><p>مضادات اكتئاب بجرعات معينة (زي أميتريبتيلين أو دولوكسيتين) بتساعد في الألم والنوم، والطبيب بيوازن الفايدة والضرر. متتاخدش من غير طبيب.</p></div></div><div class="hitem"><span class="hic">📍</span><div><b>وخز بالإبر (أكيوبانكشر)</b><p>ممكن يخفف الألم عند بعض الناس. تأثيره اتشاف لحد 3 شهور، ومش متاح في كل مكان.</p></div></div><div class="hitem"><span class="hic">🤝</span><div><b>دعم ومجموعات</b><p>الكلام مع ناس عندها نفس الحالة بيساعد نفسيًا. لو حاسة إنك محتاجة حد، متستنيش.</p></div></div></div><h3>🚫 اللي مش بيساعد (أو مش مثبت)</h3><div class="hnote hwarn"><b>بحسب NICE</b><ul class="hlist"><li>✗ مسكنات زي الباراسيتامول، ومضادات الالتهاب، والأفيونيات، والبنزوديازيبينات: NICE مش بتوصي ببدايتها للألم المزمن الأولي.</li><li>✗ أجهزة TENS والموجات فوق الصوتية: مفيش دليل كافي إنها بتنفع.</li><li>✗ أي مكمل أو عشبة قبل ما تجربيها: اسألي طبيبك الأول، خصوصًا لو بتاخدي أدوية تانية.</li></ul></div><h3>🌿 وقت النوبة</h3><div class="hsteps"><div class="hitem"><span class="hic">🛑</span><div><b>متحاربيش النوبة</b><ul class="hlist"><li>اعترفي إن دي نوبة قلق</li><li>قولي لنفسك: دي مزعجة بس مش خطيرة</li><li>كل ما قاومتِ أقل، بتعدّي أسرع — الجهاز العصبي بيهدى بالأمان مش بالضغط</li></ul></div></div><div class="hitem"><span class="hic">🖐️</span><div><b>ارجعي لجسمك وللّحظة الحالية</b><ul class="hlist"><li>بصّي حواليك وعدّي 5 حاجات شايفاها</li><li>امسكي حاجة باردة أو تقيلة</li><li>حطّي رجلك على الأرض وحسّي بوزن جسمك</li><li>دي إشارات للمخ إنك مش في خطر</li></ul></div></div><div class="hitem"><span class="hic">🌬️</span><div><b>النفس… بس بالطريقة الصح</b><ul class="hlist"><li>شهيق من الأنف 4 ثواني</li><li>حبس النفس ثانيتين</li><li>زفير بطيء من الفم 6–8 ثواني</li><li>كمّلي 3–5 دقايق حتى لو حاسة إنها مش نافعة، الجسم بيستجيب قبل العقل</li></ul></div></div><div class="hitem"><span class="hic">🕰️</span><div><b>نظّمي يومك قبل ما النوبة تيجي</b><ul class="hlist"><li>نوم في مواعيد قريبة من بعض</li><li>وجبات صغيرة ومنتظمة، من غير جوع طويل</li><li>كافيين أقل: قهوة وشاي ومشروبات طاقة</li><li>خففي التوتر المتراكم قبل ما يتكدّس</li></ul></div></div><div class="hitem"><span class="hic">🚶‍♀️</span><div><b>حركة هادية… مش رياضة عنيفة</b><ul class="hlist"><li>مشي خفيف</li><li>تمطيط بسيط</li><li>يوجا هادية وتنفس</li><li>الحركة بتفرّغ التوتر المخزون في الجسم</li></ul></div></div><div class="hitem"><span class="hic">💗</span><div><b>افصلي بين القلق والقلب</b><ul class="hlist"><li>نوبات القلق بوجع في الصدر وخفقان وخوف</li><li>لو فحوصاتك سليمة وطبيب القلب مطمنك، يبقى اللي بيحصل عصبي مش قلبي</li><li>ولو الألم جديد أو مستمر، اطمني بالفحص الأول</li></ul></div></div></div><h3>🍽️ نموذج يوم أكل</h3><div class="hmeals"><div class="hmeal"><b>الفطار</b><span>شوفان بالحليب مع توت ومكسرات</span></div><div class="hmeal"><b>سناك</b><span>فاكهة أو حفنة مكسرات</span></div><div class="hmeal"><b>الغدا</b><span>سمك مشوي + أرز + سلطة خضرا</span></div><div class="hmeal"><b>العشا</b><span>شوربة خضار أو عدس + زبادي يوناني</span></div></div><div class="htwo"><div><b>✅ أكل يفيد</b><ul class="hlist"><li>سمك دهني غني بأوميغا 3</li><li>زيت زيتون بكر</li><li>خضار ورقية</li><li>مكسرات</li><li>فواكه ملونة</li><li>حبوب كاملة</li><li>كركم وزنجبيل</li></ul></div><div><b>🚫 قللي منه</b><ul class="hlist"><li>حلويات وسكريات</li><li>مقليات</li><li>لحوم مصنعة</li><li>مشروبات غازية</li><li>كافيين زيادة</li><li>كحول</li><li>دقيق أبيض</li></ul></div></div><h3>🧠 ليه بحس كده؟</h3><div class="hgrid"><div class="hitem"><span class="hic">🧠</span><div><b>حساسية الجهاز العصبي</b><p>زي ما الجهاز العصبي ممكن يبالغ في إحساسه بالألم، بعض الناس بيلاقوا رد فعلهم العاطفي للمواقف اليومية أكبر من المتوقع.</p></div></div><div class="hitem"><span class="hic">💤</span><div><b>نوم مش مستريح</b><p>النوم المتقطع أو غير العميق بيأثر على تنظيم المشاعر والتركيز والتحمل.</p></div></div><div class="hitem"><span class="hic">🔋</span><div><b>إرهاق متراكم</b><p>الألم والإرهاق بياكلوا طاقة اليوم، ولما الطاقة تقل المساحة اللي بتتحملي بيها الضغط بتقل.</p></div></div><div class="hitem"><span class="hic">🌡️</span><div><b>استجابة الجسم للتوتر</b><p>لما الجسم يفضل في حالة تأهب، الضيق بييجي أسرع والتهدئة بتاخد وقت أطول.</p></div></div><div class="hitem"><span class="hic">💭</span><div><b>القلق والاكتئاب المصاحبين</b><p>القلق والاكتئاب أكتر شيوعًا مع الألم المزمن وبيرفعوا التقلبات، بس وجود الفايبروماليجيا لوحده مش معناه اضطراب نفسي.</p></div></div></div><h3>⚡ لما الأعراض تزيد (الفلير)</h3><div class="hnote hcalm"><b>خطة الفلير</b><ul class="hlist"><li>الفلير جزء من الحالة: الأعراض بتزيد وتقل، وممكن ييجي من غير سبب واضح.</li><li>ارجعي لخطة طبيبك: لو الفلير جديد أو مختلف، اطلبي إعادة تقييم.</li><li>ما توقفيش الحركة خالص: تمارين مناسبة لحالتك بتساعد على المدى الطويل.</li><li>استرخاء ونوم منتظم: التوتر وقلة النوم بيزودوا الأعراض.</li><li>لو ظهرت أعراض جديدة، افحصيها ومتأجليهاش.</li></ul></div><h3>🌱 عادات صغيرة بتفرق</h3><div class="hchips"><span class="hchip">مية كفاية على مدار اليوم</span><span class="hchip">حركة خفيفة كل يوم</span><span class="hchip">نوم وصحيان في نفس المواعيد</span><span class="hchip">تهدئة التوتر: تنفس، مشي، تأمل</span><span class="hchip">الحفاظ على وزن صحي</span></div><p class="hsrc">المصادر: <a href="https://www.nhs.uk/conditions/fibromyalgia/self-help/" target="_blank" rel="noopener" dir="ltr">NHS — الفايبروماليجيا: مساعدة ذاتية</a> · <a href="https://www.nhs.uk/conditions/fibromyalgia/treatment/" target="_blank" rel="noopener" dir="ltr">NHS — الفايبروماليجيا: العلاج</a> · <a href="https://www.nice.org.uk/guidance/ng193/chapter/recommendations" target="_blank" rel="noopener" dir="ltr">NICE NG193 — توصيات الألم المزمن</a> · <a href="https://www.nhs.uk/mental-health/conditions/panic-disorder/" target="_blank" rel="noopener" dir="ltr">NHS — نوبات الهلع</a></p>
+    <p class="cav">الكلام هنا للتوعية والدعم بس، ومش تشخيص ولا بديل عن دكتورك أو خطتك العلاجية.</p>
+<div class="acc"><details><summary>ده تشخيص؟ أعرف إزاي؟</summary><p>لأ. مفيش تحليل بيشخص الفايبروميالجيا لوحدها؛ التشخيص قرار طبيب بعد استبعاد أسباب تانية. لو عندك ألم منتشر مع إرهاق ونوم مش مستريح، ابدئي بزيارة طبيب.</p></details><details><summary>التمارين بتزود الألم؟</summary><p>البداية لازم تكون خفيفة وتزيد بالتدريج، وبرنامج مناسب لحالتك بيقلل الألم وبيحسن النوم والمزاج. لو التمرين زوّد الألم بشكل واضح، ارجعي لطبيبك.</p></details><details><summary>أخد مسكنات على طول؟</summary><p>بحسب NICE، مش بيتوصى ببداية المسكنات العادية ومضادات الالتهاب والأفيونيات للألم المزمن الأولي. القرار للطبيب.</p></details><details><summary>يوم الفلير أعمل إيه؟</summary><p>ارجعي لخطة طبيبك، وما توقفيش الحركة خالص، وارجعي للروتين الهادي خطوة خطوة.</p></details></div>
+    </section>
+
+<section class="biz-sec" id="fibro-follow" data-c="sun">
+  <div class="biz-sec-head"><div>
+    <span class="biz-kicker">متابعة</span>
+    <h2>متابعات الفايبروميالجيا والأمراض المناعية</h2>
+    <p class="sub">تغذية ومتابعة أسبوعية على واتساب، على قد يومك</p>
+  </div></div>
+  <div class="ncard">
+    <p class="nlead">لو عندك فايبروميالجيا أو مرض مناعي، أكيد سمعتي كلام كتير عن الأكل. حد يقولك الجلوتين هو السبب، وحد يقولك اللبن، وحد يقولك في نظام بيعالج المناعة خالص. الحقيقة أهدى من كده بكتير.</p>
+    <p class="nlead">الفايبروميالجيا حالة مزمنة، ومفيش لها شفاء لحد دلوقتي. اللي بيساعد فعلاً هو مزيج: تعليم عن الحالة، وحركة وتمرين، وعلاج نفسي زي الـCBT، وأدوية في بعض الحالات. الأكل مش بديل عن دول، لكنه حاجة تسندك: وجبات منظمة، وبروتين وألياف كفاية، وتقليل السكريات والأكل المصنع، ووزن صحي لو في زيادة، وعلاج أي نقص فيتامينات أو معادن بالتحليل ومتابعة دكتورك.</p>
+    <p class="nlead">وعشان نكون واضحين من الأول: مفيش نظام غذائي واحد اتثبت إنه «علاج» الفايبروميالجيا. ده مش رأيي، ده خلاصة مراجعات منشورة: الدليل الحالي مش كفاية لتوصية بنظام معين.</p>
+
+    <h3 class="nsub">المتابعة فيها إيه</h3>
+    <ul class="flist">
+      <li>تقييم أول: أكلك الحالي، نومك، حركتك، الأعراض، والأدوية اللي بتاخديها مع دكتورك.</li>
+      <li>خطة أكل على أكل البيت المصري، مش قوايم مستوردة مش هتقدري تعمليها.</li>
+      <li>متابعة أسبوعية قصيرة: ٣ أسئلة وتعديل واحد كل أسبوع.</li>
+      <li>سجل أعراض ونوم بسيط، عشان نشوف التحسن بالعين مش بالإحساس بس.</li>
+      <li>حركة لطيفة تبدأ صغيرة وتزيد بالتدريج.</li>
+      <li>خطة ليوم الفلير، وخطة للأكل بره البيت والمناسبات.</li>
+    </ul>
+
+    <h3 class="nsub">إيه اللي مش هتلاقيه هنا</h3>
+    <ul class="flist no">
+      <li>مفيش وعد بشفاء.</li>
+      <li>مفيش «نظام سحري» ولا ديتوكس.</li>
+      <li>مفيش وقف أو تقليل أدوية من غير دكتورك.</li>
+      <li>مفيش تحاليل بتشخص الفايبروميالجيا، مفيش تحليل مخصص لها.</li>
+    </ul>
+
+    <p class="note">المحتوى ده توعية تغذوية عامة، ومش تشخيص ولا بديل عن استشارة دكتورك أو تغيير أدويتك.</p>
+    <p class="note">المصادر: مراجعة منهجية عن التدخلات الغذائية في الفايبروميالجيا (Nutrients 2020)، ومراجعة عن تأثير الأكل على الألم (Nutrients 2023)، ومراجعة عن الأنظمة المقيدة (Biomedicines 2024)، وتوصيات EULAR 2017، وإرشادات NICE NG193 (2021)، وصفحة NHS عن الفايبروميالجيا.</p>
+    <a class="fitcta fibro-cta" href="https://wa.me/201060713242?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9%20%D8%A7%D9%84%D9%81%D8%A7%D9%8A%D8%A8%D8%B1%D9%88%D9%85%D9%8A%D8%A7%D9%84%D8%AC%D9%8A%D8%A7%20%D9%88%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D8%A7%D8%B6%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B9%D9%8A%D8%A9" target="_blank" rel="noopener">احجزي متابعتك على واتساب</a>
+  </div>
+</section>
+
+<section class="hsec" id="pcos" data-c="teal"><button class="cardx cardx-in" data-dismiss aria-label="إخفاء">✕</button>
+    <h2>تكيس المبايض</h2>
+    <p class="hlead">حالة هرمونية شائعة — واللي بيساعد فعلاً 💜</p>
+<div class="hintro"><b>مش خطأ منك، ومش نهاية الطريق</b><p>تكيس المبايض (PCOS، والاسم الطبي الأحدث PMOS) حالة هرمونية بتأثر على الدورة والشعر والخصوبة والمزاج. مفيش علاج بيشيله خالص، لكن في علاجات وتغييرات في نمط الحياة بتخفف الأعراض بكتير.</p></div><h3>🔎 أعراض شائعة</h3><div class="hchips"><span class="hchip">دورة غير منتظمة أو فترات طويلة بين الدورات</span><span class="hchip">شعر زايد في الوجه والجسم أو تساقط في شعر الراس</span><span class="hchip">زيادة وزن أو صعوبة في نزول الوزن</span><span class="hchip">صعوبة في الحمل</span><span class="hchip">قلق أو اكتئاب</span><span class="hchip">بشرة دهنية وحبوب</span><span class="hchip">إرهاق شديد</span><span class="hchip">اسمرار سميك في الرقبة أو تحت الإبط</span></div><h3>✅ اللي بيساعد — بحسب NHS</h3><div class="hgrid"><div class="hitem"><span class="hic">🥗</span><div><b>أكل متوازن</b><p>خضار وألياف وبروتين، وأقل سكريات ونشويات مكررة.</p></div></div><div class="hitem"><span class="hic">🚶‍♀️</span><div><b>حركة منتظمة</b><p>بتحسن الوزن والأنسولين والمزاج، ومش لازم تكون رياضة عنيفة.</p></div></div><div class="hitem"><span class="hic">⚖️</span><div><b>نزول وزن لو الوزن زايد</b><p>بيساعد الدورة ترجع تنتظم عند كتير من الحالات.</p></div></div><div class="hitem"><span class="hic">💬</span><div><b>علاج كلامي للقلق والاكتئاب</b><p>التكيس بيرفع القلق، والكلام مع مختص بيساعد.</p></div></div><div class="hitem"><span class="hic">🩺</span><div><b>متابعة دورية مع الطبيب</b><p>لأن التكيس ممكن يزيد خطر السكري والضغط وأمراض القلب، والفحص المنتظم بيقلل الخطر.</p></div></div></div><div class="hnote hvit"><b>🧪 الفحص</b><p>تحاليل هرمونات ومقاومة أنسولين، وسونار على المبايض (بيتعمل بعد 18 سنة). التشخيص قرار طبيب، والأعراض لوحدها مش كفاية.</p></div><div class="hnote hwarn"><b>🩺 امتى تروحي لطبيب</b><p>لو عندك أعراض بتأثر على يومك أو شكلك إن عندك تكيس، أو بقالك فترة بتجربي تحملي من غير نتيجة — الفحص بيفرق.</p></div><p class="hsrc">المصادر: <a href="https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/" target="_blank" rel="noopener" dir="ltr">NHS — تكيس المبايض (PMOS)</a></p>
+    <p class="cav">الكلام هنا للتوعية والدعم بس، ومش تشخيص ولا بديل عن دكتورك أو خطتك العلاجية.</p>
+<div class="acc"><details><summary>ده معناه إن عندي تكيس؟</summary><p>الأعراض لوحدها مش كفاية للتشخيص. المحتاج فحص هرمونات ومقاومة أنسولين وسونار على المبايض (بعد ١٨ سنة)، والقرار للطبيب.</p></details><details><summary>التكيس بيتشفي؟</summary><p>لأ، مفيش علاج بيشيله خالص. لكن الأكل المتوازن والحركة المنتظمة والنوم والدوا بيخففوا الأعراض بكتير.</p></details><details><summary>أبدأ منين؟</summary><p>خطوة واحدة: قللي السكريات والنشويات المكررة، وامشي ٢٠–٣٠ دقيقة في اليوم، ونامي في ميعاد ثابت.</p></details></div>
+    </section>
+<section class="hsec" id="insulin" data-c="sky"><button class="cardx cardx-in" data-dismiss aria-label="إخفاء">✕</button>
+    <h2>مقاومة الأنسولين والسكري</h2>
+    <p class="hlead">السكر بيعلى بهدوء — والفحص هو اللي بيكشفه 💙</p>
+<div class="hintro"><b>إيه اللي بيحصل في جسمك؟</b><p>الأنسولين هو الهرمون اللي بيدخل السكر من الدم للخلايا. لما الخلايا متستجيبش له كويس (مقاومة أنسولين)، البنكرياس بيشتغل أكتر لحد ما السكر يبدأ يعلى. كتير من الناس عندهم مقاومة سنين من غير أعراض، ولما السكر يعلى أكتر بيبقى اسمه سكري من النوع 2.</p></div><h3>🔎 أعراض ممكن تظهر</h3><div class="hchips"><span class="hchip">عطش طول الوقت</span><span class="hchip">تبوّل أكتر من المعتاد</span><span class="hchip">تعب شديد</span><span class="hchip">نزول وزن من غير محاولة</span><span class="hchip">رؤية مشوشة</span><span class="hchip">جروح بتبطأ في الالتئام</span><span class="hchip">حكة أو التهابات متكررة</span><span class="hchip">كتير من الحالات من غير أي أعراض خالص</span></div><h3>✅ اللي بيساعد — بحسب NHS</h3><div class="hgrid"><div class="hitem"><span class="hic">🥗</span><div><b>أكل متوازن</b><p>خضار وألياف وبروتين، وأقل سكريات ومشروبات سكرية ونشويات مكررة.</p></div></div><div class="hitem"><span class="hic">🚶‍♀️</span><div><b>حركة منتظمة</b><p>المشي والحركة اليومية بيحسنوا استجابة الجسم للأنسولين.</p></div></div><div class="hitem"><span class="hic">⚖️</span><div><b>نزول وزن لو الوزن زايد</b><p>من أهم الحاجات اللي بتقلل خطر السكري من النوع 2.</p></div></div><div class="hitem"><span class="hic">😴</span><div><b>نوم كافي وتوتر أقل</b><p>قلة النوم والتوتر المزمن بيرفعوا السكر.</p></div></div><div class="hitem"><span class="hic">🧪</span><div><b>تحليل ومتابعة</b><p>التحليل هو اللي بيحدد، والمتابعة بتمنع المضاعفات.</p></div></div></div><div class="hnote hcalm"><b>💡 مهم</b><p>الأكل والحركة جزء من العلاج، ومش بديل عن الدوا أو المتابعة الطبية. ومتوقفيش أي دوا من نفسك.</p></div><div class="hnote hwarn"><b>🩺 امتى تروحي لطبيب</b><p>لو عندك أي عرض من دول، أو في تاريخ عائلي للسكري، أو وزنك زايد — تحليل بسيط بيوضح كل حاجة. متستنيش لحد ما الأعراض تزيد.</p></div><p class="hsrc">المصادر: <a href="https://www.nhs.uk/conditions/type-2-diabetes/" target="_blank" rel="noopener" dir="ltr">NHS — السكري من النوع 2</a> · <a href="https://www.nhs.uk/conditions/type-2-diabetes/symptoms/" target="_blank" rel="noopener" dir="ltr">NHS — أعراض السكري من النوع 2</a></p>
+    <p class="cav">الكلام هنا للتوعية والدعم بس، ومش تشخيص ولا بديل عن دكتورك أو خطتك العلاجية.</p>
+<div class="acc"><details><summary>أعرف إزاي إن عندي مقاومة أنسولين؟</summary><p>بتحليل بسيط عند الدكتور: سكر صايم وتراكمي ومقاومة أنسولين. الأعراض لوحدها مش كفاية.</p></details><details><summary>الحركة لازم تكون رياضة عنيفة؟</summary><p>لأ. المشي بعد الأكل بيفرق، وأي حركة منتظمة أحسن من مفيش.</p></details><details><summary>أوقف الدوا لو الأرقام اتظبطت؟</summary><p>لأ. ممنوع توقفي أي دوا من نفسك، القرار للطبيب.</p></details></div>
+    </section>
+<section class="hsec" id="sleep" data-c="blue"><button class="cardx cardx-in" data-dismiss aria-label="إخفاء">✕</button>
+    <h2>النوم والأرق</h2>
+    <p class="hlead">أغلب الأرق بيتحسن بتغيير العادات قبل أي دوا 🌙</p>
+<div class="hintro"><b>الأرق مش بس ليلة وحشة</b><p>الأرق يعني صعوبة منتظمة في النوم، وغالبًا بيتحسن بتغيير عادات النوم. لو مستمر أقل من 3 شهور يبقى أرق قصير المدى، ولو 3 شهور أو أكتر يبقى طويل المدى ومحتاج متابعة.</p></div><h3>🔎 علامات الأرق</h3><div class="hchips"><span class="hchip">صعوبة الدخول في النوم</span><span class="hchip">صحوات متكررة بالليل</span><span class="hchip">صحيان بدري ومش بترجعي تنامي</span><span class="hchip">تعب بعد النوم</span><span class="hchip">تركيز ضعيف وتوتر في النهار</span></div><div class="hnote hcalm"><b>⏰ كام ساعة نوم محتاجة؟</b><p>في المتوسط: الكبار 7–9 ساعات، والأطفال 9–13، والرضّع والصغار 12–17. الأرقام دليل، ومش لازم تطابقيها بالحرف.</p></div><h3>🌙 قبل النوم</h3><div class="htwo"><div><b>✅ اعملي</b><ul class="hlist"><li>نامي لما تحسي بالنعاس بس</li><li>اصحي في نفس الميعاد كل يوم، حتى في الويك إند</li><li>استرخاء ساعة قبل النوم: حمام دافي أو كتاب</li><li>أوضة مظلمة وهادية ودرجة حرارة مريحة</li><li>حركة في النهار مش قبل النوم</li><li>فرشة ووسادة مريحة</li></ul></div><div><b>🚫 بلاش</b><ul class="hlist"><li>كافيين وكحول وتدخين قبل النوم بـ6 ساعات</li><li>وجبة تقيلة بالليل</li><li>رياضة قبل النوم بـ4 ساعات</li><li>موبايل وتلفزيون قبل النوم</li><li>قيلولة بالنهار</li><li>النوم الزايد بعد ليلة وحشة</li></ul></div></div><div class="hnote hvit"><b>💊 والعلاج؟</b><p>العلاج السلوكي للنوم (CBT) هو الأساس، والحبوب المنومة بقت قليل ما بتتوصف لأن ليها آثار جانبية وبتعمل اعتماد، ومش بتتاخد أكتر من أسابيع.</p></div><div class="hnote hwarn"><b>🩺 امتى تروحي لطبيب</b><p>لو جربتي تغيير العادات ومفيش تحسن، أو الأرق مستمر شهور، أو بيأثر على شغلك ويومك — روحي لطبيب. وكمان لو حد قالك إنك بتشخري أو بتتوقفي عن التنفس في النوم.</p></div><p class="hsrc">المصادر: <a href="https://www.nhs.uk/conditions/insomnia/" target="_blank" rel="noopener" dir="ltr">NHS — الأرق</a></p>
+    <p class="cav">الكلام هنا للتوعية والدعم بس، ومش تشخيص ولا بديل عن دكتورك أو خطتك العلاجية.</p>
+<div class="acc"><details><summary>كام ساعة نوم محتاجة؟</summary><p>في المتوسط الكبار ٧–٩ ساعات. الأرقام دليل ومش لازم تطابقيها بالحرف.</p></details><details><summary>أخد حبوب نوم؟</summary><p>الأقراص حل قصير المدى بوصفة دكتور، ومش أول حل. الأول نضبط الروتين والضوء والكافيين.</p></details><details><summary>الأرق ده هيفضل معايا؟</summary><p>الأرق قابل للعلاج. لو كمل شهور أو مأثر على يومك، اروحي لطبيب.</p></details></div>
+    </section>
+<section class="hsec" id="anemia" data-c="leaf"><button class="cardx cardx-in" data-dismiss aria-label="إخفاء">✕</button>
+    <h2>نقص الحديد والأنيميا</h2>
+    <p class="hlead">أشهر سبب للتعب عند الستات — وبيتعالج 🍎</p>
+<div class="hintro"><b>مش كسل… ده حديد قليل</b><p>أنيميا نقص الحديد بتحصل لما الحديد يقل في الجسم، وغالبًا بسبب نزيف (زي دورة غزيرة) أو حمل أو أكل مش فيه حديد كفاية. العلاج حبوب حديد وأكل غني بالحديد، بس لازم نعرف سبب النقص الأول.</p></div><h3>🔎 أعراض شائعة</h3><div class="hchips"><span class="hchip">تعب وضيق نفس مع المجهود</span><span class="hchip">خفقان أو إحساس بضربات القلب</span><span class="hchip">شحوب في الوجه</span><span class="hchip">صداع</span><span class="hchip">تساقط شعر أكتر من المعتاد</span><span class="hchip">أظافر بتتقصف أو بتغير شكلها</span><span class="hchip">لسان متقرح أو بيوجع</span><span class="hchip">رغبة غريبة في أكل حاجات مش أكل</span></div><h3>🍽️ الأكل والحديد</h3><div class="htwo"><div><b>✅ أكتر من</b><ul class="hlist"><li>خضار ورقية داكنة: سبانخ، جرجير، كرنب</li><li>حبوب وخبز مدعم بالحديد</li><li>لحوم</li><li>فواكه مجففة: مشمش، قراصيا، زبيب</li><li>بقوليات: عدس، فول، بسلة</li></ul></div><div><b>🚫 أقل من</b><ul class="hlist"><li>شاي</li><li>قهوة</li><li>لبن ومنتجات ألبان</li><li>حبوب كاملة بكميات كبيرة مع وجبة الحديد</li></ul></div></div><div class="hnote hcalm"><b>💊 حبوب الحديد</b><p>بتتاخد حوالي 6 شهور، وعصير برتقال بعد الحبة بيساعد على الامتصاص. ممكن تعملي إمساك أو مغص — خديها مع الأكل أو بعده، وكمليها حتى لو حسيتي بآثار.</p></div><div class="hnote hwarn"><b>⚠️ أمان مهم</b><p>حبوب الحديد بعيدة عن متناول الأطفال تمامًا — الجرعة الزايدة عند طفل ممكن تكون خطيرة.</p></div><div class="hnote hwarn"><b>🩺 امتى تروحي لطبيب</b><p>لو عندك الأعراض دي، تحليل صورة دم كاملة هو اللي بيحدد. ومتاخديش مكملات حديد من نفسك من غير تحليل — زيادة الحديد ليها ضرر.</p></div><p class="hsrc">المصادر: <a href="https://www.nhs.uk/conditions/iron-deficiency-anaemia/" target="_blank" rel="noopener" dir="ltr">NHS — أنيميا نقص الحديد</a></p>
+    <p class="cav">الكلام هنا للتوعية والدعم بس، ومش تشخيص ولا بديل عن دكتورك أو خطتك العلاجية.</p>
+<div class="acc"><details><summary>أعرف إني عندي نقص حديد إزاي؟</summary><p>بتحليل دم عند الدكتور. التعب والشحوب والدوخة لوحدهم مش دليل.</p></details><details><summary>حبوب الحديد بتاخد قد إيه؟</summary><p>حوالي ٦ شهور، وعصير برتقال بعد الحبة بيساعد على الامتصاص. كمليها حتى لو حسيتي بآثار.</p></details><details><summary>أشرب شاي مع الأكل؟</summary><p>الأحسن لأ. الشاي والقهوة واللبن بيقللوا امتصاص الحديد، سيبيهم بعد الوجبة بساعتين.</p></details></div>
+    </section>
+<section class="hsec" id="calm" data-c="teal"><button class="cardx cardx-in" data-dismiss aria-label="إخفاء">✕</button>
+    <h2>القلق ونوبات الهلع</h2>
+    <p class="hlead">تفهمي اللي بيحصل، وتعدي النوبة أهدى 🌤️</p>
+<div class="hintro"><b>القلق مش ضعف</b><p>القلق شعور طبيعي، لكن لما يبقى متكرر أو بيضايق يومك بيبقى محتاج متابعة. ونوبة الهلع مرعبة بس مش خطيرة، ومش بتسبب ضرر للجسم، وبتخلص عادة في 5–20 دقيقة.</p></div><h3>🔎 شكل النوبة</h3><div class="hchips"><span class="hchip">خفقان في القلب</span><span class="hchip">ضيق نفس</span><span class="hchip">دوخة أو إحساس بالإغماء</span><span class="hchip">رجفة أو عرق</span><span class="hchip">غثيان</span><span class="hchip">ألم في الصدر</span><span class="hchip">تنميل في اليدين</span><span class="hchip">إحساس بخطر أو خوف شديد</span></div><h3>🌿 وقت النوبة: 5 خطوات</h3><div class="hsteps"><div class="hitem"><span class="hic">🪑</span><div><b>اقعدي مكانك لو تقدري</b><ul class="hlist"><li>الهروب بيعلّم المخ إن الموقف خطر، فبيزيد الخوف المرة الجاية</li></ul></div></div><div class="hitem"><span class="hic">🌬️</span><div><b>تنفسي ببطء</b><ul class="hlist"><li>شهيق من الأنف 4 ثواني، وزفير أطول 6–8 ثواني</li><li>كرري 3–5 دقايق حتى لو مش حاسة بفرق</li></ul></div></div><div class="hitem"><span class="hic">💬</span><div><b>ذكّري نفسك</b><ul class="hlist"><li>دي نوبة قلق: مزعجة بس مش خطيرة، وهتعدي</li></ul></div></div><div class="hitem"><span class="hic">👀</span><div><b>ارجعي للّحظة الحالية</b><ul class="hlist"><li>عدّي 5 حاجات شايفاها، وامسكي حاجة باردة</li></ul></div></div><div class="hitem"><span class="hic">🤍</span><div><b>متضايقيش نفسك</b><ul class="hlist"><li>النوبة مش تقصير منك، والجهاز العصبي بيهدى بالأمان مش بالضغط</li></ul></div></div></div><h3>✅ عشان النوبات تقل</h3><div class="hgrid"><div class="hitem"><span class="hic">🌿</span><div><b>تمرين تنفس أو استرخاء كل يوم</b><p>وقت هادي كل يوم، ووقت قبل النوم.</p></div></div><div class="hitem"><span class="hic">🚶‍♀️</span><div><b>متتجنبيش المواقف اللي بتخوفك</b><p>خديها بالتدريج بدل ما تتجنبيها خالص.</p></div></div><div class="hitem"><span class="hic">🏃‍♀️</span><div><b>حركة منتظمة</b><p>بتقلل التوتر والتوتر العضلي.</p></div></div><div class="hitem"><span class="hic">🍽️</span><div><b>وجبات منتظمة وكافيين أقل</b><p>السكر والكافيين والكحول بيزودوا النوبات.</p></div></div><div class="hitem"><span class="hic">💬</span><div><b>علاج كلامي (CBT)</b><p>من أنجح حاجات القلق، وبيتعلم مهارات بتفضل معاك.</p></div></div></div><div class="hnote hwarn"><b>🩺 امتى تروحي لطبيب</b><p>لو النوبات كتير، أو بتوقف حياتك، أو بتوصلك لهلع شديد — العلاج النفسي والدوائي عند طبيب مش ضعف، ده وعي. ولو عندك ألم صدر جديد أو مستمر، اطمني بالفحص الأول.</p></div><p class="hsrc">المصادر: <a href="https://www.nhs.uk/mental-health/conditions/panic-disorder/" target="_blank" rel="noopener" dir="ltr">NHS — نوبات الهلع</a> · <a href="https://www.nhsinform.scot/healthy-living/mental-wellbeing/anxiety-and-panic/how-to-deal-with-panic-attacks" target="_blank" rel="noopener" dir="ltr">NHS inform — التعامل مع الهلع</a></p>
+    <p class="cav">الكلام هنا للتوعية والدعم بس، ومش تشخيص ولا بديل عن دكتورك أو خطتك العلاجية.</p>
+<div class="acc"><details><summary>دي نوبة قلب ولا نوبة هلع؟</summary><p>نوبة الهلع مزعجة جدًا لكن مش خطيرة وهتعدي. لو أول مرة أو الأعراض جديدة، اطمني بالفحص عند دكتور.</p></details><details><summary>أتجنب المواقف اللي بتخوفني؟</summary><p>لأ. التجنب بيعلّم المخ إن الموقف خطر. خديها بالتدريج.</p></details><details><summary>التمرين والتنفس بيساعدوا؟</summary><p>أيوه، تمرين تنفس أو استرخاء كل يوم بيهدي الجهاز العصبي مع الوقت.</p></details></div>
+    </section>
+<section class="hsec" id="diets" data-c="leaf"><button class="cardx cardx-in" data-dismiss aria-label="إخفاء">✕</button>
+    <h2>الأنظمة الغذائية</h2>
+    <p class="hlead">نماذج يوم كامل من التطبيق — اختاري اللي يشبه حالتك</p>
+<div class="hintro"><b>نموذج يوم، مش حمية قاسية</b><p>كل نموذج تحت فيه فطار وغداء وعشا وسناك اختياري، وحاجات تركزي عليها وحاجات تقللي منها، ومصادره. الأرقام والكميات مش مطلوبة بالحرف — الهدف إنك تمشي على نمط تقدر تكمل عليه.</p></div><div class="hplan"><span class="hchip hplan-chip">نموذج يوم · نزول الوزن</span><h3>نزول وزن صحي ومستدام</h3><p class="hplan-sub">تدريجي وثابت أفضل من الحميات القاسية.</p><div class="hmeals"><div class="hmeal"><b>فطار</b><span>فول مدمس بزيت زيتون قليل مع سلطة، وبيضة مسلوقة</span></div><div class="hmeal"><b>غداء</b><span>فراخ أو سمك مشوي، خضار مطبوخ وسلطة، ورز أسمر</span></div><div class="hmeal"><b>عشا</b><span>زبادي سادة مع خيار، ونص رغيف بلدي</span></div><div class="hmeal"><b>سناك اختياري</b><span>ثمرة فاكهة، أو جزرة وخيار</span></div></div><div class="htwo"><div><b>اختاري</b><ul class="hlist"><li>خضار، فاكهة، بقوليات، سمك، فراخ، حبوب كاملة</li></ul></div><div><b>قللي</b><ul class="hlist"><li>مشروبات محلاة وحلويات ومقليات وأكل سريع</li></ul></div></div><div class="hnote hcalm"><b>مهم</b><p>الطبق: نص خضار وفاكهة، ربع حبوب كاملة، ربع بروتين صحي، مع زيوت نباتية صحية بكمية معتدلة (Harvard). لو عندك حالة صحية أو بتاخدي أدوية، استشيري طبيبك.</p></div><p class="hsrc">المصادر: CDC · Harvard Healthy Eating Plate (نزول الوزن)</p></div><div class="hplan"><span class="hchip hplan-chip">نموذج يوم · تكيس المبايض (لمن تحتاج نزول وزن)</span><h3>نزول الوزن مع تكيس المبايض</h3><p class="hplan-sub">لمن عندها زيادة وزن وطبيبها نصحها بنزوله. مش كل مريضة محتاجة ده.</p><div class="hmeals"><div class="hmeal"><b>فطار</b><span>عجة بيضتين بالخضار، ونص رغيف خبز أسمر</span></div><div class="hmeal"><b>غداء</b><span>سمك أو فراخ مشوي، سلطة كبيرة، وحمص أو عدس مطبوخ</span></div><div class="hmeal"><b>عشا</b><span>شوربة خضار وعدس، وزبادي سادة</span></div><div class="hmeal"><b>سناك اختياري</b><span>ثمرة فاكهة، أو لوز بكمية صغيرة</span></div></div><div class="htwo"><div><b>ركزي عليه</b><ul class="hlist"><li>خضار وفاكهة، بقوليات، حبوب كاملة، سمك، بروتين خفيف</li></ul></div><div><b>قللي منه</b><ul class="hlist"><li>سكريات مضافة ومشروبات محلاة ومصنّعات</li></ul></div></div><div class="hnote hvit"><b>مهم</b><p>الإرشاد الدولي بيقول إن أكتر أكل متوازن ممكن يناسب لتقليل السعرات ونزول الوزن، وإن نمط الحياة الصحي مطلوب لكل مريضات التكيس. نزول ٥٪ من الوزن ممكن يقلل مقاومة الأنسولين والتستوستيرون.</p></div><p class="hsrc">المصادر: NICE · الإرشاد الدولي لتكيس المبايض 2023 · CKS (تكيس المبايض)</p></div><div class="hplan"><span class="hchip hplan-chip">نموذج يوم · مقاومة الأنسولين</span><h3>نزول الوزن مع مقاومة الأنسولين</h3><p class="hplan-sub">أكل غني بالألياف بيقلل ارتفاع السكر، وفقدان ٥٪ من الوزن بيفيد.</p><div class="hmeals"><div class="hmeal"><b>فطار</b><span>شوفان مطبوخ مع زبادي سادة، وتوت أو تفاحة صغيرة</span></div><div class="hmeal"><b>غداء</b><span>سمك أو فراخ مشوي، سلطة وخضار غير نشوي (نص الطبق)، وعدس أو رز أسمر</span></div><div class="hmeal"><b>عشا</b><span>بيض أو فراخ مشوي مع خضار، ونص رغيف خبز أسمر</span></div><div class="hmeal"><b>سناك اختياري</b><span>تفاحة أو كمثرى، أو لوز وخيار</span></div></div><div class="htwo"><div><b>ركزي عليه</b><ul class="hlist"><li>حبوب كاملة، سمك، بروتين خفيف، خضار غير نشوي، فاكهة مناسبة</li></ul></div><div><b>قللي منه</b><ul class="hlist"><li>خبز أبيض ورز أبيض ومكرونة، مشروبات محلاة، حلويات، مصنّعات ودهون مشبعة</li></ul></div></div><div class="hnote hvit"><b>مهم</b><p>لو بتستخدمي الإنسولين أو أدوية ممكن تسبب هبوط في السكر، راجعي طبيبك قبل تغيير الكميات.</p></div><p class="hsrc">المصادر: CDC · Harvard Healthy Eating Plate · Cleveland Clinic (مقاومة الأنسولين)</p></div><div class="hplan"><span class="hchip hplan-chip">نموذج يوم · خمول الغدة الدرقية</span><h3>نزول الوزن مع خمول الغدة الدرقية</h3><p class="hplan-sub">مفيش حمية بتعالج الخمول. العلاج بالدوا، والأكل المتوازن بيساعد على نزول الوزن.</p><div class="hmeals"><div class="hmeal"><b>فطار</b><span>بيضتين مسلوقتين مع خيار وطماطم، ونص رغيف بلدي</span></div><div class="hmeal"><b>غداء</b><span>صدر فراخ مشوي أو سمك، سلطة وخضار مطبوخ، وعدس أو رز أسمر</span></div><div class="hmeal"><b>عشا</b><span>زبادي سادة مع خيار وجرجير، وثمرة فاكهة</span></div><div class="hmeal"><b>سناك اختياري</b><span>تفاحة أو كمثرى، أو لوز بكمية صغيرة</span></div></div><div class="htwo"><div><b>الأساس</b><ul class="hlist"><li>خضار، فاكهة، بقوليات، سمك وفراخ، حبوب كاملة</li></ul></div><div><b>خففي</b><ul class="hlist"><li>مكملات «تنشيط الغدة» من غير طبيب، والسكريات والمصنّعات</li></ul></div></div><div class="hnote hcalm"><b>مهم</b><p>الليفوثيروكسين غالبًا بيتاخد على معدة فاضية قبل الفطار بـ٣٠–٦٠ دقيقة. أقراص الكالسيوم والحديد باعدي بينها وبين الدوا ٤ ساعات على الأقل. الصويا والجوز والألياف ممكن تأثر على الدوا، فاسألي دكتورك عن توقيتها.</p></div><p class="hsrc">المصادر: MedlinePlus (الليفوثيروكسين) · Mayo Clinic (خمول الغدة) · CDC (نزول الوزن)</p></div><div class="hnote hwarn"><b>🩺 امتى تروحي لطبيب</b><p>لو عندك حالة صحية أو بتاخدي أدوية (خصوصًا الإنسولين أو أدوية السكر أو الغدة)، راجعي طبيبك قبل ما تغيري كميات الأكل.</p></div>
+    <p class="cav">الكلام هنا للتوعية والدعم بس، ومش تشخيص ولا بديل عن دكتورك أو خطتك العلاجية.</p>
+<div class="acc"><details><summary>أنهي نموذج أختار؟</summary><p>نموذج نزول الوزن لو هدفك نزول تدريجي، ونموذج التكيس لو عندك تكيس وطبيبك نصحك بالنزول، ونموذج مقاومة الأنسولين لو تحاليلك باينة كده، ونموذج الغدة لو عندك خمول. أي حالة تانية، ابدأي بالنموذج الأول.</p></details><details><summary>لازم أزن الأكل؟</summary><p>لأ. التطبيق بيقيس الطبق: نص خضار وفاكهة، ربع حبوب كاملة، ربع بروتين — من غير ميزان.</p></details><details><summary>ينفع مع الدوا؟</summary><p>الأكل جزء من العلاج ومش بديل عن الدوا. لو بتاخدي إنسولين أو أدوية سكر، متغيريش الكميات من غير طبيبك.</p></details></div>
+    </section>
+<section class="hsec" id="track" data-c="sky"><button class="cardx cardx-in" data-dismiss aria-label="إخفاء">✕</button>
+    <h2>متابعاتي اليومية</h2>
+    <p class="hlead">ماء، خطوات، ونوم — والستريك بيحسب لوحده</p>
+<div class="hintro"><b>تسجيل في ثانية</b><p>في التطبيق، كل يوم بتسجّلي تلات حاجات بس: كام كوباية ماء شربتي، وكام خطوة مشيتي، وكام ساعة نمتي. اليوم بيتحسب «مكتمل» لما توصلي لأهدافك التلاتة، والستريك بيزيد يوم ورا يوم.</p></div><h3>🎯 الأهداف اللي التطبيق بيحسبها</h3><div class="hgrid"><div class="hitem"><span class="hic">💧</span><div><b>٨ أكواب ماء</b><p>تقريبًا ٢ لتر، موزعة على اليوم مش مرة واحدة.</p></div></div><div class="hitem"><span class="hic">🚶‍♀️</span><div><b>٦٠٠٠ خطوة</b><p>حوالي ٤٠–٦٠ دقيقة مشي عادي، وتقدري تقسّميها.</p></div></div><div class="hitem"><span class="hic">😴</span><div><b>٧ ساعات نوم</b><p>والأحسن في ميعاد ثابت، حتى في الويك إند.</p></div></div><div class="hitem"><span class="hic">🔥</span><div><b>الستريك</b><p>عدد الأيام المتصلة اللي كمّلتي فيها التلاتة. لو فاتك يوم، الستريك يبدأ من جديد.</p></div></div></div><h3>📈 سجل التقدم</h3><div class="hgrid"><div class="hitem"><span class="hic">⚖️</span><div><b>الوزن والقياسات</b><p>بتسجّلي وزنك وقياساتك، والتطبيق بيرسم لك الفرق مع الوقت — مش يوم بيوم.</p></div></div><div class="hitem"><span class="hic">📅</span><div><b>سجل شهري</b><p>كل شهر بتشوفي كام يوم كمّلتي فيه، وإيه أكتر حاجة بتوقفك.</p></div></div></div><div class="hnote hcalm"><b>💡 مهم</b><p>الأرقام دليل على الالتزام، مش حكم على جسمك. يوم مش مكتمل مش نهاية الطريق — كملي تاني يوم.</p></div>
+    <p class="cav">الكلام هنا للتوعية والدعم بس، ومش تشخيص ولا بديل عن دكتورك أو خطتك العلاجية.</p>
+<div class="acc"><details><summary>الستريك بيتحسب إزاي؟</summary><p>اليوم بيتحسب لما توصلي ٨ أكواب و٦٠٠٠ خطوة و٧ ساعات نوم. الستريك بيعد الأيام المتصلة اللي حققتي فيها ده، وبيبدأ من جديد لو فاتك يوم.</p></details><details><summary>المتابعة اليومية دي جزء من الكورس؟</summary><p>المتابعة اليومية في التطبيق مجانية. المتابعة الأسبوعية مع د. أمنية هي اللي بـ٢٥٠ جنيه في الشهر.</p></details><details><summary>محتاجة أفتح التطبيق كل يوم؟</summary><p>أحسن حاجة تسجلي في نفس الوقت كل يوم، ثانية واحدة كفاية.</p></details></div>
+    </section>
+<section class="biz-sec" id="water" data-c="ice">
+  <div class="biz-sec-head"><div>
+    <span class="biz-kicker">حاسبة سريعة</span>
+    <h2>تشربي مية قد إيه في اليوم؟</h2>
+    <p class="sub">تقدير تقريبي على وزنك — مش تشخيص ولا نصيحة طبية</p>
+  </div></div>
+  <div class="ncard">
+    <div class="calc">
+      <input id="wKg" type="number" inputmode="decimal" min="30" max="250" step="1" placeholder="وزنك بالكيلو" dir="ltr" aria-label="الوزن بالكيلو">
+      <button id="wGo" type="button">احسبي</button>
+    </div>
+    <div class="out" id="wOut" hidden></div>
+    <p class="note">الحساب تقريبي (٣٥ مل لكل كيلو في اليوم) للتوعية بس. لو عندك مشكلة في الكلى أو القلب أو الضغط، أو إنتي حامل أو بترضعي، اسألي دكتورك الأول.</p>
+  </div>
+</section>
+
+<section class="biz-sec" id="fit" data-c="leaf">
+  <div class="biz-sec-head"><div>
+    <span class="biz-kicker">قبل ما تحجزي</span>
+    <h2>هل الكورس مناسب ليكي؟</h2>
+    <p class="sub">علّمي على اللي ينطبق عليكي — النتيجة تحت</p>
+  </div></div>
+  <div class="ncard">
+    <ul class="chk" id="fitList">
+      <li><input type="checkbox"><span>بتدوري على نظام تقدر تكملي عليه، مش رجيم قاسي تبطلي بعد أسبوع.</span></li>
+      <li><input type="checkbox"><span>عندك ١٠ لـ ١٥ دقيقة في اليوم للتمارين الخفيفة.</span></li>
+      <li><input type="checkbox"><span>محتاجة حد يتابعك كل أسبوع على واتساب.</span></li>
+      <li><input type="checkbox"><span>عايزة تفهمي أكل البيت المصري، مش قوايم جاهزة مش من حياتك.</span></li>
+      <li><input type="checkbox"><span>مستعدة تبدأي دلوقتي، مش تستني «يوم الاتنين».</span></li>
+    </ul>
+    <p class="fitout" id="fitOut">علّمي على اللي ينطبق عليكي.</p>
+    <a class="fitcta" href="https://wa.me/201060713242" target="_blank" rel="noopener">مش متأكدة؟ اسألي على واتساب</a>
+  </div>
+</section>
+
+<section class="biz-sec" id="app" data-c="sky">
+  <div class="biz-sec-head">
+    <div>
+      <span class="biz-kicker">جوه التطبيق</span>
+      <h2>أدوات بتستخدميها كل يوم</h2>
+      <p class="sub">متابعة VIP، والأذكار، والمسبحة، ومتابعاتك اليومية</p>
+    </div>
+  </div>
+</section>
+<section class="members" id="members" data-c="blue">
+    <span class="mlock" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/></svg></span>
+    <h2>قسم الأعضاء — معاينة تجريبية</h2>
+    <p><a class="msub-btn" style="display:inline-block;text-decoration:none" href="./members.html">معاكي كود؟ ادخلي على متابعتك مع د. أمنية</a></p>
+    <p class="msub">دي معاينة لشكل قسم الأعضاء اللي جاي. الكود والاشتراك المدفوع لسه مش مفعّلين على الصفحة — المتابعة دلوقتي بتتم على واتساب.</p>
+    <div class="mpeek" id="mpeek">
+      <ul>
+        <li>خطة أكل على مقاس حالتك، وبتتعدل كل أسبوع</li>
+        <li>تمارين خفيفة على قد يومك</li>
+        <li>سجل وزن ومتابعة يومية على جهازك</li>
+        <li>متابعة أسبوعية على واتساب مع د. أمنية</li>
+      </ul>
+    </div>
+    <button class="msub-btn" id="mpeekBtn" type="button">شوفي المعاينة</button>
+    <p class="mnote mnote-top">معاينة بس — مفيش دفع ولا كود على الصفحة. اللي هتكتبيه بيتحفظ على جهازك لوحده.</p>
+    <div class="mbody" id="mbody" hidden>
+      <div class="mbar"><span id="mexp">معاينة</span><button class="mlockbtn" id="mlockBtn" type="button">اقفلي المعاينة</button></div>
+      <div class="mcard">
+        <h4>سجل الوزن</h4>
+        <div class="wrow"><input id="wVal" type="number" inputmode="decimal" step="0.1" placeholder="الوزن بالكيلو" dir="ltr"><button id="wAdd" type="button">أضيفي</button></div>
+        <ul class="wlist" id="wList"></ul>
+        <p class="wdiff" id="wDiff"></p>
+      </div>
+      <div class="mcard">
+        <h4>متابعة اليوم</h4>
+        <div class="hab" id="hab">
+          <label><input type="checkbox" data-h="water"> شربت ٨ كبايات مية</label>
+          <label><input type="checkbox" data-h="walk"> مشيت ٣٠ دقيقة</label>
+          <label><input type="checkbox" data-h="meal"> التزمت بوجباتي</label>
+          <label><input type="checkbox" data-h="sleep"> نمت كفاية</label>
+        </div>
+      </div>
+      <div class="mcard">
+        <h4>خطة الشهر</h4>
+        <ol class="wplan">
+          <li><b>الأسبوع ١:</b> بنبدأ من وزنك وحالتك، ونظبط الخطة على روتينك.</li>
+          <li><b>الأسبوع ٢:</b> تثبيت العادات: المية، المشي، ومواعيد الأكل.</li>
+          <li><b>الأسبوع ٣:</b> تعديل الخطة على النتايج اللي بتكتبيها هنا.</li>
+          <li><b>الأسبوع ٤:</b> مراجعة الشهر وتحديد خطة الشهر الجاي.</li>
+        </ol>
+      </div>
+      <button class="msend" id="msend" type="button">معاينة: ابعتي متابعة الأسبوع على واتساب</button>
+      <p class="mnote">دي معاينة للشكل بس: التسجيلات بتتحفظ على جهازك، والاشتراك الحقيقي والكود لسه مش مفعّلين هنا.</p>
+    </div>
+  </section>
+<section class="slogan" data-c="sun">
+    مهما لفيت ومهما احترت، هنا مكانك، وهتخس يعني هتخس
+  </section>
+<section class="adh" id="adhkar" data-c="leaf">
+    <h2>الأذكار والأدعية</h2>
+    <p class="asub">أدعية وأذكار من التطبيق نفسه، مع الفضل والمصدر. افتحي اللي تحبيه.</p>
+    <div class="acc"><details><summary>مفتاحك للغنى (يوميًا) <span style="opacity:.7;font-weight:600">(4)</span></summary><ol><li>اللهم يا غني يا حميد، يا مبدئ يا معيد، يا رحيم يا ودود، أغنني بحلالك عن حرامك، وبفضلك عمن سواك.</li><li>يا رزاق، ارزقني من حيث لا أحتسب، ويا فتاح، افتح لي أبواب الرزق، ويا كريم، أكرمني بواسع فضلك، ويا وهاب، هب لي رزقًا واسعًا مباركًا فيه.</li><li>بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء، وهو السميع العليم (تقال ثلاثًا).</li><li>اللهم إني أسألك باسمك الأعظم الذي إذا دعيت به أجبت، وإذا سئلت به أعطيت، أن ترزقني وجميع المسلمين من فضلك الواسع، وأن تبارك لنا فيما رزقتنا، وأن تجعله رزقًا حلالًا طيبًا.</li></ol><span class="src">دعاء بطلب الرزق الحلال والبركة. فيه معنى دعاء ثابت في الترمذي: «اللهم اكفني بحلالك عن حرامك وأغنني بفضلك عمن سواك»، وذكر «بسم الله الذي لا يضر مع اسمه شيء» ثابت في أبي داود والترمذي لمن قاله ثلاثًا صباحًا ومساءً.</span></details><details><summary>التحصين <span style="opacity:.7;font-weight:600">(3)</span></summary><ol><li>بسم الله على نفسي وأهلي وذريتي ومالي، وبيتي بسم الله خير الأسماء، بسم الله الذي لا يضر مع اسمه أذى، بسم الله الكافي، بسم الله الشافي، بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم.</li><li>حصنت نفسي وأهلي وذريتي ومالي وبيتي بالله الحي القيوم الذي لا يموت والإنس والجن يموتون، ورفع الله عنا السوء والأذى، ولا حول ولا قوة إلا بالله العلي العظيم.</li><li>اللهم صل وسلم على محمد وعلى آله الطيبين.</li></ol><span class="src">دعاء للحفظ والتحصين. جملة «بسم الله الذي لا يضر مع اسمه شيء» ثابتة في أبي داود والترمذي، وباقي النص صياغة متداولة.</span></details><details><summary>الباقيات الصالحات <span style="opacity:.7;font-weight:600">(5)</span></summary><ol><li>الحمد لله.</li><li>لا إله إلا الله.</li><li>الله أكبر.</li><li>سبحان الله وبحمده.</li><li>لا حول ولا قوة إلا بالله.</li></ol><span class="src">«سبحان الله وبحمده» ورد أن من قالها مئة مرة في اليوم حُطّت خطاياه ولو كانت مثل زبد البحر (البخاري 6405). و«لا حول ولا قوة إلا بالله» كنز من كنوز الجنة (البخاري 6384، مسلم 2704).</span></details><details><summary>الصلاة على النبي ﷺ <span style="opacity:.7;font-weight:600">(1)</span></summary><ol><li>اللهم صل على محمد وآل محمد، كما صليت على إبراهيم وآل إبراهيم، إنك حميد مجيد. وبارك على محمد وآل محمد، كما باركت على إبراهيم وآل إبراهيم، إنك حميد مجيد.</li></ol><span class="src">الصلاة الإبراهيمية، ثابتة في الصحيحين، والصلاة على النبي ﷺ مأمور بها في القرآن (الأحزاب 56).</span></details><details><summary>سورة الإخلاص والاستغفار <span style="opacity:.7;font-weight:600">(2)</span></summary><ol><li>بسم الله الرحمن الرحيم. قل هو الله أحد، الله الصمد، لم يلد ولم يولد، ولم يكن له كفوًا أحد.</li><li>أستغفر الله الذي لا إله إلا هو الحي القيوم وأتوب إليه.</li></ol><span class="src">ورد في صحيح البخاري أن سورة الإخلاص تعدل ثلث القرآن. وصيغة الاستغفار ثابتة في أبي داود والترمذي، وفيها وعد بالمغفرة لمن قالها.</span></details><details><summary>دعاء التوبة <span style="opacity:.7;font-weight:600">(1)</span></summary><ol><li>اللهم أنت الملك لا إله إلا أنت، أنت ربي وأنا عبدك، ظلمت نفسي واعترفت بذنبي فاغفر لي ذنوبي جميعًا، إنه لا يغفر الذنوب إلا أنت. واهدني لأحسن الأخلاق لا يهدي لأحسنها إلا أنت، واصرف عني سيئها لا يصرف عني سيئها إلا أنت. لبيك وسعديك، والخير كله في يديك، والشر ليس إليك، أنا بك وإليك، تباركت وتعاليت، أستغفرك وأتوب إليك.</li></ol><span class="src">أصله من دعاء استفتاح الصلاة الثابت في صحيح مسلم (حديث 771)، وفيه التوبة وطلب حسن الخلق.</span></details><details><summary>ثقة بالله <span style="opacity:.7;font-weight:600">(3)</span></summary><ol><li>﴿لا تحسبوه شرًّا لكم بل هو خير لكم﴾</li><li>ألطاف الله تجري ونحن لا ندري، وفي كل شر يقع بنا خير سنكتشفه لاحقًا. السفينة في سورة الكهف لو لم تُثقب لأخذها الملك غصبًا، وخسر الفقراء مصدر رزقهم. والغلام لو لم يُقتل لشقي وأشقى والديه. حتى الجدار لو لم يقم لضاع حق اليتيمين. ثقوا بالله، فرب الخير لا يأتي إلا بخير.</li><li>يغير الله في لحظة واحدة كل الذي كنت تظنه لن يتغير، فقط ثق بالله.</li></ol><span class="src">الآية من سورة النور (11)، والكلام بعدها تأمل في قصة موسى والخضر في سورة الكهف. تأمل وليس حديثًا.</span></details><details><summary>أذكار النوم <span style="opacity:.7;font-weight:600">(11)</span></summary><ol><li>اللهم باسمك أموت وأحيا. (متفق عليه)</li><li>أعوذ بكلمات الله التامات من شر ما خلق. (ثابت في مسلم)</li><li>اللهم إني أسألك العافية في الدنيا والآخرة. (أبو داود)</li><li>اللهم اغفر لي ذنبي كله، دقه وجله، وأوله وآخره، وعلانيته وسره. (مسلم)</li><li>سبحان الله (33)، الحمد لله (33)، الله أكبر (34). (متفق عليه)</li><li>آية الكرسي: الله لا إله إلا هو الحي القيوم لا تأخذه سنة ولا نوم، له ما في السماوات وما في الأرض، من ذا الذي يشفع عنده إلا بإذنه، يعلم ما بين أيديهم وما خلفهم، ولا يحيطون بشيء من علمه إلا بما شاء، وسع كرسيه السماوات والأرض ولا يؤوده حفظهما وهو العلي العظيم.</li><li>سورة الإخلاص والفلق والناس: ثلاث مرات. وقراءة سورة الملك.</li><li>اللهم قني عذابك يوم تبعث عبادك (ثلاثًا).</li><li>اللهم إني أسلمت نفسي إليك، وفوضت أمري إليك، ووجهت وجهي إليك، وألجأت ظهري إليك، رغبة ورهبة إليك، لا ملجأ ولا منجى منك إلا إليك، آمنت بكتابك الذي أنزلت، ونبيك الذي أرسلت.</li><li>اللهم خلقت نفسي وأنت توفاها، لك مماتها ومحياها، إن أحييتها فاحفظها، وإن أمتها فاغفر لها. اللهم إني أسألك العافية.</li><li>اللهم لك الحمد والشكر، أطعمتني وسقيتني وكفيتني وآويتني وسترتني، لا أحصي ثناء عليك.</li></ol><span class="src">مجموعة أذكار للنوم، أغلبها ثابت في الصحيحين والسنن، وآية الكرسي وخواتيم سورة البقرة ثبت في الصحيح فضل قراءتهما عند النوم (البخاري). اختاري منها ما تيسر.</span></details><details><summary>آيات للسكينة <span style="opacity:.7;font-weight:600">(4)</span></summary><ol><li>﴿فعلم ما في قلوبهم فأنزل السكينة عليهم﴾ (الفتح 18)</li><li>﴿إن الله كان عليكم رقيبًا﴾ (النساء 1)</li><li>﴿وإن تعدوا نعمة الله لا تحصوها﴾ (النحل 18)</li><li>﴿كن فيكون﴾ (يس 82)</li></ol><span class="src">آيات من القرآن الكريم للتأمل والطمأنينة.</span></details><details><summary>دعاء الهم والدين <span style="opacity:.7;font-weight:600">(1)</span></summary><ol><li>اللهم مالك الملك تؤتي الملك من تشاء وتنزع الملك ممن تشاء وتعز من تشاء وتذل من تشاء بيدك الخير إنك على كل شيء قدير، رحمن الدنيا والآخرة ورحيمهما، تعطيهما من تشاء وتمنع منهما من تشاء، ارحمني رحمة تغنيني بها عن سواك.</li></ol><span class="src">أوله من القرآن (آل عمران 26-27)، والزيادة بعده وردت في الأثر. يُدعى به لتفريج الهم وقضاء الدين، والنتيجة بيد الله.</span></details><details><summary>دعاء الإمام الحسين عليه السلام <span style="opacity:.7;font-weight:600">(1)</span></summary><ol><li>اللهم أنت ثقتي في كل كرب، وأنت رجائي في كل شدة، وأنت لي في كل أمر نزل بي ثقة وعدة. كم من هم يضعف فيه الفؤاد وتقل فيه الحيلة ويخذل فيه الصديق ويشمت فيه العدو، أنزلته بك وشكوته إليك رغبة مني إليك عمن سواك، ففرجته عني وكشفته وكفيتنيه، فأنت ولي كل نعمة وصاحب كل حسنة ومنتهى كل رغبة.</li></ol><span class="src">دعاء منسوب إلى الإمام الحسين عليه السلام، يُدعى به في الكرب والشدة.</span></details><details><summary>عوّد نفسك كل صباح <span style="opacity:.7;font-weight:600">(2)</span></summary><ol><li>بسم الله توكلت على الله، يا رب احتسب يومي هذا لوجهك الكريم فتقبله مني، ويسر لي أمري وارزقني وبارك لي فيه.</li><li>أستودع الله الذي لا تضيع ودائعه ديني ونفسي وأمانتي وخواتيم عملي وأهلي وأحبتي وبيتي ومالي وجميع ما أنعم الله به عليّ.</li></ol><span class="src">فيه معنى دعاء الاستيداع الثابت في أبي داود والترمذي: «أستودع الله دينك وأمانتك وخواتيم عملك». والصياغة هنا متداولة.</span></details><details><summary>أتبرأ من حولي وقوتي <span style="opacity:.7;font-weight:600">(1)</span></summary><ol><li>اللهم إني أتبرأ من حولي وقوتي، وألتجئ إلى حولك وقوتك. اللهم أعنّي ولا تُعن عليّ، وانصرني ولا تنصر عليّ، واهدني ويسّر الهدى لي.</li></ol><span class="src">فيه معنى دعاء ثابت عن النبي ﷺ: «رب أعني ولا تعن عليّ، وانصرني ولا تنصر عليّ، واهدني ويسّر الهدى لي» (أبو داود والترمذي).</span></details></div>
+    <p class="src" style="margin:12px 0 0">الأدعية والأذكار للعبادة والطمأنينة، ومش بديل عن العلاج الطبي. راجعي أصل كل ذكر في كتب الحديث.</p>
+  </section>
+<section class="tasb" id="tasbeeh" data-c="teal">
+    <h2>المسبحة الإلكترونية</h2>
+    <p class="tsub">اختاري اللون، واضغطي على الدايرة مع كل ذكر.</p>
+    <div class="skins" id="tskins"><button class="sk is-on" data-bg="radial-gradient(120% 120% at 30% 20%,#ffffff33,#ffffff00 60%),linear-gradient(160deg,#4aa8dd,#1d7cb5)" data-c="#2f93d1" style="background:linear-gradient(160deg,#4aa8dd,#1d7cb5)"></button><button class="sk" data-bg="radial-gradient(120% 120% at 30% 20%,#ffffff33,#ffffff00 60%),linear-gradient(160deg,#f3c05a,#d99b1d)" data-c="#d99b1d" style="background:linear-gradient(160deg,#f3c05a,#d99b1d)"></button><button class="sk" data-bg="radial-gradient(120% 120% at 30% 20%,#ffffff33,#ffffff00 60%),linear-gradient(160deg,#5ecf9a,#22996a)" data-c="#22996a" style="background:linear-gradient(160deg,#5ecf9a,#22996a)"></button><button class="sk" data-bg="radial-gradient(120% 120% at 30% 20%,#ffffff33,#ffffff00 60%),linear-gradient(160deg,#f08ab6,#cf4f86)" data-c="#cf4f86" style="background:linear-gradient(160deg,#f08ab6,#cf4f86)"></button><button class="sk" data-bg="radial-gradient(120% 120% at 30% 20%,#ffffff33,#ffffff00 60%),linear-gradient(160deg,#9d8cf0,#6a56cf)" data-c="#6a56cf" style="background:linear-gradient(160deg,#9d8cf0,#6a56cf)"></button></div>
+    <button class="tcircle" id="tcircle" aria-label="عدّي"><span><b id="tcount">٠</b><small id="tlabel">سبحان الله</small></span></button>
+    <div class="trow"><button id="tnext" class="pri" type="button">الذكر اللي بعده</button><button id="treset" type="button">تصفير</button></div>
+    <div class="tmeta"><span id="tround">الجولة ١</span><span id="ttarget">الهدف ٣٣</span></div>
+  </section>
+<section class="fsec" id="features" data-c="ice">
+    <h2>التطبيق بيعمل إيه؟</h2>
+    <p class="fsub">أدوات بسيطة تستخدميها كل يوم، مش كلام على ورق.</p>
+    <div class="fgrid">
+      <div class="fcard"><button class="cardx cardx-out" data-dismiss aria-label="إخفاء">✕</button><span class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1.6 3 4 4.6 4 8a4 4 0 0 1-8 0c0-1.6.6-2.6 1.2-3.2.2 1.1 1 1.8 1.7 1.8C10 8.2 10.6 5.6 12 3z"/></svg></span><b>سعراتك وماكروزك</b><span>تحسبي احتياجك اليومي وتوزيع البروتين والكارب والدهون على حسب وزنك ونشاطك.</span></div>
+      <div class="fcard"><button class="cardx cardx-out" data-dismiss aria-label="إخفاء">✕</button><span class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="8" rx="2"/><path d="M7 8v3M11 8v4M15 8v3M19 8v4"/></svg></span><b>مؤشر كتلة الجسم والمقاسات</b><span>مؤشر كتلة جسمك، ومحيط الخصر والرقبة، وتتابعي الفرق أول بأول.</span></div>
+      <div class="fcard"><button class="cardx cardx-out" data-dismiss aria-label="إخفاء">✕</button><span class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5s5 5.6 5 9a5 5 0 0 1-10 0c0-3.4 5-9 5-9z"/></svg></span><b>حاسبات اليوم</b><span>المية بالزجاجات، الكافيين، الملح، الألياف، والبروتين — كلهم في مكان واحد.</span></div>
+      <div class="fcard"><button class="cardx cardx-out" data-dismiss aria-label="إخفاء">✕</button><span class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h3.5l3-7 4 14 3-7H21"/></svg></span><b>تمارين وحركة</b><span>تمارين بيت وجيم، حرق الأنشطة، تحدي ٣٠ يوم، وعدّاد خطوات.</span></div>
+      <div class="fcard"><button class="cardx cardx-out" data-dismiss aria-label="إخفاء">✕</button><span class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M3 20h18"/></svg></span><b>وصفات ووجبات</b><span>فطار وغدا وعشا وسناك بمكونات موجودة في بيتك.</span></div>
+      <div class="fcard"><button class="cardx cardx-out" data-dismiss aria-label="إخفاء">✕</button><span class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5A1.5 1.5 0 0 0 20 18.5z"/></svg></span><b>توعية صحية</b><span>مواضيع قصيرة عن النوم، والضغط النفسي، والأكل — بلغة سهلة.</span></div>
+      <div class="fcard"><button class="cardx cardx-out" data-dismiss aria-label="إخفاء">✕</button><span class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="10" rx="5"/><path d="M8 12h3M9.5 10.5v3"/><circle cx="16" cy="11" r=".9"/><circle cx="18" cy="13.5" r=".9"/></svg></span><b>ألعاب وتحديات</b><span>ألعاب ذكاء سريعة: الفراولة، لاقي الأزواج، كملي النمط، والحاجة الغريبة، وكل لعبة تكسبي فيها يظهرلك كود خصم بسيط على الخدمات، تنسخيه وتكملي بيه الحجز على واتساب.</span></div>
+    </div>
+    <p class="fnote">وكل ده عربي وإنجليزي، وبيتثبت على شاشة موبايلك زي أي تطبيق.</p>
+    <div class="acc"><details><summary>التطبيق ببلاش؟</summary><p>أيوه، التطبيق نفسه مجاني. اللي بتدفعي فيه هو الكورس أو المتابعة لو حبيتي.</p></details><details><summary>بيشتغل من غير نت؟</summary><p>بعد أول مرة تفتحيها، الصفحة بتتحفظ على موبايلك وبتفتح من غير نت.</p></details><details><summary>عربي ولا إنجليزي؟</summary><p>الاتنين. وتقدري تغيري شكل التطبيق من الألوان اللي فوق.</p></details></div>
+    
+  </section>
+
+<section class="biz-sec" id="delivery" data-c="sky">
+  <div class="biz-sec-head"><div>
+    <span class="biz-kicker">التوصيل</span>
+    <h2>الكورس بيوصلك لحد باب البيت</h2>
+    <p class="sub">توصيل على العنوان اللي تكتبيه، والدفع قبل الشحن</p>
+  </div></div>
+  <div class="ncard">
+    <div class="payrow"><b>التوصيل</b><span>لحد باب البيت على العنوان اللي تكتبيه في استمارة الحجز</span></div>
+    <div class="payrow"><b>اللي محتاجينه منك</b><span>الاسم، ورقم تليفونك، والعنوان بالتفصيل</span></div>
+    <div class="payrow"><b>مدة التوصيل</b><span>يوم، أو يومين، أو أسبوع — انتي اللي تختاري</span></div>
+    <p class="note">بعد ما تبعتِ الطلب على واتساب، بنأكد معاكي العنوان والدفع، وبنشحن الطلب على العنوان. مصاريف الشحن بتتحدد حسب المكان وبتتقالك قبل ما تحوّلي أي حاجة.</p>
+  </div>
+</section>
+
+<section class="biz-sec" id="pay" data-c="sun">
+  <div class="biz-sec-head"><div>
+    <span class="biz-kicker">الدفع</span>
+    <h2>بتدفعي إزاي؟ وإيه اللي بيحصل بعدها؟</h2>
+    <p class="sub">طرق الدفع، واللي بيحصل بعد التحويل</p>
+  </div></div>
+  <div class="ncard">
+    <div class="payrow"><b>طريقة الدفع</b><span>بتتفق معاكي على واتساب قبل أي تحويل — وتفاصيل المتابعة الأونلاين في قسم «المتابعات الأونلاين»</span></div>
+    <p class="note">بعد التحويل بتبعتِ صورة الريسيت على واتساب على ٠١٠٦٠٧١٣٢٤٢، وهنأكدلك ونبدأ.</p>
+    <h3 class="nsub">الاسترداد والإلغاء</h3>
+    <div class="payrow"><b>قبل ما تبدأي</b><span class="need">سياسة الاسترداد — ينقصها نص من د. أمنية</span></div>
+    <div class="payrow"><b>بعد ما تبدأي</b><span class="need">سياسة الاسترداد — ينقصها نص من د. أمنية</span></div>
+    <p class="note">مفيش أي مبالغ بتتدفع على الصفحة. الحجز بيتم على واتساب، وطريقة الدفع بتتأكد معاكي قبل أي تحويل.</p>
+  </div>
+</section>
+
+<section class="biz-sec" id="games" data-c="teal">
+  <div class="biz-sec-head"><div>
+    <span class="biz-kicker">ألعاب</span>
+    <h2>العب وخد خصم</h2>
+    <p class="sub">ألعاب ذكاء سريعة، وكل لعبة تكسبي فيها خصم بسيط على الخدمات</p>
+  </div></div>
+  <div class="ncard gwrap">
+    <div class="gtabs" id="gTabs" role="tablist" aria-label="اختاري لعبة">
+      <button class="gtab is-on" type="button" data-game="tap" role="tab" aria-selected="true">الفراولة</button>
+      <button class="gtab" type="button" data-game="memory" role="tab" aria-selected="false">لاقي الأزواج</button>
+      <button class="gtab" type="button" data-game="pattern" role="tab" aria-selected="false">كملي النمط</button>
+      <button class="gtab" type="button" data-game="odd" role="tab" aria-selected="false">الحاجة الغريبة</button>
+    </div>
+
+    <div class="gpane" id="gp-tap">
+      <p class="ghint">١٥ ثانية، دوسي على الفراولة كل ما تظهر. <b><span class="gval" data-k="tap"></span> فراولات</b> في الوقت = خصم <b><span class="gval" data-k="tap"></span> جنيه</b>.</p>
+      <div class="gtop">
+        <div class="gstat">
+          <span class="gpill" id="ngScore" aria-live="polite">الفراولة: ٠</span>
+          <span class="gpill" id="ngTime">الوقت: ١٥</span>
+        </div>
+        <span class="gpill" id="ngBest">أحسن نتيجة: ٠</span>
+      </div>
+      <div class="ggrid" id="ngGrid" aria-label="لعبة الفراولة">
+        <button class="gcell" type="button" aria-label="خانة ١"></button>
+        <button class="gcell" type="button" aria-label="خانة ٢"></button>
+        <button class="gcell" type="button" aria-label="خانة ٣"></button>
+        <button class="gcell" type="button" aria-label="خانة ٤"></button>
+        <button class="gcell" type="button" aria-label="خانة ٥"></button>
+        <button class="gcell" type="button" aria-label="خانة ٦"></button>
+        <button class="gcell" type="button" aria-label="خانة ٧"></button>
+        <button class="gcell" type="button" aria-label="خانة ٨"></button>
+        <button class="gcell" type="button" aria-label="خانة ٩"></button>
+      </div>
+      <button class="gbtn" id="ngStart" type="button">يلا نلعب 🍓</button>
+      <p class="gmsg" id="ngMsg" hidden></p>
+    </div>
+
+    <div class="gpane" id="gp-memory" hidden>
+      <p class="ghint">اقلبي الكروت ولاقي كل زوجين. لو خلصتي الأزواج كلها = خصم <b><span class="gval" data-k="memory"></span> جنيه</b>.</p>
+      <div class="gtop">
+        <span class="gpill" id="mgFound">الأزواج: ٠ / ٦</span>
+        <span class="gpill" id="mgMoves">المحاولات: ٠</span>
+      </div>
+      <div class="mgrid" id="mgGrid" aria-label="لعبة لاقي الأزواج"></div>
+      <button class="gbtn" id="mgStart" type="button">ابدأي اللعب</button>
+      <p class="gmsg" id="mgMsg" hidden></p>
+    </div>
+
+    <div class="gpane" id="gp-pattern" hidden>
+      <p class="ghint">كملي السلسلة صح. <b>٣ إجابات صح من ٤</b> = خصم <b><span class="gval" data-k="pattern"></span> جنيه</b>.</p>
+      <div class="gtop">
+        <span class="gpill" id="pgStep">السؤال: ١ / ٤</span>
+        <span class="gpill" id="pgScore">صح: ٠</span>
+      </div>
+      <div class="pseq" id="pgSeq" aria-label="السلسلة"></div>
+      <div class="poptions" id="pgOpts"></div>
+      <p class="gmsg" id="pgMsg" hidden></p>
+      <button class="gbtn ghost" id="pgAgain" type="button" hidden>جرّبي تاني</button>
+    </div>
+
+    <div class="gpane" id="gp-odd" hidden>
+      <p class="ghint">اختاري الحاجة اللي مش من نفس النوع. <b>٢ صح من ٣</b> = خصم <b><span class="gval" data-k="odd"></span> جنيه</b>.</p>
+      <div class="gtop">
+        <span class="gpill" id="ogStep">السؤال: ١ / ٣</span>
+        <span class="gpill" id="ogScore">صح: ٠</span>
+      </div>
+      <div class="poptions" id="ogOpts"></div>
+      <p class="gmsg" id="ogMsg" hidden></p>
+      <button class="gbtn ghost" id="ogAgain" type="button" hidden>جرّبي تاني</button>
+    </div>
+
+    <div class="gwin" id="gWin" hidden>
+      <h3>كسبتي يا بطلة! 🎉</h3>
+      <p class="gmsg" style="margin:0 0 2px">كودك، وبيتخصم من أي خدمة عندنا:</p>
+      <div class="gcode" id="gCode">NOVA10</div>
+      <p class="gdisc" id="gDisc">خصم ١٠ جنيه على الخدمات</p>
+      <div class="gacts">
+        <button class="gbtn ghost" id="gCopy" type="button">انسخي الكود</button>
+        <a class="gbtn" id="gWa" href="https://wa.me/201060713242" target="_blank" rel="noopener">احجزي بالكود على واتساب</a>
+      </div>
+      <p class="gnote">الكود بيتبعت في رسالة الواتساب لوحده، وبنأكده معاكي قبل الحجز.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bform" id="booking" data-c="blue">
+    <h2>استمارة الحجز</h2>
+    <p class="bsub">اختاري الكورس، واكتبي اسمك ورقمك، وهنبعتلك على واتساب على طول. مش لازم تكمّلي لو لسه بتفكري.</p>
+    <label for="bCourse">الكورس</label>
+    <select id="bCourse">
+      <option value="السد|٣٥٠">السد — ٣٥٠ جنيه</option>
+      <option value="السد الميني|٥٠٠">السد الميني — ٥٠٠ جنيه</option>
+      <option value="السد الوسط|١٠٠٠">السد الوسط — ١٠٠٠ جنيه</option>
+      <option value="السد الكامل|١٧٠٠">السد الكامل — ١٧٠٠ جنيه</option>
+      <option value="متابعة أونلاين (عرض الشهر)|٢٥٠">متابعة أونلاين (عرض الشهر) — ٢٥٠ جنيه</option>
+    </select>
+    <label for="bName">الاسم</label>
+    <input id="bName" type="text" autocomplete="name" placeholder="اسمك زي ما تحبي ننادي بيه" />
+    <p class="fe" id="ebName"></p>
+    <label for="bPhone">رقم التليفون (واتساب)</label>
+    <input id="bPhone" type="tel" dir="ltr" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx" />
+    <p class="fe" id="ebPhone"></p>
+    <label for="bAddr">العنوان بالتفصيل (الحي، الشارع، رقم العمارة، الدور)</label>
+    <textarea id="bAddr" rows="2" placeholder="مثال: المنصورة، شارع الجيش، عمارة ١٢، الدور التالت"></textarea>
+    <p class="fe" id="ebAddr"></p>
+    <label for="bWhen">التوصيل امتى؟</label>
+    <select id="bWhen">
+      <option value="خلال يوم">خلال يوم</option>
+      <option value="خلال يومين" selected>خلال يومين</option>
+      <option value="خلال أسبوع">خلال أسبوع</option>
+    </select>
+    <button class="confirm" id="bGo" type="button">ابعتلي على واتساب</button>
+    <p class="hint">لما تدوسي، طلبك (الكورس، اسمك، رقمك، عنوانك، وميعاد التوصيل) بيتبعت للدكتورة أمنية على واتساب على ٠١٠٦٠٧١٣٢٤٢.</p>
+  </section>
+<section class="biz-sec" id="contact" data-c="blue">
+  <div class="contact-card">
+    <h2>تواصلي معانا</h2>
+    <p>كل الحجز والمتابعة على واتساب — ابعتي رسالة وفيها اسمك والكورس اللي عجبك.</p>
+    <a class="wa-big" href="https://wa.me/201060713242" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.24-6.16-3.48-8.4"/></svg><span>افتحي واتساب</span></a>
+    <div class="num">01060713242</div>
+  </div>
+</section>
+<section class="faq" data-c="ice">
+    <h2>أسئلة سريعة</h2>
+    <details><summary>إزاي أحجز كورس؟</summary>
+      <p>دوسي «احجز» جنب الكورس، اكتبي اسمك ورقم تليفونك، وبعد التأكيد بياناتك بتوصل للدكتورة أمنية على واتساب وهي بترد عليكي.</p></details>
+    <details><summary>إيه الفرق بين الكورسات؟</summary>
+      <p>الفرق في المدة وحجم النزول: كل ما الكورس يكبر بيبقى فيه متابعة أطول ومحتوى أكبر، وده مكتوب تحت كل كورس.</p></details>
+    <details><summary>مش عارفة أنهي كورس يناسبني؟</summary>
+      <p>ابعتي على واتساب وقولي وزنك وحالتك، والدكتورة أمنية هتقولك الكورس الأنسب ليكي.</p></details>
+    <details><summary>في متابعة أونلاين؟</summary>
+      <p>أيوه، المتابعة الأونلاين بـ٢٥٠ جنيه بدل ٣٥٠ خلال الشهر ده.</p></details>
+  </section>
+<div class="foot">
+  <div class="frow">
+    <a href="https://wa.me/201060713242" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.24-6.16-3.48-8.4"/></svg><span>واتساب</span></a>
+    <a href="#booking">استمارة الحجز</a>
+    <a href="#top">فوق</a>
+  </div>
+  <div>نوفا ويلنس · كورسات ومتابعة تغذية أونلاين</div>
+  <div class="themes-note">شكل التطبيق</div>
+  <div class="themes" id="themes" role="group" aria-label="شكل التطبيق">
+      <button class="sw sw-sky is-on" data-theme="sky" aria-label="سماوي" title="سماوي"></button>
+      <button class="sw sw-rose" data-theme="blue" aria-label="أزرق" title="أزرق"></button>
+      <button class="sw sw-mint" data-theme="mint" aria-label="أخضر" title="أخضر"></button>
+      <button class="sw sw-night" data-theme="night" aria-label="ليلي" title="ليلي"></button>
+    </div>
+  <div style="margin-top:10px;font-size:11px">كل الحجز والمتابعة على واتساب ٠١٠٦٠٧١٣٢٤٢</div>
+</div>
+<a class="fab-wa" href="https://wa.me/201060713242" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.24-6.16-3.48-8.4"/></svg><span>واتساب</span></a>
+
+</div>
+
+<div class="sheet" id="instSheet" hidden>
+  <div class="scrim" data-iclose></div>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="insTitle">
+    <button class="x" data-iclose aria-label="إغلاق">✕</button>
+    <h3 id="insTitle">ثبّتي التطبيق في ٣ خطوات</h3>
+    <div class="inssteps" id="insSteps"></div>
+    <p class="hint">بعد التثبيت هتلاقي أيقونة نوفا ويلنس على شاشة موبايلك زي أي تطبيق، وتفتحيها من غير ما تدوري على اللينك.</p>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="scrim" data-close></div>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="shTitle">
+    <button class="x" data-close aria-label="إغلاق">✕</button>
+    <h3 id="shTitle">احجزي</h3>
+    <div class="shprice"><span id="shPrice">٣٥٠</span> جنيه</div>
+    <label for="fName">الاسم</label>
+    <input id="fName" type="text" autocomplete="name" placeholder="اسمك زي ما تحبي ننادي بيه" />
+    <p class="fe" id="eName"></p>
+    <label for="fPhone">رقم التليفون (واتساب)</label>
+    <input id="fPhone" type="tel" dir="ltr" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx" />
+    <p class="fe" id="ePhone"></p>
+    <label for="fAddr">العنوان بالتفصيل (الحي، الشارع، رقم العمارة، الدور)</label>
+    <textarea id="fAddr" rows="2" placeholder="مثال: المنصورة، شارع الجيش، عمارة ١٢، الدور التالت"></textarea>
+    <p class="fe" id="eAddr"></p>
+    <label for="fWhen">التوصيل امتى؟</label>
+    <select id="fWhen">
+      <option value="خلال يوم">خلال يوم</option>
+      <option value="خلال يومين" selected>خلال يومين</option>
+      <option value="خلال أسبوع">خلال أسبوع</option>
+    </select>
+    <button class="confirm" id="confirmBtn">تأكيد</button>
+    <p class="hint">لما تدوسي تأكيد، طلبك (الكورس، اسمك، رقمك، عنوانك، وميعاد التوصيل) بيتبعت للدكتورة أمنية على واتساب على ٠١٠٦٠٧١٣٢٤٢.</p>
+    <div class="done" id="done">فتحنا واتساب برسالة الحجز، ابعتيهالنا وهنرد عليكي في أسرع وقت. لو مفتحش، <a id="manualLink" href="#" target="_blank" rel="noopener">دوسي هنا</a>.</div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var WA = "201060713242";
+  var AR = "٠١٢٣٤٥٦٧٨٩";
+  function toAr(s){ return String(s).replace(/[0-9]/g, function(d){ return AR.charAt(+d); }); }
+
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem("nw-theme"); } catch(e){}
+  if(saved){ root.setAttribute("data-theme", saved); }
+  function markSw(t){
+    Array.prototype.forEach.call(document.querySelectorAll(".sw"), function(b){
+      b.classList.toggle("is-on", b.getAttribute("data-theme") === t);
+    });
+  }
+  markSw(root.getAttribute("data-theme") || "sky");
+  document.getElementById("themes").addEventListener("click", function(ev){
+    var b = ev.target.closest(".sw"); if(!b) return;
+    var t = b.getAttribute("data-theme");
+    root.setAttribute("data-theme", t); markSw(t);
+    try { localStorage.setItem("nw-theme", t); } catch(e){}
+  });
+
+  function tick(){
+    var now = new Date();
+    var end = new Date(now.getFullYear(), now.getMonth()+1, 0, 23, 59, 59);
+    var s = Math.max(0, Math.floor((end - now)/1000));
+    var d = Math.floor(s/86400), h = Math.floor((s%86400)/3600), m = Math.floor((s%3600)/60);
+    document.getElementById("timer").textContent =
+      "باقي على العرض " + toAr(d) + " يوم و" + toAr(h) + " ساعة و" + toAr(m) + " دقيقة";
+  }
+  tick(); setInterval(tick, 30000);
+
+  var sheet = document.getElementById("sheet");
+  var shTitle = document.getElementById("shTitle");
+  var shPrice = document.getElementById("shPrice");
+  var fName = document.getElementById("fName");
+  var fPhone = document.getElementById("fPhone");
+  var eName = document.getElementById("eName");
+  var ePhone = document.getElementById("ePhone");
+  var done = document.getElementById("done");
+  var manualLink = document.getElementById("manualLink");
+  var current = { name: "", price: "" };
+
+  function openSheet(name, price){
+    current = { name: name, price: price };
+    shTitle.textContent = "احجزي " + name;
+    shPrice.textContent = price;
+    done.classList.remove("on");
+    sheet.hidden = false;
+    document.body.style.overflow = "hidden";
+    setTimeout(function(){ fName.focus(); }, 60);
+  }
+  function closeSheet(){ sheet.hidden = true; document.body.style.overflow = ""; }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-book]"), function(b){
+    b.addEventListener("click", function(){ openSheet(b.getAttribute("data-name"), b.getAttribute("data-price")); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-close]"), function(b){
+    b.addEventListener("click", closeSheet);
+  });
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape" && !sheet.hidden) closeSheet(); });
+
+  function digits(v){
+    return String(v == null ? "" : v)
+      .replace(/[\u0660-\u0669]/g, function(d){ return AR.indexOf(d); })
+      .replace(/[^\d]/g, "");
+  }
+  function normPhone(v){
+    var d = digits(v);
+    if(d.indexOf("0020") === 0) d = d.slice(4);
+    else if(d.indexOf("20") === 0 && d.length === 12) d = d.slice(2);
+    if(d.length === 10 && d.charAt(0) === "1") d = "0" + d;
+    return d;
+  }
+  function bad(input, el, msg){ input.classList.add("bad"); el.textContent = msg; el.classList.add("on"); return false; }
+  function clearBad(input, el){ input.classList.remove("bad"); el.textContent = ""; el.classList.remove("on"); }
+  var fAddr = document.getElementById("fAddr");
+  var fWhen = document.getElementById("fWhen");
+  var eAddr = document.getElementById("eAddr");
+  if(fAddr){ fAddr.addEventListener("input", function(){ clearBad(fAddr, eAddr); }); }
+  fName.addEventListener("input", function(){ clearBad(fName, eName); });
+  fPhone.addEventListener("input", function(){ clearBad(fPhone, ePhone); });
+
+  document.getElementById("confirmBtn").addEventListener("click", function(){
+    var ok = true;
+    var nm = (fName.value || "").trim();
+    var ph = normPhone(fPhone.value);
+    if(nm.length < 3){ ok = bad(fName, eName, "اكتبي اسمك الأول"); } else { clearBad(fName, eName); }
+    if(!/^01[0125]\d{8}$/.test(ph)){ ok = bad(fPhone, ePhone, "رقم التليفون لازم ١١ رقم ويبدأ بـ ٠١"); } else { clearBad(fPhone, ePhone); }
+    var ad = (fAddr.value || "").trim();
+    if(ad.length < 8){ ok = bad(fAddr, eAddr, "اكتبي العنوان بالتفصيل: الحي والشارع ورقم العمارة"); } else { clearBad(fAddr, eAddr); }
+    if(!ok) return;
+    fPhone.value = ph;
+    var msg = "طلب كورس - نوفة ويلنس\n"
+      + "الكورس: " + current.name + "\n"
+      + "السعر: " + current.price + " جنيه\n"
+      + "الاسم: " + nm + "\n"
+      + "رقم التليفون: " + ph + "\n"
+      + "العنوان: " + ad + "\n"
+      + "التوصيل: " + (fWhen.value || "خلال يومين") + "\n"
+      + "الدفع: نتفق عليه على واتساب";
+    var link = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+    manualLink.setAttribute("href", link);
+    done.classList.add("on");
+    var w = window.open(link, "_blank");
+    if(!w){ location.href = link; }
+  });
+
+  // ---------- استمارة الحجز (قسم تحت) ----------
+  var bName = document.getElementById("bName");
+  var bPhone = document.getElementById("bPhone");
+  var bCourse = document.getElementById("bCourse");
+  var ebName = document.getElementById("ebName");
+  var ebPhone = document.getElementById("ebPhone");
+  var bAddr = document.getElementById("bAddr");
+  var bWhen = document.getElementById("bWhen");
+  var ebAddr = document.getElementById("ebAddr");
+  if(bAddr){ bAddr.addEventListener("input", function(){ clearBad(bAddr, ebAddr); }); }
+  bName.addEventListener("input", function(){ clearBad(bName, ebName); });
+  bPhone.addEventListener("input", function(){ clearBad(bPhone, ebPhone); });
+  document.getElementById("bGo").addEventListener("click", function(){
+    var ok = true;
+    var nm = (bName.value || "").trim();
+    var ph = normPhone(bPhone.value);
+    if(nm.length < 3){ ok = bad(bName, ebName, "اكتبي اسمك الأول"); } else { clearBad(bName, ebName); }
+    if(!/^01[0125]\d{8}$/.test(ph)){ ok = bad(bPhone, ebPhone, "رقم التليفون لازم ١١ رقم ويبدأ بـ ٠١"); } else { clearBad(bPhone, ebPhone); }
+    var ad2 = (bAddr.value || "").trim();
+    if(ad2.length < 8){ ok = bad(bAddr, ebAddr, "اكتبي العنوان بالتفصيل: الحي والشارع ورقم العمارة"); } else { clearBad(bAddr, ebAddr); }
+    if(!ok) return;
+    bPhone.value = ph;
+    var parts = (bCourse.value || "").split("|");
+    var msg = "طلب كورس - نوفة ويلنس\n"
+      + "الكورس: " + parts[0] + "\n"
+      + "السعر: " + parts[1] + " جنيه\n"
+      + "الاسم: " + nm + "\n"
+      + "رقم التليفون: " + ph + "\n"
+      + "العنوان: " + ad2 + "\n"
+      + "التوصيل: " + (bWhen.value || "خلال يومين") + "\n"
+      + "الدفع: نتفق عليه على واتساب";
+    window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(msg), "_blank");
+  });
+
+  // ---------- تثبيت التطبيق ----------
+  var deferred = null;
+  var instBtn = document.getElementById("installBtn");
+  var instSheet = document.getElementById("instSheet");
+  var insSteps = document.getElementById("insSteps");
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var installHint = document.getElementById("installHint");
+  if (standalone) {
+    instBtn.hidden = true;
+    if (installHint) { installHint.textContent = "التطبيق متثبت عندك بالفعل، تقدرى تفتحيه من شاشة موبايلك."; }
+  } else if (installHint) {
+    installHint.textContent = isIOS()
+      ? "آيفون: من Safari دوسي «مشاركة» ثم «إضافة إلى الشاشة الرئيسية»."
+      : (isAndroid() ? "أندرويد: من Chrome دوسي النقط التلاتة ثم «تثبيت التطبيق»." : "افتحي اللينك من موبايلك وثبّتي التطبيق من قايمة المتصفح.");
+  }
+  window.addEventListener("beforeinstallprompt", function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener("appinstalled", function(){ deferred = null; instBtn.hidden = true; });
+  function isIOS(){
+    var ua = navigator.userAgent || "";
+    return /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  }
+  function isAndroid(){ return /Android/i.test(navigator.userAgent || ""); }
+  function stepsHTML(){
+    if (isIOS()) {
+      return "<ol>"
+        + "<li>افتحي اللينك على متصفح <b>Safari</b> — لو فتحتيه من فيسبوك أو انستجرام، دوسي على النقط التلاتة فوق واختاري «فتح في Safari».</li>"
+        + "<li>دوسي على زرار <b>المشاركة</b> (المربع اللي فيه سهم لفوق) تحت في النص.</li>"
+        + "<li>انزلي شوية واختاري <b>إضافة إلى الشاشة الرئيسية</b>، وبعدين <b>إضافة</b>.</li>"
+        + "</ol>";
+    }
+    if (isAndroid()) {
+      return "<ol>"
+        + "<li>افتحي اللينك على متصفح <b>Chrome</b>.</li>"
+        + "<li>دوسي على النقط التلاتة فوق على اليمين.</li>"
+        + "<li>اختاري <b>تثبيت التطبيق</b> أو <b>إضافة إلى الشاشة الرئيسية</b>.</li>"
+        + "</ol>";
+    }
+    return "<ol>"
+      + "<li>افتحي اللينك من موبايلك: <b>Safari</b> على الآيفون أو <b>Chrome</b> على الأندرويد.</li>"
+      + "<li>من قايمة المتصفح اختاري <b>إضافة إلى الشاشة الرئيسية</b>.</li>"
+      + "</ol>";
+  }
+  instBtn.addEventListener("click", function(){
+    if (deferred) {
+      deferred.prompt();
+      deferred.userChoice.then(function(){ deferred = null; });
+      return;
+    }
+    insSteps.innerHTML = stepsHTML();
+    instSheet.hidden = false;
+    document.body.style.overflow = "hidden";
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-iclose]"), function(b){
+    b.addEventListener("click", function(){ instSheet.hidden = true; document.body.style.overflow = ""; });
+  });
+
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    window.addEventListener("load", function(){
+      navigator.serviceWorker.register("./32-sw.js", { scope: "./" }).catch(function(){});
+    });
+  }
+})();
+</script>
+
+<script>
+document.addEventListener("click", function(e){
+  var b = e.target.closest ? e.target.closest("[data-dismiss]") : null;
+  if (!b) return;
+  e.preventDefault();
+  var card = b.closest(".cl,.fcard,.hsec,.offer");
+  if (!card) return;
+  card.style.transition = "opacity .18s ease, transform .18s ease";
+  card.style.opacity = "0";
+  card.style.transform = "scale(.98)";
+  setTimeout(function(){ card.style.display = "none"; }, 180);
+});
+</script>
+
+<script>
+(function(){
+  var WK="nova_weights_v1", HK="nova_habits_v1", WA="https://wa.me/201060713242?text=";
+  function $(i){return document.getElementById(i)}
+  var shown=false;
+  function paint(){
+    $("mbody").hidden=!shown;
+    $("mpeek").hidden=shown;
+    $("mpeekBtn").hidden=shown;
+    if(shown){ drawW(); drawH(); }
+  }
+  $("mpeekBtn").addEventListener("click",function(){ shown=true; paint(); });
+  $("mlockBtn").addEventListener("click",function(){ shown=false; paint(); window.scrollTo(0,$("members").getBoundingClientRect().top+window.scrollY-70); });
+  function weights(){try{return JSON.parse(localStorage.getItem(WK)||"[]")}catch(e){return[]}}
+  function drawW(){
+    var w=weights(), l=$("wList"); l.innerHTML="";
+    w.slice(-6).reverse().forEach(function(e){
+      var li=document.createElement("li");
+      var d=new Date(e.t); var ds=d.getDate()+"/"+(d.getMonth()+1);
+      li.innerHTML="<span>"+ds+"</span><b>"+e.kg+" كجم</b>"; l.appendChild(li);
+    });
+    var diff=$("wDiff");
+    if(w.length>1){ var d=w[w.length-1].kg-w[0].kg; diff.textContent=(d<0?"نزلتي ":"زدتي ")+Math.abs(Math.round(d*10)/10)+" كجم من أول تسجيل"; }
+    else diff.textContent="";
+  }
+  $("wAdd").addEventListener("click",function(){
+    var v=parseFloat(($("wVal").value||"").replace(",","."));
+    if(!v||v<20||v>400){$("wVal").value="";return}
+    var w=weights(); w.push({t:Date.now(),kg:Math.round(v*10)/10});
+    try{localStorage.setItem(WK,JSON.stringify(w))}catch(e){}
+    $("wVal").value=""; drawW();
+  });
+  function today(){var d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+  function drawH(){ var all={}; try{all=JSON.parse(localStorage.getItem(HK)||"{}")}catch(e){}
+    var t=all[today()]||{};
+    [].forEach.call(document.querySelectorAll("#hab input"),function(c){ c.checked=!!t[c.getAttribute("data-h")]; });
+  }
+  document.addEventListener("change",function(e){
+    var c=e.target; if(!c||!c.getAttribute||!c.getAttribute("data-h"))return;
+    var all={}; try{all=JSON.parse(localStorage.getItem(HK)||"{}")}catch(e){}
+    var t=all[today()]||{}; t[c.getAttribute("data-h")]=c.checked; all[today()]=t;
+    try{localStorage.setItem(HK,JSON.stringify(all))}catch(e){}
+  });
+  $("msend").addEventListener("click",function(){
+    var w=weights(); var last=w.length?w[w.length-1].kg:"";
+    var all={}; try{all=JSON.parse(localStorage.getItem(HK)||"{}")}catch(e){}
+    var t=all[today()]||{};
+    var txt="متابعة الأسبوع\n";
+    if(last) txt+="وزني الحالي: "+last+" كجم\n";
+    if(w.length>1) txt+="عدد التسجيلات: "+w.length+"\n";
+    txt+="النهاردة: "+(t.water?"مية ✓ ":"مية ✗ ")+(t.walk?"مشي ✓ ":"مشي ✗ ")+(t.meal?"أكل ✓ ":"أكل ✗ ")+(t.sleep?"نوم ✓":"نوم ✗");
+    window.open(WA+encodeURIComponent(txt),"_blank");
+  });
+  paint();
+})();
+</script>
+
+<script>
+(function(){
+  var phrases=["سبحان الله","الحمد لله","الله أكبر","لا إله إلا الله","أستغفر الله"];
+  var n=0,pi=0,round=1,target=33;
+  function ar(x){return Number(x).toLocaleString("ar-EG")}
+  var c=document.getElementById("tcount"), lb=document.getElementById("tlabel"), rd=document.getElementById("tround");
+  document.getElementById("tcircle").addEventListener("click",function(){
+    n++; c.textContent=ar(n);
+    if(navigator.vibrate){try{navigator.vibrate(12)}catch(e){}}
+    if(n>=target){ round++; rd.textContent="الجولة "+ar(round); n=0; setTimeout(function(){c.textContent=ar(n)},350); if(navigator.vibrate){try{navigator.vibrate([20,40,20])}catch(e){}} }
+  });
+  document.getElementById("tnext").addEventListener("click",function(){ pi=(pi+1)%phrases.length; lb.textContent=phrases[pi]; n=0; c.textContent=ar(0); });
+  document.getElementById("treset").addEventListener("click",function(){ n=0; round=1; c.textContent=ar(0); rd.textContent="الجولة "+ar(1); });
+  [].forEach.call(document.querySelectorAll("#tskins .sk"),function(b){
+    b.addEventListener("click",function(){
+      [].forEach.call(document.querySelectorAll("#tskins .sk"),function(x){x.classList.remove("is-on")});
+      b.classList.add("is-on");
+      var ci=document.getElementById("tcircle");
+      ci.style.background=b.getAttribute("data-bg");
+      ci.style.boxShadow="0 16px 34px -18px "+b.getAttribute("data-c")+"cc,inset 0 -6px 18px #0000001a";
+    });
+  });
+})();
+</script>
+
+<div class="picks" id="picks" hidden>
+  <div class="picks-card" role="complementary" aria-label="اقتراح كورس">
+    <button class="picks-x" id="picksX" type="button" aria-label="اقفلي الاقتراح">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <span class="picks-k">اقتراح سريع</span>
+    <b class="picks-t" id="picksT"></b>
+    <span class="picks-d" id="picksD"></span>
+    <div class="picks-f">
+      <span class="picks-p" id="picksP"></span>
+      <a class="picks-b" id="picksB" href="#courses">شوفي تفاصيله</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  function ar(s){return String(s).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]});}
+  /* ---- water calculator ---- */
+  var kg=document.getElementById('wKg'), go=document.getElementById('wGo'), out=document.getElementById('wOut');
+  function calc(){
+    var v=parseFloat((kg.value||'').replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)}));
+    if(!v||v<30||v>250){
+      out.hidden=false; out.className='out err';
+      out.textContent='اكتبي وزنك بالكيلو (من ٣٠ لـ ٢٥٠) عشان الحساب يطلع صح.';
+      return;
+    }
+    var l=v*0.035, cups=Math.round((l/0.25)*2)/2;
+    out.hidden=false; out.className='out';
+    out.innerHTML='حوالي <b>'+ar(l.toFixed(1)).replace('.','٫')+' لتر</b> في اليوم، يعني حوالي <b>'+ar(cups)+' كوباية</b> من ٢٥٠ مل.';
+  }
+  if(go){go.addEventListener('click',calc);}
+  if(kg){kg.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();calc();}});}
+  /* ---- fit checklist ---- */
+  var list=document.getElementById('fitList'), fo=document.getElementById('fitOut');
+  if(list&&fo){
+    list.addEventListener('change',function(){
+      var n=list.querySelectorAll('input:checked').length;
+      if(!n){fo.textContent='علّمي على اللي ينطبق عليكي.';return;}
+      if(n>=3){fo.textContent='علّمتِ على '+ar(n)+' من ٥ — يبقى عندك الأساس اللي الكورس بيتبني عليه.';}
+      else{fo.textContent='علّمتِ على '+ar(n)+' من ٥ — مفيش مشكلة، ابعتي على واتساب ونشوف الأنسب ليكي.';}
+    });
+  }
+  /* ---- rotating course suggestion sheet ---- */
+  var COURSES = [{"n": "السد", "d": "يخسّس من ٥ لـ ٨ كيلو", "p": "٣٥٠ جنيه", "h": "#courses"}, {"n": "السد الميني", "d": "من ٨ لـ ١٠ كيلو، ومناسب لحالات مقاومة الأنسولين وتكيسات المبيض", "p": "٥٠٠ جنيه", "h": "#courses"}, {"n": "السد الوسط", "d": "من ١٥ لـ ٢٠ كيلو، بيكفي شهرين، ومناسب لحالات مقاومة الأنسولين وتكيسات المبيض", "p": "١٠٠٠ جنيه", "h": "#courses"}, {"n": "السد الكامل", "d": "بيكفي تلات شهور، للأوزان فوق ١٣٠ كيلو، ومناسب لحالات مقاومة الأنسولين وتكيسات المبيض وزيادة محيط البطن وشد الترهلات", "p": "١٧٠٠ جنيه", "h": "#courses"}];
+  var K_UNTIL='novaPicksUntil', K_DONE='novaPicksDone', K_N='novaPicksN', K_I='novaPicksI';
+  function lsGet(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+  function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+  function ssGet(k){try{return sessionStorage.getItem(k);}catch(e){return null;}}
+  function ssSet(k,v){try{sessionStorage.setItem(k,v);}catch(e){}}
+  var box=document.getElementById('picks');
+  if(!box||!COURSES.length) return;
+  if(lsGet(K_DONE)) return;
+  var until=parseInt(lsGet(K_UNTIL)||'0',10); if(until>Date.now()) return;
+  var shown=parseInt(ssGet(K_N)||'0',10); if(shown>=3) return;
+  var shownNow=false, retry=null;
+  function busy(){
+    var a=document.activeElement;
+    if(!a) return false;
+    if(a.closest&&(a.closest('#booking')||a.closest('#water'))) return true;
+    var t=(a.tagName||'').toLowerCase();
+    return t==='input'||t==='textarea'||t==='select'||t==='video';
+  }
+  function hide(){
+    box.classList.remove('in');
+    setTimeout(function(){box.hidden=true;},380);
+  }
+  function show(){
+    if(lsGet(K_DONE)) return;
+    if(shownNow) return;
+    if(shown>=3) return;
+    if(busy()){retry=setTimeout(show,8000);return;}
+    var i=parseInt(ssGet(K_I)||'0',10)%COURSES.length, c=COURSES[i];
+    document.getElementById('picksT').textContent=c.n;
+    document.getElementById('picksD').textContent=c.d||'';
+    document.getElementById('picksP').textContent=c.p;
+    document.getElementById('picksB').setAttribute('href', c.h||'#courses');
+    box.hidden=false;
+    requestAnimationFrame(function(){box.classList.add('in');});
+    shown++; shownNow=true;
+    ssSet(K_N,String(shown)); ssSet(K_I,String((i+1)%COURSES.length));
+  }
+  document.getElementById('picksX').addEventListener('click',function(){
+    lsSet(K_DONE,'1');
+    lsSet(K_UNTIL,'0');
+    if(retry){clearTimeout(retry);retry=null;}
+    hide();
+  });
+  document.getElementById('picksB').addEventListener('click',function(){
+    lsSet(K_DONE,'1');
+    hide();
+  });
+  var t1=setTimeout(show,25000);
+  function onScroll(){
+    var hero=document.querySelector('.biz-hero');
+    var edge=hero?hero.offsetHeight:600;
+    if(window.scrollY>edge){clearTimeout(t1);show();window.removeEventListener('scroll',onScroll);}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+})();
+</script>
+<script>
+/* ===== ألعاب نوفا: كل الأرقام والخصومات في مكان واحد ===== */
+var NOVA_GAMES = {
+  wa: '201060713242',
+  tap:     { discountEGP: 10, code: 'NOVA10', seconds: 15, target: 10, moveEveryMs: 850 },
+  memory:  { discountEGP: 15, code: 'NOVA15', pairs: 6 },
+  pattern: { discountEGP: 10, code: 'NOVA10', rounds: 4, need: 3 },
+  odd:     { discountEGP: 5,  code: 'NOVA5',  rounds: 3, need: 2 }
+};
+(function(){
+  var G = NOVA_GAMES;
+  function $(id){ return document.getElementById(id); }
+  function ar(n){ return String(n).replace(/[0-9]/g, function(d){ return '٠١٢٣٤٥٦٧٨٩'[d]; }); }
+  function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+  function get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+  function set(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
+
+  var winBox=$('gWin'), winCode=$('gCode'), winDisc=$('gDisc'), winWa=$('gWa'), copyBtn=$('gCopy');
+  if(!winBox) return;
+
+  function showWin(key){
+    var c=G[key];
+    winCode.textContent=c.code;
+    winDisc.textContent='خصم '+ar(c.discountEGP)+' جنيه على الخدمات';
+    winWa.setAttribute('href','https://wa.me/'+G.wa+'?text='+encodeURIComponent('السلام عليكم، كسبت كود '+c.code+' في لعبة الموقع وعايزة أحجز خدمة بخصم '+c.discountEGP+' جنيه'));
+    winBox.hidden=false;
+    if(winBox.scrollIntoView){ winBox.scrollIntoView({block:'nearest'}); }
+  }
+  function hideWin(){ winBox.hidden=true; }
+  copyBtn.addEventListener('click', function(){
+    var t=winCode.textContent;
+    function done(){ copyBtn.textContent='اتنسخ ✓'; setTimeout(function(){ copyBtn.textContent='انسخي الكود'; },1800); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, function(){ copyBtn.textContent='الكود: '+t; }); }
+    else { copyBtn.textContent='الكود: '+t; }
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.gval'), function(n){
+    var k=n.getAttribute('data-k'); if(G[k]) n.textContent=ar(G[k].discountEGP);
+  });
+
+  /* ---------- تبويبات الألعاب ---------- */
+  var panes={tap:$('gp-tap'), memory:$('gp-memory'), pattern:$('gp-pattern'), odd:$('gp-odd')};
+  $('gTabs').addEventListener('click', function(e){
+    var b=e.target.closest?e.target.closest('.gtab'):null; if(!b) return;
+    var k=b.getAttribute('data-game'); if(!k||!panes[k]) return;
+    Array.prototype.forEach.call(document.querySelectorAll('.gtab'), function(t){
+      var on=(t===b); t.classList.toggle('is-on',on); t.setAttribute('aria-selected', on?'true':'false');
+    });
+    for(var p in panes){ if(panes[p]) panes[p].hidden=(p!==k); }
+    hideWin(); reset(k);
+  });
+
+  /* ---------- ١) الفراولة ---------- */
+  var tap={running:false,score:0,left:G.tap.seconds,pos:-1,tick:null,move:null};
+  var cells=Array.prototype.slice.call($('ngGrid').querySelectorAll('.gcell'));
+  function tapPaint(){ $('ngScore').textContent='الفراولة: '+ar(tap.score); $('ngTime').textContent='الوقت: '+ar(tap.left); }
+  function tapClear(){ if(tap.pos>=0 && cells[tap.pos]){ cells[tap.pos].textContent=''; cells[tap.pos].classList.remove('on'); } tap.pos=-1; }
+  function tapNew(){ tapClear(); var n=Math.floor(Math.random()*cells.length); tap.pos=n; cells[n].textContent='🍓'; cells[n].classList.add('on'); }
+  function tapStop(){ tap.running=false; if(tap.tick){clearInterval(tap.tick); tap.tick=null;} if(tap.move){clearInterval(tap.move); tap.move=null;} tapClear(); }
+  function tapBest(){
+    var b=parseInt(get('novaBestTap')||'0',10)||0;
+    if(tap.score>b){ b=tap.score; set('novaBestTap',String(b)); }
+    $('ngBest').textContent='أحسن نتيجة: '+ar(b);
+  }
+  function tapReset(){
+    tapStop(); hideWin(); tap.score=0; tap.left=G.tap.seconds; tapPaint();
+    $('ngStart').hidden=false; $('ngStart').textContent='يلا نلعب 🍓'; $('ngMsg').hidden=true; tapBest();
+  }
+  function tapEnd(){
+    tapStop(); tapBest();
+    $('ngStart').hidden=false; $('ngStart').textContent='جرّبي تاني 🍓';
+    if(tap.score>=G.tap.target){ showWin('tap'); $('ngMsg').hidden=true; }
+    else { $('ngMsg').hidden=false; $('ngMsg').textContent='قربتي! جبتي '+ar(tap.score)+' من '+ar(G.tap.target)+' — جرّبي تاني.'; }
+  }
+  function tapStart(){
+    tapStop(); hideWin();
+    tap.score=0; tap.left=G.tap.seconds; $('ngMsg').hidden=true; $('ngStart').hidden=true;
+    tapPaint(); tap.running=true; tapNew();
+    tap.move=setInterval(function(){ if(tap.running) tapNew(); }, G.tap.moveEveryMs);
+    tap.tick=setInterval(function(){ tap.left--; tapPaint(); if(tap.left<=0) tapEnd(); },1000);
+  }
+  $('ngGrid').addEventListener('click', function(e){
+    var c=e.target.closest?e.target.closest('.gcell'):null; if(!c||!tap.running) return;
+    if(c===cells[tap.pos]){ tap.score++; tapPaint(); tapNew(); }
+  });
+  $('ngStart').addEventListener('click', tapStart);
+
+  /* ---------- ٢) لاقي الأزواج ---------- */
+  var EMO=['🍓','🥑','🥕','🍊','🥦','🍇'];
+  var mem={open:[],matched:0,moves:0,lock:false};
+  function memBuild(){
+    var deck=[];
+    for(var i=0;i<G.memory.pairs;i++){ var e=EMO[i%EMO.length]; deck.push(e); deck.push(e); }
+    shuffle(deck);
+    var g=$('mgGrid'); g.innerHTML='';
+    deck.forEach(function(e,i){
+      var b=document.createElement('button');
+      b.type='button'; b.className='mcard'; b.textContent=e;
+      b.setAttribute('aria-label','كرت '+(i+1)); b.setAttribute('data-v',e); g.appendChild(b);
+    });
+    mem={open:[],matched:0,moves:0,lock:false};
+    $('mgFound').textContent='الأزواج: ٠ / '+ar(G.memory.pairs);
+    $('mgMoves').textContent='المحاولات: ٠';
+    $('mgMsg').hidden=true;
+  }
+  $('mgGrid').addEventListener('click', function(e){
+    var c=e.target.closest?e.target.closest('.mcard'):null;
+    if(!c||mem.lock||c.classList.contains('ok')||c.classList.contains('on')) return;
+    c.classList.add('on'); mem.open.push(c);
+    if(mem.open.length===2){
+      mem.moves++; $('mgMoves').textContent='المحاولات: '+ar(mem.moves);
+      var a=mem.open[0], b=mem.open[1];
+      if(a.getAttribute('data-v')===b.getAttribute('data-v')){
+        a.classList.add('ok'); b.classList.add('ok'); a.classList.remove('on'); b.classList.remove('on');
+        mem.open=[]; mem.matched++;
+        $('mgFound').textContent='الأزواج: '+ar(mem.matched)+' / '+ar(G.memory.pairs);
+        if(mem.matched>=G.memory.pairs){ showWin('memory'); }
+      } else {
+        mem.lock=true;
+        setTimeout(function(){ a.classList.remove('on'); b.classList.remove('on'); mem.open=[]; mem.lock=false; }, 650);
+      }
+    }
+  });
+  $('mgStart').addEventListener('click', function(){ hideWin(); memBuild(); });
+
+  /* ---------- ٣) كملي النمط ---------- */
+  var PAT=[
+    {seq:['🍓','🥑','🍓','🥑'], a:'🍓', o:['🍓','🥑','🥕']},
+    {seq:['🥕','🥕','🥦','🥕','🥕'], a:'🥦', o:['🥦','🥕','🍊']},
+    {seq:['🍊','🍋','🍊','🍋'], a:'🍊', o:['🍋','🍊','🍇']},
+    {seq:['🍓','🍓','🥑','🍓','🍓'], a:'🥑', o:['🥑','🍓','🥦']}
+  ];
+  var pat={i:0,score:0,busy:false};
+  function patRender(){
+    var q=PAT[pat.i];
+    $('pgStep').textContent='السؤال: '+ar(pat.i+1)+' / '+ar(PAT.length);
+    $('pgScore').textContent='صح: '+ar(pat.score);
+    var s=$('pgSeq'); s.innerHTML='';
+    q.seq.forEach(function(e){ var d=document.createElement('span'); d.textContent=e; s.appendChild(d); });
+    var qm=document.createElement('span'); qm.className='q'; qm.textContent='؟'; s.appendChild(qm);
+    var o=$('pgOpts'); o.innerHTML='';
+    shuffle(q.o.slice()).forEach(function(v){
+      var b=document.createElement('button');
+      b.type='button'; b.className='popt'; b.textContent=v; b.setAttribute('data-v',v); o.appendChild(b);
+    });
+  }
+  function patStart(){ pat={i:0,score:0,busy:false}; hideWin(); $('pgMsg').hidden=true; $('pgAgain').hidden=true; patRender(); }
+  $('pgOpts').addEventListener('click', function(e){
+    var b=e.target.closest?e.target.closest('.popt'):null; if(!b||pat.busy) return;
+    var q=PAT[pat.i]; pat.busy=true;
+    var ok=(b.getAttribute('data-v')===q.a);
+    if(ok){ pat.score++; $('pgScore').textContent='صح: '+ar(pat.score); }
+    Array.prototype.forEach.call($('pgOpts').querySelectorAll('.popt'), function(x){
+      x.disabled=true;
+      if(x.getAttribute('data-v')===q.a) x.classList.add('good');
+      else if(x===b) x.classList.add('bad');
+    });
+    setTimeout(function(){
+      pat.busy=false;
+      if(pat.i+1<PAT.length){ pat.i++; patRender(); }
+      else patEnd();
+    }, 800);
+  });
+  function patEnd(){
+    $('pgStep').textContent='خلصت';
+    $('pgAgain').hidden=false;
+    if(pat.score>=G.pattern.need){ showWin('pattern'); $('pgMsg').hidden=true; }
+    else { $('pgMsg').hidden=false; $('pgMsg').textContent='جبتي '+ar(pat.score)+' من '+ar(PAT.length)+' صح، ومحتاجة '+ar(G.pattern.need)+' — جرّبي تاني.'; }
+  }
+  $('pgAgain').addEventListener('click', patStart);
+
+  /* ---------- ٤) الحاجة الغريبة ---------- */
+  var ODD=[
+    {items:['فراولة','موز','بطاطس','برتقال'], a:'بطاطس'},
+    {items:['رز','مكرونة','خبز','تفاح'], a:'تفاح'},
+    {items:['لبن','جبنة','زبادي','خيار'], a:'خيار'}
+  ];
+  var odd={i:0,score:0,busy:false};
+  function oddRender(){
+    var q=ODD[odd.i];
+    $('ogStep').textContent='السؤال: '+ar(odd.i+1)+' / '+ar(ODD.length);
+    $('ogScore').textContent='صح: '+ar(odd.score);
+    var o=$('ogOpts'); o.innerHTML='';
+    shuffle(q.items.slice()).forEach(function(v){
+      var b=document.createElement('button');
+      b.type='button'; b.className='popt'; b.textContent=v; b.setAttribute('data-v',v); o.appendChild(b);
+    });
+  }
+  function oddStart(){ odd={i:0,score:0,busy:false}; hideWin(); $('ogMsg').hidden=true; $('ogAgain').hidden=true; oddRender(); }
+  $('ogOpts').addEventListener('click', function(e){
+    var b=e.target.closest?e.target.closest('.popt'):null; if(!b||odd.busy) return;
+    var q=ODD[odd.i]; odd.busy=true;
+    var ok=(b.getAttribute('data-v')===q.a);
+    if(ok){ odd.score++; $('ogScore').textContent='صح: '+ar(odd.score); }
+    Array.prototype.forEach.call($('ogOpts').querySelectorAll('.popt'), function(x){
+      x.disabled=true;
+      if(x.getAttribute('data-v')===q.a) x.classList.add('good');
+      else if(x===b) x.classList.add('bad');
+    });
+    setTimeout(function(){
+      odd.busy=false;
+      if(odd.i+1<ODD.length){ odd.i++; oddRender(); }
+      else oddEnd();
+    }, 800);
+  });
+  function oddEnd(){
+    $('ogStep').textContent='خلصت';
+    $('ogAgain').hidden=false;
+    if(odd.score>=G.odd.need){ showWin('odd'); $('ogMsg').hidden=true; }
+    else { $('ogMsg').hidden=false; $('ogMsg').textContent='جبتي '+ar(odd.score)+' من '+ar(ODD.length)+' صح، ومحتاجة '+ar(G.odd.need)+' — جرّبي تاني.'; }
+  }
+  $('ogAgain').addEventListener('click', oddStart);
+
+  /* ---------- تشغيل أولي ---------- */
+  function reset(k){
+    if(k==='tap') tapReset();
+    else if(k==='memory'){ memBuild(); }
+    else if(k==='pattern'){ patStart(); }
+    else if(k==='odd'){ oddStart(); }
+  }
+  tapBest(); tapPaint(); memBuild(); patStart(); oddStart();
+})();
+</script>
+<div class="ulight" id="uLight" hidden><button class="ulight-x" id="uLightX" type="button" aria-label="إغلاق">✕</button><img id="uLightImg" alt="" /></div>
+<script>
+(function(){
+  var nav = document.querySelector(".bnav"), btn = document.getElementById("bnavBurger");
+  if (!nav || !btn) return;
+  function close(){ nav.classList.remove("is-open"); btn.setAttribute("aria-expanded","false"); }
+  btn.addEventListener("click", function(ev){
+    ev.stopPropagation();
+    var open = nav.classList.toggle("is-open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  nav.addEventListener("click", function(ev){
+    var t = ev.target;
+    while (t && t !== nav) { if (t.tagName === "A" && t.parentNode && t.parentNode.classList.contains("bnav-links")) { close(); return; } t = t.parentNode; }
+  });
+  document.addEventListener("click", function(ev){ if (!nav.contains(ev.target)) close(); });
+  document.addEventListener("keydown", function(ev){ if (ev.key === "Escape") close(); });
+})();
+</script>
+
+<script>
+/* ===== طريقة استخدام الكورسات: الكود هنا في مكان واحد ===== */
+(function(){
+  var COURSE_CODE = "";
+  var KEY = "nw-course-unlock";
+  var gate = document.getElementById("uGate"),
+      body = document.getElementById("uBody"),
+      inp  = document.getElementById("uCode"),
+      go   = document.getElementById("uGo"),
+      err  = document.getElementById("uErr"),
+      light= document.getElementById("uLight"),
+      lightImg = document.getElementById("uLightImg");
+  if (!gate || !body || !inp) return;
+  function open(){ gate.hidden = true; body.hidden = false; if(err) err.hidden = true; }
+  function saved(){ try { return localStorage.getItem(KEY) === "1"; } catch(e){ return false; } }
+  function remember(){ try { localStorage.setItem(KEY, "1"); } catch(e){} }
+  function norm(v){ return (v||"").toUpperCase().replace(/\s+/g,"").replace(/[–—−]/g,"-"); }
+  function check(){
+    var v = norm(inp.value);
+    if (!v) return;
+    if (window.BefitAuth && BefitAuth.activate) {
+      go.disabled = true;
+      BefitAuth.activate(v).then(function(r){
+        go.disabled = false;
+        if (r && r.ok) { remember(); open(); }
+        else { if(err) err.hidden = false; inp.value=""; inp.focus(); }
+      }).catch(function(){ go.disabled = false; if(err) err.hidden = false; });
+      return;
+    }
+    if (norm(inp.value) === norm(COURSE_CODE)) { remember(); open(); }
+    else { if(err) err.hidden = false; inp.value=""; inp.focus(); }
+  }
+  open();
+  go.addEventListener("click", check);
+  inp.addEventListener("keydown", function(e){ if(e.key === "Enter"){ e.preventDefault(); check(); } });
+  Array.prototype.forEach.call(document.querySelectorAll(".uopen"), function(b){
+    b.addEventListener("click", function(){
+      if(!light || !lightImg) return;
+      var k = b.getAttribute("data-img") || "plan";
+      var v = getComputedStyle(document.documentElement).getPropertyValue("--img-" + k).trim();
+      var m = v.match(/url\(["']?(.*?)["']?\)/);
+      lightImg.src = m ? m[1] : "";
+      light.hidden = false;
+      document.body.style.overflow = "hidden";
+    });
+  });
+  function closeLight(){ if(!light) return; light.hidden = true; lightImg.src=""; document.body.style.overflow = ""; }
+  if (light) {
+    light.addEventListener("click", function(e){ if(e.target === light || e.target.id === "uLightX") closeLight(); });
+    document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeLight(); });
+  }
+})();
+
+/* ===== تثبيت التطبيق: زرار فوق + لينك ?install=1 ===== */
+(function(){
+  var ios = document.getElementById("instIosBtn"),
+      panel = document.getElementById("instIosPanel");
+  if (ios && panel) {
+    ios.addEventListener("click", function(){
+      panel.hidden = !panel.hidden;
+      ios.setAttribute("aria-expanded", panel.hidden ? "false" : "true");
+    });
+  }
+  if (new URLSearchParams(location.search).get("install") === "1") {
+    location.replace(new URL("./install.html", location.href).href);
+  }
+})();
+</script>
+<script>
+(function(){
+  var el = document.getElementById('benmsg');
+  if (!el) return;
+  var KEY = 'nova.benefits.msg.v1';
+  function alreadySeen(){ try { return localStorage.getItem(KEY) === '1'; } catch (e) { return true; } }
+  function close(){ el.hidden = true; try { localStorage.setItem(KEY, '1'); } catch (e) {} }
+  var x = document.getElementById('benmsgX'), go = document.getElementById('benmsgGo');
+  if (x) x.addEventListener('click', close);
+  if (go) go.addEventListener('click', close);
+  if (alreadySeen()) return;
+  window.setTimeout(function(){
+    el.hidden = false;
+    try { localStorage.setItem(KEY, '1'); } catch (e) {}
+  }, 700);
+})();
+</script>
+<script src="./nova-app.js?v=1"></script>
+<script src="./befit-auth.js?v=2"></script>
+</body>
+  </html>
