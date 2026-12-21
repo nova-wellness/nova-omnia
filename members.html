@@ -226,6 +226,15 @@ body{font-weight:600}
   var SB = 'https://yldcivkctyndbgkdydab.supabase.co';
   var K = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlsZGNpdmtjdHluZGJna2R5ZGFiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4NDI0NjEsImV4cCI6MjExMjQxODQ2MX0.OCh6g6u7azmvy4qBo-iTLjde3u6c7WtHIqw0zHT2snk';
   var MAIL = 'nova-clients.app';
+  /* وضع الدخول: 'code' = رقم سري من ٦ أرقام تختاره العميلة أول مرة (الآمن)
+     'phone' = الشكل القديم (باسورد مشتق من رقم الموبايل) — للرجوع المؤقت فقط */
+  var ENTRY_MODE = (function () {
+    try {
+      var m = (location.search.match(/[?&]entry=(phone|code)/) || [])[1];
+      if (m) return m;
+    } catch (e) {}
+    return 'code';
+  })();
   var WA = '201060713242';
   var LS_S = 'nova.member.s.v1';
   var LS_T = 'nova.member.t.v1';
@@ -233,7 +242,7 @@ body{font-weight:600}
 
   var S = {
     view: 'gate', err: '', busy: false,
-    name: '', phone: '', code: '', un: '', pin: '', codeVerified: false, gateSeq: 0,
+    name: '', phone: '', code: '', un: '', pin: '', entryCode: '', entryHelp: false, codeVerified: false, gateSeq: 0,
     plan: null, day: null, streak: null, hist: null,
     vArea: '', vId: '', sec: '', sys: '', viewDay: null, case: ''
   };
@@ -390,15 +399,24 @@ body{font-weight:600}
   function back(label, act) { return '<button class="backbtn" data-act="' + act + '">← ' + esc(label) + '</button>'; }
 
   function viewGate() {
+    var codeMode = ENTRY_MODE === 'code';
     return '<section class="hero">' +
         '<span class="badge">قسم الأعضاء · متابعة أونلاين</span>' +
         '<h1>' + (FIBRO_LINK ? 'متابعة الفايبروميالجيا' : 'متابعتك مع د. أمنية') + '</h1>' +
-        '<p>اكتبي اسمك ورقم موبايلك وهتكوني جوه متابعتك على طول — من غير كود ومن غير باسورد. مدة المتابعة ٣٠ يوم عند التفعيل.</p></section>' +
+        '<p>' + (codeMode
+          ? 'اكتبي اسمك ورقم موبايلك، وأول مرة تختاري رقم سري من ٦ أرقام تحفظيه لنفسك. بعد كده الموبايل بيفضل فاكرك، ومش هتحتاجي تكتبي حاجة تاني. مدة المتابعة ٣٠ يوم عند التفعيل.'
+          : 'اكتبي اسمك ورقم موبايلك وهتكوني جوه متابعتك على طول — من غير كود ومن غير باسورد. مدة المتابعة ٣٠ يوم عند التفعيل.') + '</p></section>' +
       '<form class="card" id="join-form" novalidate>' +
         '<label class="field"><span class="lbl">اسمك</span><input id="nm" class="input" placeholder="مثال: سارة" autocomplete="name" maxlength="80" value="' + esc(S.name) + '"' + (S.busy ? ' disabled' : '') + '></label>' +
         '<label class="field"><span class="lbl">رقم الموبايل</span><input id="ph" class="input" type="tel" inputmode="tel" dir="ltr" placeholder="01012345678" autocomplete="tel" maxlength="16" value="' + esc(S.phone || '') + '"' + (S.busy ? ' disabled' : '') + '></label>' +
-        '<span class="hint">١١ رقم، زي 01012345678.</span>' +
+        (codeMode
+          ? '<label class="field"><span class="lbl">رقمك السري</span>' +
+              '<input id="pin" class="input code-input" type="tel" inputmode="numeric" maxlength="6" dir="ltr" autocomplete="new-password" placeholder="٦ أرقام" value="' + esc(S.entryCode || '') + '"' + (S.busy ? ' disabled' : '') + '></label>' +
+              '<span class="hint">أول مرة؟ اختاري ٦ أرقام تحفظيها لنفسك. تاني مرة؟ اكتبي نفس الستة.</span>'
+          : '<span class="hint">١١ رقم، زي 01012345678.</span>') +
         (S.err ? '<div class="alert" role="alert">' + esc(S.err) + '</div>' : '') +
+        (codeMode && S.entryHelp ? '<div class="card" style="margin:0 0 10px;box-shadow:none"><p>نسيتي رقمك السري؟ كلّمي د. أمنية على واتساب وهي تظبطه لك.</p>' +
+          '<a class="cta sm wa" style="display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none" href="' + wa('أهلاً د. أمنية، نسيت الرقم السري بتاع قسم المتابعة في نوفا.') + '">' + ICO.wa + 'كلّمي د. أمنية على واتساب</a></div>' : '') +
         '<button class="cta" type="submit"' + (S.busy ? ' disabled' : '') + '>' + (S.busy ? 'بندخّلك…' : 'ادخلي على متابعتك') + '</button>' +
       '</form>' +
       '<div class="card"><h3>إيه اللي هتلاقيه جوه</h3><p>' + (FIBRO_LINK ? 'ده سجل داخل نفس حساب المتابعة. سجّلي الوجع والنوم والطاقة وشوفي ملخص آخر ٧ أيام.' : 'اختاري سمنة أو نحافة، وشوفي خطتك وسجلّك اليومي. مفيش دفع جوه الصفحة.') + '</p></div>' +
@@ -1153,6 +1171,54 @@ body{font-weight:600}
     return 'Nv' + h.toString(36) + msg.length + 'a9';
   }
 
+  /* ---------- الدخول برقم سري ---------- */
+  function triesKey(ph) { return 'nova.entry.tries.' + ph; }
+  function lockUntil(ph) {
+    try { var o = JSON.parse(localStorage.getItem(triesKey(ph)) || 'null'); return (o && o.until) || 0; } catch (e) { return 0; }
+  }
+  function bumpTries(ph) {
+    try {
+      var o = JSON.parse(localStorage.getItem(triesKey(ph)) || 'null') || { n: 0, until: 0 };
+      o.n = (o.n || 0) + 1;
+      if (o.n >= 5) { o.until = Date.now() + 15 * 60000; o.n = 0; }
+      localStorage.setItem(triesKey(ph), JSON.stringify(o));
+    } catch (e) {}
+  }
+  function clearTries(ph) { try { localStorage.removeItem(triesKey(ph)); } catch (e) {} }
+  function alreadyRegistered(e) {
+    var s2 = String((e && e.message) || '').toLowerCase();
+    return s2.indexOf('already') >= 0 || (e && e.status === 422);
+  }
+
+  /* أول مرة: الحساب بيتعمل بالرقم السري اللي اختارته العميلة.
+     بعد كده: نفس الرقم هو الباسورد الحقيقي، ومش مشتق من رقم الموبايل. */
+  function enterWithCode(nm, ph, code) {
+    var email = ph + '@' + MAIL;
+    return signIn(email, code).then(function (sess) {
+      clearTries(ph);
+      return quickJoin(nm, ph, sess.token).then(function () { return afterLogin(sess); });
+    }).catch(function (e1) {
+      if (e1 && e1.status && e1.status !== 400 && e1.status !== 401) throw e1;
+      return api('/auth/v1/signup', { method: 'POST', body: { email: email, password: code } })
+        .then(function (d) { return d && d.access_token ? sessionFrom(d, email) : signIn(email, code); })
+        .then(function (sess) {
+          clearTries(ph);
+          return quickJoin(nm, ph, sess.token).then(function () { return afterLogin(sess); });
+        })
+        .catch(function (e2) {
+          S.busy = false;
+          if (alreadyRegistered(e2)) {
+            bumpTries(ph);
+            S.entryHelp = true;
+            S.err = 'الرقم السري مش مظبوط على الرقم ده. لو نسيتيه، كلّمي د. أمنية وهي تظبطه لك.';
+          } else {
+            S.err = arabicError(e2 && e2.message);
+          }
+          render();
+        });
+    });
+  }
+
   function doEnter() {
     if (S.busy) return;
     var nm = ($('nm') && $('nm').value || '').trim();
@@ -1160,6 +1226,21 @@ body{font-weight:600}
     S.name = nm; S.phone = ph;
     if (nm.length < 2 || nm.length > 80) { S.err = 'اكتبي اسمك كامل.'; render(); return; }
     if (!/^01[0-9]{9}$/.test(ph)) { S.err = 'رقم الموبايل لازم ١١ رقم ويبدأ بـ 01.'; render(); return; }
+
+    if (ENTRY_MODE === 'code') {
+      var code = western($('pin') && $('pin').value || '').replace(/[^0-9]/g, '');
+      S.entryCode = code;
+      if (!/^[0-9]{6}$/.test(code)) { S.err = 'الرقم السري لازم ٦ أرقام بالظبط.'; render(); return; }
+      if (lockUntil(ph) > Date.now()) {
+        S.entryHelp = true;
+        S.err = 'جرّبتي الرقم غلط كتير. استني ربع ساعة، أو كلّمي د. أمنية على واتساب.';
+        render(); return;
+      }
+      S.err = ''; S.entryHelp = false; setBusy(true);
+      enterWithCode(nm, ph, code);
+      return;
+    }
+
     S.err = ''; setBusy(true);
     var email = ph + '@' + MAIL;
     pwFor(ph).then(function (pw) {
